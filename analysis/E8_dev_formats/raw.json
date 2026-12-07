@@ -1,0 +1,1724 @@
+{
+ "label": "E8_dev_formats",
+ "records": [
+  {
+   "qid": "devformat-bib-01",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_bib",
+   "gold_type": "number",
+   "unit": "entries",
+   "format": "bib",
+   "difficulty": "easy",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data — the sources do not contain: The year of the entry `laurent2022`; The year of the entry `moreau2026a`; The year of the entry `laurent2021`; The year of the entry `macleod2022`; The year of the entry `lindqvist2022`; The year of the entry `mensah2023`; The year of the entry `brandt2023`; The year of the entry `iyer2024`; The year of the entry `sato2024`; The year of the entry `okada2024`; The year of the entry `petrova2025`; The year of the entry `laurent2025`; The year of the entry `lindqvist2026`; The year of the entry `kowalski2026`; The year of the entry `moreau2026a`.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "draft_source": null,
+   "draft_correct": null,
+   "draft_correct_secondary": null,
+   "draft_score": null,
+   "draft_method": null,
+   "draft_needs_judge": false,
+   "draft_transition": null,
+   "verification_summary": null,
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "simple",
+   "tool_calls": 10,
+   "steps": 15,
+   "tokens": 108707,
+   "cost_usd": 0.0,
+   "gpu_s": 224.66645654290915,
+   "latency_s": 223.874,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "references.bib"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 1,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": false,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-bib-02",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_bib",
+   "gold_type": "text",
+   "unit": null,
+   "format": "bib",
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The conference (booktitle) that appears most often among the @inproceedings entries is **Proceedings of the VLDB Endowment Workshops**, with 8 occurrences [chunk:references_bib:c0] [chunk:references_bib:c1] [chunk:references_bib:c2] [chunk:references_bib:c3] [chunk:references_bib:c4] [chunk:references_bib:c5].\n\nHere is the full breakdown of booktitle counts across all @inproceedings entries:\n\n- International Conference on Data Engineering — 6 entries (kowalski2018, haddad2018, ibarra2021, lindqvist2022, petrova2025, laurent2021) [chunk:references_bib:c1] [chunk:references_bib:c3] [chunk:references_bib:c5]\n- **Conference on Information and Knowledge Management** — 4 entries (iyer2024, lindqvist2026, ibarra2017, rossi2018) [chunk:references_bib:c0] [chunk:references_bib:c2] [chunk:references_bib:c4]\n- **Empirical Methods in Natural Language Processing** — 2 entries (moreau2018, moreau2026a) [chunk:references_bib:c1] [chunk:references_bib:c4]",
+   "needs_judge": true,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "text_nojudge",
+   "draft_source": "record",
+   "draft_answer": "The conference (booktitle) that appears most often among the @inproceedings entries is **Proceedings of the VLDB Endowment Workshops**, with 8 occurrences.\n\nHere is the full breakdown of booktitle counts across all @inproceedings entries:\n\n- **Proceedings of the VLDB Endowment Workshops** — 8 entries (halvorsen2016, macleod2022, petrova2020, mensah2023, brandt2023, kowalski2026, costa2019, laurent2025) [chunk:references_bib:c0] [chunk:references_bib:c1] [chunk:references_bib:c3] [chunk:references_bib:c5]\n- **ACM SIGMOD Conference** — 6 entries (duarte2019, sato2024, halvorsen2017, volkov2018, laurent2022, okada2024) [chunk:references_bib:c0] [chunk:references_bib:c2] [chunk:references_bib:c4]\n- **International Conference on Data Engineering** — 6 entries (kowalski2018, haddad2018, ibarra2021, lindqvist2022, petrova2025, laurent2021) [chunk:references_bib:c1] [chunk:references_bib:c3] [chunk:references_bib:c5]\n- **Conference on Information and Knowledge Management** — 4 entries (iyer2024, lindqvist2026, ibarra2017, rossi2018) [chunk:references_bib:c0] [chunk:references_bib:c2] [chunk:references_bib:c4]\n- **Empirical Methods in Natural Language Processing** — 2 entries (moreau2018, moreau2026a) [chunk:references_bib:c1] [chunk:references_bib:c4]",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "text_nojudge",
+   "draft_needs_judge": true,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 6,
+     "cited": 5,
+     "uncited": 1
+    },
+    "final": {
+     "claims": 4,
+     "cited": 4
+    },
+    "statuses": {
+     "verified": 3,
+     "revised": 1,
+     "removed": 2,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 1,
+    "text_changed": 1,
+    "lead": "verified",
+    "matched_on_recheck": 1,
+    "numbers": {
+     "match": 6,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 3,
+     "matched_on_recheck": 1
+    },
+    "work": {
+     "recomputes": 7,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 1,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 3,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 6,
+   "ver_draft_cited": 5,
+   "ver_final_claims": 4,
+   "ver_final_cited": 4,
+   "ver_cited_by_verifier": 1,
+   "ver_text_changed": 1,
+   "ver_matched_on_recheck": 1,
+   "ver_numbers_match": 6,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 3,
+   "ver_work_recomputes": 7,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 1,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 3,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 55,
+   "steps": 69,
+   "tokens": 515327,
+   "cost_usd": 0.0,
+   "gpu_s": 204.44746700301766,
+   "latency_s": 133.64,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "references.bib"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 3,
+    "revised": 1,
+    "removed": 2,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "devformat-bib-02",
+     "text": "The conference (booktitle) that appears most often among the @inproceedings entries is **Proceedings of the VLDB Endowment Workshops**, with 8 occurrences [chunk:references_bib:c0] [chunk:references_bib:c1] [chunk:references_bib:c2] [chunk:references_bib:c3] [chunk:references_bib:c4] [chunk:references_bib:c5].",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:references_bib:c0",
+      "chunk:references_bib:c1",
+      "chunk:references_bib:c2",
+      "chunk:references_bib:c3",
+      "chunk:references_bib:c4",
+      "chunk:references_bib:c5"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:references_bib:c0]\nreferences.bib\n@inproceedings{halvorsen2016,\n  author = {Halvorsen, Elias and Duarte, Callum and Chen, Jonas},\n  title = {{Question Answering for Question Answering: An Evaluation}},\n  booktitle = {Proceedings of the VLDB Endowment Workshops},\n  pages = {187--413},\n  year = {2016},\n  doi = {10.9235/578931}\n}\n\n@inproceedings{iyer2024,\n  author = {Iyer, Hana and Moreau, Kenji and Ibarra, Amara and Okada, Kenji},\n  title = {{Documents for Documents: An Evaluation}},\n  booktitle = {Conference on Information and Knowledge Management},\n  pages = {82--406},\n  year = {2024},\n  doi = {10.1411/375358}\n}\n\n@inproceedings{macleod2022,\n  author = {MacLeod, Sofia and Mensah, Luca and Chen, Aiko and Iyer, Luca},\n  title = {{Parsing for Schemas: An Evaluation}},\n  booktitle = {Proceedings of the VLDB Endowment Workshops},\n  pages = {294--403},\n  year = {2022}\n}\n\n@inproceedings{duarte2019,\n  author = {Duarte, Kwame and Okafor, Nadia},\n  title = {{Long Context for Provenance: Lessons Learned}},\n  booktitle = {ACM SIGMOD Conference},\n  pages = {224--412},\n  year = {2019},\n  doi = {10.5091/182356}\n}\n\n@inproceedings{sato2024,\n  author = {Sato, Luca and Weber, Saanvi and Brandt, Aiko and Tanaka, Saanvi},\n  title = {{Verification for Tables: Methods and Limits}},\n  booktitle = {ACM SIGMOD Conference},\n  pages = {257--418},\n  year = {2024},\n  doi = {10.6608/737087}\n}\n\n@inproceedings{lindqvist2026,\n  author = {Lindqvist, Nadia and Ibarra, Dmitri},\n  title = {{Retrieval for Evidence: Methods and Limits}},\n  booktitle = {Conference on Information and Knowledge Management},\n  pages = {371--404},\n  year = {2026},\n  doi = {10.6398/850861}\n}\n\n@article{volkov2019,\n  author = {Volkov, Elias and Fischer, Yara},\n  title = {{Parsing for Verification: Lessons Learned}},\n  journal = {Transactions on Information Retrieval},\n  volume = {35},\n  number = {5},\n  year = {2019},\n  doi = {10.3413/698147}\n}\n\n@inproceedings{petrova2020,\n  author = {Petrova, Omar and Bianchi, Felix},\n  title = {{Tables for Agents: A Study}},\n  booktitle = {Proceedings of the VLDB Endowment Workshops},\n  pages = {137--407},\n  year = {2020}\n}\n\n@inproceedings{kowalski2018,\n  author = {Kowalski, Amara and Farouk, Zoë and Ibarra, Dmitri and Laurent, Bruno},\n  title = {{Question Answering for Schemas: An\n\n[chunk:references_bib:c1]\nreferences.bib\n= {5},\n  year = {2019},\n  doi = {10.3413/698147}\n}\n\n@inproceedings{petrova2020,\n  author = {Petrova, Omar and Bianchi, Felix},\n  title = {{Tables for Agents: A Study}},\n  booktitle = {Proceedings of the VLDB Endowment Workshops},\n  pages = {137--407},\n  year = {2020}\n}\n\n@inproceedings{kowalski2018,\n  author = {Kowalski, Amara and Farouk, Zoë and Ibarra, Dmitri and Laurent, Bruno},\n  title = {{Question Answering for Schemas: An Evaluation}},\n  booktitle = {International Conference on Data Engineering},\n  pages = {319--414},\n  year = {2018},\n  doi = {10.8535/929093}\n}\n\n@inproceedings{mensah2023,\n  author = {Mensah, Clara and Chen, Tomasz and Eriksen, Kenji},\n  title = {{Retrieval for Verification: Methods and Limits}},\n  booktitle = {Proceedings of the VLDB Endowment Workshops},\n  pages = {93--402},\n  year = {2023},\n  doi = {10.8580/100438}\n}\n\n@inproceedings{moreau2018,\n  author = {Moreau, Tomasz and Nasser, Oskar and Bianchi, Ingrid},\n  title = {{Benchmarks for Question Answering: Methods and Limits}},\n  booktitle = {Empirical Methods in Natural Language Processing},\n  pages = {364--418},\n  year = {2018}\n}\n\n@inproceedings{haddad2018,\n  author = {Haddad, Tomasz and Iyer, Dmitri and Farouk, Elias and Farouk, Leila},\n  title = {{Benchmarks for Schemas: Lessons Learned}},\n  booktitle = {International Conference on Data Engineering},\n  pages = {343--403},\n  year = {2018}\n}\n\n@article{okada2016,\n  author = {Okada, Priya and Ibarra, Luca and Sato, Aiko},\n  title = {{Agents for Provenance: Methods and Limits}},\n  journal = {Computational Linguistics Review},\n  volume = {4},\n  number = {6},\n  year = {2016},\n  doi = {10.2891/853443}\n}\n\n@inproceedings{halvorsen2017,\n  author = {Halvorsen, Elias and Haddad, Aiko},\n  title = {{Retrieval for Documents: Lessons Learned}},\n  booktitle = {ACM SIGMOD Conference},\n  pages = {116--412},\n  year = {2017}\n}\n\n@misc{sato2016,\n  author = {Sato, Saanvi and Tanaka, Luca and Schulz, Omar},\n  title = {{Agents for Tables: Lessons Learned}},\n  howpublished = {arXiv preprint},\n  note = {arXiv:1604.16862},\n  year = {2016},\n  doi = {10.6894/791650}\n}\n\n@book{moreau2026,\n  author = {Moreau, Sofia and Iyer, Freya},\n  title = {{Provenance for Tables: Lessons Learned}},\n  publisher = {MIT Press},\n\n[chunk:references_bib:c2]\nreferences.bib\nSIGMOD Conference},\n  pages = {116--412},\n  year = {2017}\n}\n\n@misc{sato2016,\n  author = {Sato, Saanvi and Tanaka, Luca and Schulz, Omar},\n  title = {{Agents for Tables: Lessons Learned}},\n  howpublished = {arXiv preprint},\n  note = {arXiv:1604.16862},\n  year = {2016},\n  doi = {10.6894/791650}\n}\n\n@book{moreau2026,\n  author = {Moreau, Sofia and Iyer, Freya},\n  title = {{Provenance for Tables: Lessons Learned}},\n  publisher = {MIT Press},\n  year = {2026}\n}\n\n@book{schulz2016,\n  author = {Schulz, Sofia and Chen, Imani},\n  title = {{Benchmarks for Long Context: An Evaluation}},\n  publisher = {Cambridge University Press},\n  year = {2016},\n  doi = {10.6431/108410}\n}\n\n@article{nasser2021,\n  author = {Nasser, Saanvi and Costa, Freya},\n  title = {{Documents for Documents: Methods and Limits}},\n  journal = {Computational Linguistics Review},\n  volume = {23},\n  number = {1},\n  year = {2021}\n}\n\n@article{volkov2016,\n  author = {Volkov, Imani and Chen, Sofia and Bianchi, Amara},\n  title = {{Benchmarks for Parsing: Methods and Limits}},\n  journal = {Journal of Data Systems},\n  volume = {36},\n  number = {1},\n  year = {2016},\n  doi = {10.8569/337900}\n}\n\n@inproceedings{volkov2018,\n  author = {Volkov, Luca and Moreau, Zoë},\n  title = {{Agents for Verification: Lessons Learned}},\n  booktitle = {ACM SIGMOD Conference},\n  pages = {133--402},\n  year = {2018},\n  doi = {10.562",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-02",
+     "text": "International Conference on Data Engineering — 6 entries (kowalski2018, haddad2018, ibarra2021, lindqvist2022, petrova2025, laurent2021) [chunk:references_bib:c1] [chunk:references_bib:c3] [chunk:references_bib:c5]",
+     "status": "revised",
+     "evidence_ids": [
+      "chunk:references_bib:c1",
+      "chunk:references_bib:c3",
+      "chunk:references_bib:c5"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:references_bib:c1]\nreferences.bib\n= {5},\n  year = {2019},\n  doi = {10.3413/698147}\n}\n\n@inproceedings{petrova2020,\n  author = {Petrova, Omar and Bianchi, Felix},\n  title = {{Tables for Agents: A Study}},\n  booktitle = {Proceedings of the VLDB Endowment Workshops},\n  pages = {137--407},\n  year = {2020}\n}\n\n@inproceedings{kowalski2018,\n  author = {Kowalski, Amara and Farouk, Zoë and Ibarra, Dmitri and Laurent, Bruno},\n  title = {{Question Answering for Schemas: An Evaluation}},\n  booktitle = {International Conference on Data Engineering},\n  pages = {319--414},\n  year = {2018},\n  doi = {10.8535/929093}\n}\n\n@inproceedings{mensah2023,\n  author = {Mensah, Clara and Chen, Tomasz and Eriksen, Kenji},\n  title = {{Retrieval for Verification: Methods and Limits}},\n  booktitle = {Proceedings of the VLDB Endowment Workshops},\n  pages = {93--402},\n  year = {2023},\n  doi = {10.8580/100438}\n}\n\n@inproceedings{moreau2018,\n  author = {Moreau, Tomasz and Nasser, Oskar and Bianchi, Ingrid},\n  title = {{Benchmarks for Question Answering: Methods and Limits}},\n  booktitle = {Empirical Methods in Natural Language Processing},\n  pages = {364--418},\n  year = {2018}\n}\n\n@inproceedings{haddad2018,\n  author = {Haddad, Tomasz and Iyer, Dmitri and Farouk, Elias and Farouk, Leila},\n  title = {{Benchmarks for Schemas: Lessons Learned}},\n  booktitle = {International Conference on Data Engineering},\n  pages = {343--403},\n  year = {2018}\n}\n\n@article{okada2016,\n  author = {Okada, Priya and Ibarra, Luca and Sato, Aiko},\n  title = {{Agents for Provenance: Methods and Limits}},\n  journal = {Computational Linguistics Review},\n  volume = {4},\n  number = {6},\n  year = {2016},\n  doi = {10.2891/853443}\n}\n\n@inproceedings{halvorsen2017,\n  author = {Halvorsen, Elias and Haddad, Aiko},\n  title = {{Retrieval for Documents: Lessons Learned}},\n  booktitle = {ACM SIGMOD Conference},\n  pages = {116--412},\n  year = {2017}\n}\n\n@misc{sato2016,\n  author = {Sato, Saanvi and Tanaka, Luca and Schulz, Omar},\n  title = {{Agents for Tables: Lessons Learned}},\n  howpublished = {arXiv preprint},\n  note = {arXiv:1604.16862},\n  year = {2016},\n  doi = {10.6894/791650}\n}\n\n@book{moreau2026,\n  author = {Moreau, Sofia and Iyer, Freya},\n  title = {{Provenance for Tables: Lessons Learned}},\n  publisher = {MIT Press},\n\n[chunk:references_bib:c3]\nreferences.bib\nyear = {2020}\n}\n\n@inproceedings{brandt2023,\n  author = {Brandt, Oskar and Chen, Kwame and Bianchi, Tomasz and Eriksen, Yara},\n  title = {{Retrieval for Tables: An Evaluation}},\n  booktitle = {Proceedings of the VLDB Endowment Workshops},\n  pages = {194--408},\n  year = {2023},\n  doi = {10.6736/386887}\n}\n\n@inproceedings{kowalski2026,\n  author = {Kowalski, Hana and Raman, Clara and Chen, Theo and Moreau, Freya},\n  title = {{Agents for Provenance: An Evaluation}},\n  booktitle = {Proceedings of the VLDB Endowment Workshops},\n  pages = {126--401},\n  year = {2026},\n  doi = {10.2491/358095}\n}\n\n@inproceedings{ibarra2021,\n  author = {Ibarra, Jonas and Schulz, Jonas and Ibarra, Tomasz},\n  title = {{Agents for Question Answering: A Study}},\n  booktitle = {International Conference on Data Engineering},\n  pages = {385--418},\n  year = {2021},\n  doi = {10.6800/706141}\n}\n\n@inproceedings{lindqvist2022,\n  author = {Lindqvist, Zoë and Chen, Callum},\n  title = {{Benchmarks for Parsing: Methods and Limits}},\n  booktitle = {International Conference on Data Engineering},\n  pages = {366--403},\n  year = {2022},\n  doi = {10.8112/429572}\n}\n\n@book{macleod2026,\n  author = {MacLeod, Yara and Raman, Bruno and Chen, Omar and Mensah, Mei},\n  title = {{Retrieval for Agents: An Evaluation}},\n  publisher = {Cambridge University Press},\n  year = {2026},\n  doi = {10.5883/904281}\n}\n\n@inproceedings{petrova2025,\n  author = {Petrova, Bruno and Okada, Yara and Rossi, Zoë},\n  title = {{Schemas for Parsing: A Study}},\n  booktitle = {International Conference on Data Engineering},\n  pages = {58--420},\n  year = {2025}\n}\n\n@inproceedings{laurent2022,\n  author = {Laurent, Theo and Rossi, Rafael},\n  title = {{Long Context for Provenance: An Evaluation}},\n  booktitle = {ACM SIGMOD Conference},\n  pages = {266--401},\n  year = {2022},\n  doi = {10.8186/709421}\n}\n\n@article{bianchi2017,\n  author = {Bianchi, Aiko},\n  title = {{Retrieval for Question Answering: Methods and Limits}},\n  journal = {Journal of Data Systems},\n  volume = {35},\n  number = {2},\n  year = {2017},\n  doi = {10.1688/251079}\n}\n\n@article{ibarra2023,\n  author = {Ibarra, Callum and Bianchi, Jonas and Raman, Rafael},\n  title = {{Retrieval for Evidence: Methods and Limits}},\n  journal\n\n[chunk:references_bib:c5]\nreferences.bib\n@inproceedings{laurent2021,\n  author = {Laurent, Callum and Okada, Leila},\n  title = {{Verification for Tables: A Study}},\n  booktitle = {International Conference on Data Engineering},\n  pages = {236--410},\n  year = {2021}\n}\n\n@book{okafor2018,\n  author = {Okafor, Sofia},\n  title = {{Benchmarks for Long Context: Lessons Learned}},\n  publisher = {Cambridge University Press},\n  year = {2018}\n}\n\n@inproceedings{costa2019,\n  author = {Costa, Omar},\n  title = {{Parsing for Verification: An Evaluation}},\n  booktitle = {Proceedings of the VLDB Endowment Workshops},\n  pages = {143--418},\n  year = {2019},\n  doi = {10.9420/173211}\n}\n\n@inproceedings{laurent2025,\n  author = {Laurent, Nadia},\n  title = {{Tables for Agents: An Evaluation}},\n  booktitle = {Proceedings of the VLDB Endowment Workshops},\n  pages = {104--405},\n  year = {2025}\n}",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-02",
+     "text": "**Conference on Information and Knowledge Management** — 4 entries (iyer2024, lindqvist2026, ibarra2017, rossi2018) [chunk:references_bib:c0] [chunk:references_bib:c2] [chunk:references_bib:c4]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:references_bib:c0",
+      "chunk:references_bib:c2",
+      "chunk:references_bib:c4"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:references_bib:c0]\nreferences.bib\n@inproceedings{halvorsen2016,\n  author = {Halvorsen, Elias and Duarte, Callum and Chen, Jonas},\n  title = {{Question Answering for Question Answering: An Evaluation}},\n  booktitle = {Proceedings of the VLDB Endowment Workshops},\n  pages = {187--413},\n  year = {2016},\n  doi = {10.9235/578931}\n}\n\n@inproceedings{iyer2024,\n  author = {Iyer, Hana and Moreau, Kenji and Ibarra, Amara and Okada, Kenji},\n  title = {{Documents for Documents: An Evaluation}},\n  booktitle = {Conference on Information and Knowledge Management},\n  pages = {82--406},\n  year = {2024},\n  doi = {10.1411/375358}\n}\n\n@inproceedings{macleod2022,\n  author = {MacLeod, Sofia and Mensah, Luca and Chen, Aiko and Iyer, Luca},\n  title = {{Parsing for Schemas: An Evaluation}},\n  booktitle = {Proceedings of the VLDB Endowment Workshops},\n  pages = {294--403},\n  year = {2022}\n}\n\n@inproceedings{duarte2019,\n  author = {Duarte, Kwame and Okafor, Nadia},\n  title = {{Long Context for Provenance: Lessons Learned}},\n  booktitle = {ACM SIGMOD Conference},\n  pages = {224--412},\n  year = {2019},\n  doi = {10.5091/182356}\n}\n\n@inproceedings{sato2024,\n  author = {Sato, Luca and Weber, Saanvi and Brandt, Aiko and Tanaka, Saanvi},\n  title = {{Verification for Tables: Methods and Limits}},\n  booktitle = {ACM SIGMOD Conference},\n  pages = {257--418},\n  year = {2024},\n  doi = {10.6608/737087}\n}\n\n@inproceedings{lindqvist2026,\n  author = {Lindqvist, Nadia and Ibarra, Dmitri},\n  title = {{Retrieval for Evidence: Methods and Limits}},\n  booktitle = {Conference on Information and Knowledge Management},\n  pages = {371--404},\n  year = {2026},\n  doi = {10.6398/850861}\n}\n\n@article{volkov2019,\n  author = {Volkov, Elias and Fischer, Yara},\n  title = {{Parsing for Verification: Lessons Learned}},\n  journal = {Transactions on Information Retrieval},\n  volume = {35},\n  number = {5},\n  year = {2019},\n  doi = {10.3413/698147}\n}\n\n@inproceedings{petrova2020,\n  author = {Petrova, Omar and Bianchi, Felix},\n  title = {{Tables for Agents: A Study}},\n  booktitle = {Proceedings of the VLDB Endowment Workshops},\n  pages = {137--407},\n  year = {2020}\n}\n\n@inproceedings{kowalski2018,\n  author = {Kowalski, Amara and Farouk, Zoë and Ibarra, Dmitri and Laurent, Bruno},\n  title = {{Question Answering for Schemas: An\n\n[chunk:references_bib:c2]\nreferences.bib\nSIGMOD Conference},\n  pages = {116--412},\n  year = {2017}\n}\n\n@misc{sato2016,\n  author = {Sato, Saanvi and Tanaka, Luca and Schulz, Omar},\n  title = {{Agents for Tables: Lessons Learned}},\n  howpublished = {arXiv preprint},\n  note = {arXiv:1604.16862},\n  year = {2016},\n  doi = {10.6894/791650}\n}\n\n@book{moreau2026,\n  author = {Moreau, Sofia and Iyer, Freya},\n  title = {{Provenance for Tables: Lessons Learned}},\n  publisher = {MIT Press},\n  year = {2026}\n}\n\n@book{schulz2016,\n  author = {Schulz, Sofia and Chen, Imani},\n  title = {{Benchmarks for Long Context: An Evaluation}},\n  publisher = {Cambridge University Press},\n  year = {2016},\n  doi = {10.6431/108410}\n}\n\n@article{nasser2021,\n  author = {Nasser, Saanvi and Costa, Freya},\n  title = {{Documents for Documents: Methods and Limits}},\n  journal = {Computational Linguistics Review},\n  volume = {23},\n  number = {1},\n  year = {2021}\n}\n\n@article{volkov2016,\n  author = {Volkov, Imani and Chen, Sofia and Bianchi, Amara},\n  title = {{Benchmarks for Parsing: Methods and Limits}},\n  journal = {Journal of Data Systems},\n  volume = {36},\n  number = {1},\n  year = {2016},\n  doi = {10.8569/337900}\n}\n\n@inproceedings{volkov2018,\n  author = {Volkov, Luca and Moreau, Zoë},\n  title = {{Agents for Verification: Lessons Learned}},\n  booktitle = {ACM SIGMOD Conference},\n  pages = {133--402},\n  year = {2018},\n  doi = {10.5626/203396}\n}\n\n@inproceedings{ibarra2017,\n  author = {Ibarra, Priya},\n  title = {{Long Context for Agents: Methods and Limits}},\n  booktitle = {Conference on Information and Knowledge Management},\n  pages = {205--404},\n  year = {2017}\n}\n\n@misc{bianchi2020,\n  author = {Bianchi, Kenji},\n  title = {{Retrieval for Schemas: Methods and Limits}},\n  howpublished = {arXiv preprint},\n  note = {arXiv:2012.22490},\n  year = {2020}\n}\n\n@inproceedings{brandt2023,\n  author = {Brandt, Oskar and Chen, Kwame and Bianchi, Tomasz and Eriksen, Yara},\n  title = {{Retrieval for Tables: An Evaluation}},\n  booktitle = {Proceedings of the VLDB Endowment Workshops},\n  pages = {194--408},\n  year = {2023},\n  doi = {10.6736/386887}\n}\n\n@inproceedings{kowalski2026,\n  author = {Kowalski, Hana and Raman, Clara and Chen, Theo and Moreau, Freya},\n  title = {{Agents\n\n[chunk:references_bib:c4]\nreferences.bib\nyear = {2022},\n  doi = {10.8186/709421}\n}\n\n@article{bianchi2017,\n  author = {Bianchi, Aiko},\n  title = {{Retrieval for Question Answering: Methods and Limits}},\n  journal = {Journal of Data Systems},\n  volume = {35},\n  number = {2},\n  year = {2017},\n  doi = {10.1688/251079}\n}\n\n@article{ibarra2023,\n  author = {Ibarra, Callum and Bianchi, Jonas and Raman, Rafael},\n  title = {{Retrieval for Evidence: Methods and Limits}},\n  journal = {Transactions on Information Retrieval},\n  volume = {6},\n  number = {1},\n  year = {2023}\n}\n\n@inproceedings{okada2024,\n  author = {Okada, Dmitri and Ibarra, Felix},\n  title = {{Agents for Long Context: Methods and Limits}},\n  booktitle = {ACM SIGMOD Conference},\n  pages = {264--420},\n  year = {2024},\n  doi = {10.4491/707530}\n}\n\n@article{mensah2019,\n  author = {Mensah, Freya},\n  title = {{Question Answering for Tables: An Evaluation}},\n  journal = {Computational Linguistics Review},\n  volume = {8},\n  number = {2},\n  year = {2019}\n}\n\n@inproceedings{rossi2018,\n  author = {Rossi, Nadia and Bianchi, Elias and Tanaka, Rafael and Fischer, Callum},\n  title = {{Retrieval for Tables: A Study}},\n  booktitle = {Conference on Information and Knowledge Management},\n  pages = {167--403},\n  year = {2018}\n}\n\n@article{sato2022,\n  author = {Sato, Zoë and Mensah, Hana and Nasser, Zoë},\n  title = {{Agents for Tables: An Evaluation}},\n  journal = {Transactions on Information Retr",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-02",
+     "text": "**Empirical Methods in Natural Language Processing** — 2 entries (moreau2018, moreau2026a) [chunk:references_bib:c1] [chunk:references_bib:c4]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:references_bib:c1",
+      "chunk:references_bib:c4"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:references_bib:c1]\nreferences.bib\n= {5},\n  year = {2019},\n  doi = {10.3413/698147}\n}\n\n@inproceedings{petrova2020,\n  author = {Petrova, Omar and Bianchi, Felix},\n  title = {{Tables for Agents: A Study}},\n  booktitle = {Proceedings of the VLDB Endowment Workshops},\n  pages = {137--407},\n  year = {2020}\n}\n\n@inproceedings{kowalski2018,\n  author = {Kowalski, Amara and Farouk, Zoë and Ibarra, Dmitri and Laurent, Bruno},\n  title = {{Question Answering for Schemas: An Evaluation}},\n  booktitle = {International Conference on Data Engineering},\n  pages = {319--414},\n  year = {2018},\n  doi = {10.8535/929093}\n}\n\n@inproceedings{mensah2023,\n  author = {Mensah, Clara and Chen, Tomasz and Eriksen, Kenji},\n  title = {{Retrieval for Verification: Methods and Limits}},\n  booktitle = {Proceedings of the VLDB Endowment Workshops},\n  pages = {93--402},\n  year = {2023},\n  doi = {10.8580/100438}\n}\n\n@inproceedings{moreau2018,\n  author = {Moreau, Tomasz and Nasser, Oskar and Bianchi, Ingrid},\n  title = {{Benchmarks for Question Answering: Methods and Limits}},\n  booktitle = {Empirical Methods in Natural Language Processing},\n  pages = {364--418},\n  year = {2018}\n}\n\n@inproceedings{haddad2018,\n  author = {Haddad, Tomasz and Iyer, Dmitri and Farouk, Elias and Farouk, Leila},\n  title = {{Benchmarks for Schemas: Lessons Learned}},\n  booktitle = {International Conference on Data Engineering},\n  pages = {343--403},\n  year = {2018}\n}\n\n@article{okada2016,\n  author = {Okada, Priya and Ibarra, Luca and Sato, Aiko},\n  title = {{Agents for Provenance: Methods and Limits}},\n  journal = {Computational Linguistics Review},\n  volume = {4},\n  number = {6},\n  year = {2016},\n  doi = {10.2891/853443}\n}\n\n@inproceedings{halvorsen2017,\n  author = {Halvorsen, Elias and Haddad, Aiko},\n  title = {{Retrieval for Documents: Lessons Learned}},\n  booktitle = {ACM SIGMOD Conference},\n  pages = {116--412},\n  year = {2017}\n}\n\n@misc{sato2016,\n  author = {Sato, Saanvi and Tanaka, Luca and Schulz, Omar},\n  title = {{Agents for Tables: Lessons Learned}},\n  howpublished = {arXiv preprint},\n  note = {arXiv:1604.16862},\n  year = {2016},\n  doi = {10.6894/791650}\n}\n\n@book{moreau2026,\n  author = {Moreau, Sofia and Iyer, Freya},\n  title = {{Provenance for Tables: Lessons Learned}},\n  publisher = {MIT Press},\n\n[chunk:references_bib:c4]\nreferences.bib\nyear = {2022},\n  doi = {10.8186/709421}\n}\n\n@article{bianchi2017,\n  author = {Bianchi, Aiko},\n  title = {{Retrieval for Question Answering: Methods and Limits}},\n  journal = {Journal of Data Systems},\n  volume = {35},\n  number = {2},\n  year = {2017},\n  doi = {10.1688/251079}\n}\n\n@article{ibarra2023,\n  author = {Ibarra, Callum and Bianchi, Jonas and Raman, Rafael},\n  title = {{Retrieval for Evidence: Methods and Limits}},\n  journal = {Transactions on Information Retrieval},\n  volume = {6},\n  number = {1},\n  year = {2023}\n}\n\n@inproceedings{okada2024,\n  author = {Okada, Dmitri and Ibarra, Felix},\n  title = {{Agents for Long Context: Methods and Limits}},\n  booktitle = {ACM SIGMOD Conference},\n  pages = {264--420},\n  year = {2024},\n  doi = {10.4491/707530}\n}\n\n@article{mensah2019,\n  author = {Mensah, Freya},\n  title = {{Question Answering for Tables: An Evaluation}},\n  journal = {Computational Linguistics Review},\n  volume = {8},\n  number = {2},\n  year = {2019}\n}\n\n@inproceedings{rossi2018,\n  author = {Rossi, Nadia and Bianchi, Elias and Tanaka, Rafael and Fischer, Callum},\n  title = {{Retrieval for Tables: A Study}},\n  booktitle = {Conference on Information and Knowledge Management},\n  pages = {167--403},\n  year = {2018}\n}\n\n@article{sato2022,\n  author = {Sato, Zoë and Mensah, Hana and Nasser, Zoë},\n  title = {{Agents for Tables: An Evaluation}},\n  journal = {Transactions on Information Retrieval},\n  volume = {16},\n  number = {5},\n  year = {2022},\n  doi = {10.1234/117763}\n}\n\n@inproceedings{moreau2026a,\n  author = {Moreau, Callum and Chen, Mei},\n  title = {{Long Context for Verification: Methods and Limits}},\n  booktitle = {Empirical Methods in Natural Language Processing},\n  pages = {141--417},\n  year = {2026}\n}\n\n@inproceedings{laurent2021,\n  author = {Laurent, Callum and Okada, Leila},\n  title = {{Verification for Tables: A Study}},\n  booktitle = {International Conference on Data Engineering},\n  pages = {236--410},\n  year = {2021}\n}\n\n@book{okafor2018,\n  author = {Okafor, Sofia},\n  title = {{Benchmarks for Long Context: Lessons Learned}},\n  publisher = {Cambridge University Press},\n  year = {2018}\n}\n\n@inproceedings{costa2019,\n  author = {Costa, Omar},\n  title = {{Parsing for",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 4,
+   "n_cited_factual": 4,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-ics-01",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_ics",
+   "gold_type": "number",
+   "unit": "hours",
+   "format": "ics",
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "In the Platform Team calendar, 15 hours of events took place in Room 4B in March 2026 (could not be verified).\n\nThe 13 Room 4B events in March 2026 were:\n\n- **Mar 2**: Architecture sync (09:45–10:45) — 60 min [chunk:team_calendar_ics:c0] [calc:f46515a8d64c]\n- **Mar 3**: Demo day prep (14:00–15:30) — 90 min [chunk:team_calendar_ics:c0] [calc:d89dfe4dbbec]\n- **Mar 5**: Backlog refinement (11:15–12:15) — 60 min [chunk:team_calendar_ics:c1] [calc:3790f3bc656f]\n- **Mar 9**: 1:1 (15:45–17:45) — 120 min [chunk:team_calendar_ics:c2] [calc:a259f63e0774]\n- **Mar 10**: Demo day prep (10:15–11:45) — 90 min [chunk:team_calendar_ics:c1] [calc:f040b03caa44]\n- **Mar 10**: Design review (13:45–15:45) — 120 min [chunk:team_calendar_ics:c2]\n- **Mar 11**: 1:1 (11:30–12:15) — 45 min [chunk:team_calendar_ics:c2] [calc:055e2b8860b9]\n- **Mar 13**: Architecture sync (11:45–12:30) — 45 min [chunk:team_calendar_ics:c3]\n- **Mar 16**: Daily standup (16:30–16:45) — 15 min [chunk:team_calendar_ics:c3] [calc:bcd55e8a7c72]\n\nTotal: 900 minutes = 15 hours [calc:25403f01cfeb] [calc:2384bba15851]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    15.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": null,
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "In the Platform Team calendar, 15 hours of events took place in Room 4B in March 2026.\n\nThe 13 Room 4B events in March 2026 were:\n\n- **Mar 2**: Architecture sync (09:45–10:45) — 60 min\n- **Mar 3**: Demo day prep (14:00–15:30) — 90 min\n- **Mar 5**: Backlog refinement (11:15–12:15) — 60 min\n- **Mar 9**: 1:1 (15:45–17:45) — 120 min\n- **Mar 10**: Demo day prep (10:15–11:45) — 90 min\n- **Mar 10**: Design review (13:45–15:45) — 120 min\n- **Mar 11**: 1:1 (11:30–12:15) — 45 min\n- **Mar 13**: Architecture sync (11:45–12:30) — 45 min\n- **Mar 16**: Daily standup (16:30–16:45) — 15 min\n- **Mar 19**: Daily standup (09:15–09:30) — 15 min\n- **Mar 20**: Sprint planning (15:15–17:15) — 120 min\n- **Mar 23**: Sprint planning (13:30–15:00) — 90 min\n- **Mar 30**: Sprint planning (15:30–16:00) — 30 min\n\nTotal: 900 minutes = 15 hours [calc:25403f01cfeb] [calc:2384bba15851]",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 15,
+     "cited": 1,
+     "uncited": 14
+    },
+    "final": {
+     "claims": 11,
+     "cited": 10
+    },
+    "statuses": {
+     "verified": 9,
+     "revised": 0,
+     "removed": 4,
+     "unchecked": 1,
+     "failed_kept": 1
+    },
+    "cited_by_verifier": 9,
+    "text_changed": 0,
+    "lead": "failed_kept",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 11,
+     "mismatch": 1,
+     "unconfirmed": 0,
+     "unverifiable": 6,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 13,
+     "cached_recomputes": 1,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 1,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 5,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 15,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 11,
+   "ver_final_cited": 10,
+   "ver_cited_by_verifier": 9,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 11,
+   "ver_numbers_mismatch": 1,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 6,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 13,
+   "ver_work_cached_recomputes": 1,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 1,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 5,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 86,
+   "steps": 117,
+   "tokens": 1062142,
+   "cost_usd": 0.0,
+   "gpu_s": 342.0191780393943,
+   "latency_s": 199.216,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "team_calendar.ics"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 9,
+    "revised": 0,
+    "removed": 4,
+    "unchecked": 1,
+    "failed_kept": 1
+   },
+   "cited": [
+    {
+     "qid": "devformat-ics-01",
+     "text": "**Mar 2**: Architecture sync (09:45–10:45) — 60 min [chunk:team_calendar_ics:c0] [calc:f46515a8d64c]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:team_calendar_ics:c0",
+      "calc:f46515a8d64c"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:team_calendar_ics:c0]\nteam_calendar.ics\nBEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Kestrel Groupware//Calendar 8.1//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:Platform Team\r\nX-WR-TIMEZONE:Europe/Berlin\r\nBEGIN:VTIMEZONE\r\nTZID:Europe/Berlin\r\nBEGIN:DAYLIGHT\r\nTZOFFSETFROM:+0100\r\nTZOFFSETTO:+0200\r\nTZNAME:CEST\r\nDTSTART:19700329T020000\r\nRRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU\r\nEND:DAYLIGHT\r\nBEGIN:STANDARD\r\nTZOFFSETFROM:+0200\r\nTZOFFSETTO:+0100\r\nTZNAME:CET\r\nDTSTART:19701025T030000\r\nRRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU\r\nEND:STANDARD\r\nEND:VTIMEZONE\r\nBEGIN:VEVENT\r\nUID:9ec954de-75bd-4f57-8483-5d6bec9da83b@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260302T094500\r\nDTEND;TZID=Europe/Berlin:20260302T104500\r\nSUMMARY:Architecture sync\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Ben Kaplan:mailto:ben.kaplan@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nDESCRIPTION:Agenda and notes for architecture sync are in the team wiki und\r\n er Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:f1c8ee3f-19a3-4755-aaaf-02db44f1adb4@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260302T124500\r\nDTEND;TZID=Europe/Berlin:20260302T141500\r\nSUMMARY:Incident review\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Lotte Visser:mailto:lotte.visser@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nDESCRIPTION:Agenda and notes for incident review are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:f131f0f5-15e0-4849-86bd-175820b7ab1d@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260302T143000\r\nDTEND;TZID=Europe/Berlin:20260302T150000\r\nSUMMARY:Sprint planning\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Lotte Visser:mailto:lotte.visser@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nDESCRIPTION:Agenda and notes for sprint planning are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:963a3aed-9576-4860-a19f-2c96c81bea8d@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260303T090000\r\nDTEND;TZID=Europe/Berlin:20260303T103000\r\nSUMMARY:Incident review\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Ben Kaplan:mailto:ben.kaplan@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nDESCRIPTION:Agenda and notes for incident review are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:e3c81c06-1a70-487f-bb79-cd194d4aa276@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260303T140000\r\nDTEND;TZID=Europe/Berlin:20260303T153000\r\nSUMMARY:Demo day prep\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Samuel Adeyemi:mailto:samuel.adeyemi@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nDESCRIPTION:Agenda and notes for demo day prep are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:6502499e-400d-46d8-89a6-2df3ad7ecfb2@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260304T140000\r\nDTEND;TZID=Europe/Berlin:20260304T144500\r\nSUMMARY:Design review\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Chiara Russo:mailto:chiara.russo@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nDESCRIPTION:Agenda and notes for design review are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:cda03061-b979-4fdc-b842-6e9a5383043c@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260305T111500\r\nDTEND;TZID=Europe/Berlin:20260305T121500\r\nSUMMARY:Backlog refinement\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Lotte Visser:mailto:lotte.visser@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nDESCRIPTION:Agenda and notes for backlog refinement are in the team wiki un\r\n der Platform/2026/03. Please add discussion\n\n[calc:f46515a8d64c]\n60 = 60",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-ics-01",
+     "text": "**Mar 3**: Demo day prep (14:00–15:30) — 90 min [chunk:team_calendar_ics:c0] [calc:d89dfe4dbbec]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:team_calendar_ics:c0",
+      "calc:d89dfe4dbbec"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:team_calendar_ics:c0]\nteam_calendar.ics\nBEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Kestrel Groupware//Calendar 8.1//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:Platform Team\r\nX-WR-TIMEZONE:Europe/Berlin\r\nBEGIN:VTIMEZONE\r\nTZID:Europe/Berlin\r\nBEGIN:DAYLIGHT\r\nTZOFFSETFROM:+0100\r\nTZOFFSETTO:+0200\r\nTZNAME:CEST\r\nDTSTART:19700329T020000\r\nRRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU\r\nEND:DAYLIGHT\r\nBEGIN:STANDARD\r\nTZOFFSETFROM:+0200\r\nTZOFFSETTO:+0100\r\nTZNAME:CET\r\nDTSTART:19701025T030000\r\nRRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU\r\nEND:STANDARD\r\nEND:VTIMEZONE\r\nBEGIN:VEVENT\r\nUID:9ec954de-75bd-4f57-8483-5d6bec9da83b@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260302T094500\r\nDTEND;TZID=Europe/Berlin:20260302T104500\r\nSUMMARY:Architecture sync\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Ben Kaplan:mailto:ben.kaplan@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nDESCRIPTION:Agenda and notes for architecture sync are in the team wiki und\r\n er Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:f1c8ee3f-19a3-4755-aaaf-02db44f1adb4@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260302T124500\r\nDTEND;TZID=Europe/Berlin:20260302T141500\r\nSUMMARY:Incident review\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Lotte Visser:mailto:lotte.visser@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nDESCRIPTION:Agenda and notes for incident review are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:f131f0f5-15e0-4849-86bd-175820b7ab1d@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260302T143000\r\nDTEND;TZID=Europe/Berlin:20260302T150000\r\nSUMMARY:Sprint planning\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Lotte Visser:mailto:lotte.visser@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nDESCRIPTION:Agenda and notes for sprint planning are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:963a3aed-9576-4860-a19f-2c96c81bea8d@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260303T090000\r\nDTEND;TZID=Europe/Berlin:20260303T103000\r\nSUMMARY:Incident review\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Ben Kaplan:mailto:ben.kaplan@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nDESCRIPTION:Agenda and notes for incident review are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:e3c81c06-1a70-487f-bb79-cd194d4aa276@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260303T140000\r\nDTEND;TZID=Europe/Berlin:20260303T153000\r\nSUMMARY:Demo day prep\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Samuel Adeyemi:mailto:samuel.adeyemi@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nDESCRIPTION:Agenda and notes for demo day prep are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:6502499e-400d-46d8-89a6-2df3ad7ecfb2@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260304T140000\r\nDTEND;TZID=Europe/Berlin:20260304T144500\r\nSUMMARY:Design review\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Chiara Russo:mailto:chiara.russo@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nDESCRIPTION:Agenda and notes for design review are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:cda03061-b979-4fdc-b842-6e9a5383043c@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260305T111500\r\nDTEND;TZID=Europe/Berlin:20260305T121500\r\nSUMMARY:Backlog refinement\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Lotte Visser:mailto:lotte.visser@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nDESCRIPTION:Agenda and notes for backlog refinement are in the team wiki un\r\n der Platform/2026/03. Please add discussion\n\n[calc:d89dfe4dbbec]\n(15 * 60 + 30) - (14 * 60 + 0) = 90",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-ics-01",
+     "text": "**Mar 5**: Backlog refinement (11:15–12:15) — 60 min [chunk:team_calendar_ics:c1] [calc:3790f3bc656f]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:team_calendar_ics:c1",
+      "calc:3790f3bc656f"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:team_calendar_ics:c1]\nteam_calendar.ics\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nDESCRIPTION:Agenda and notes for design review are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:cda03061-b979-4fdc-b842-6e9a5383043c@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260305T111500\r\nDTEND;TZID=Europe/Berlin:20260305T121500\r\nSUMMARY:Backlog refinement\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Lotte Visser:mailto:lotte.visser@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nDESCRIPTION:Agenda and notes for backlog refinement are in the team wiki un\r\n der Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:da864774-2e83-4791-93fa-34b8cc9cc59c@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260305T143000\r\nDTEND;TZID=Europe/Berlin:20260305T151500\r\nSUMMARY:Backlog refinement\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Dana Whitfield:mailto:dana.whitfield@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nDESCRIPTION:Agenda and notes for backlog refinement are in the team wiki un\r\n der Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:ba69bbdf-23c2-46f1-92c1-e09f930bcab8@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260306T121500\r\nDTEND;TZID=Europe/Berlin:20260306T134500\r\nSUMMARY:Architecture sync\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Samuel Adeyemi:mailto:samuel.adeyemi@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nDESCRIPTION:Agenda and notes for architecture sync are in the team wiki und\r\n er Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:2bba3ec1-8462-4fdd-b649-f04aa10ca1f0@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260309T154500\r\nDTEND;TZID=Europe/Berlin:20260309T174500\r\nSUMMARY:1:1\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Arjun Mehta:mailto:arjun.mehta@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nDESCRIPTION:Agenda and notes for 1:1 are in the team wiki under Platform/20\r\n 26/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:b4980a51-6287-4394-a9db-aaf2232e0aa1@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260310T101500\r\nDTEND;TZID=Europe/Berlin:20260310T114500\r\nSUMMARY:Demo day prep\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Lotte Visser:mailto:lotte.visser@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nDESCRIPTION:Agenda and notes for demo day prep are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:c51dc872-78cd-4f1a-a5e4-46beff592742@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260310T134500\r\nDTEND;TZID=Europe/Berlin:20260310T154500\r\nSUMMARY:Design review\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Samuel Adeyemi:mailto:samuel.adeyemi@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nDESCRIPTION:Agenda and notes for design review are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:ba8fcf20-9346-4468-89bb-98ae33f59bca@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260311T113000\r\nDTEND;TZID=Europe/Berlin:20260311T121500\r\nSUMMARY:1:1\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Dana Whitfield:mailto:dana.whitfield@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nDESCRIPTION:Agenda and notes for 1:1 are in the team wiki under Platform/20\r\n 26/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:02b18ec5-0efd-4ee2-9380-41c6157c553e@kestrel.example\n\n[calc:3790f3bc656f]\n(12 * 60 + 15) - (11 * 60 + 15) = 60",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-ics-01",
+     "text": "**Mar 9**: 1:1 (15:45–17:45) — 120 min [chunk:team_calendar_ics:c2] [calc:a259f63e0774]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:team_calendar_ics:c2",
+      "calc:a259f63e0774"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:team_calendar_ics:c2]\nteam_calendar.ics\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nDESCRIPTION:Agenda and notes for design review are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:ba8fcf20-9346-4468-89bb-98ae33f59bca@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260311T113000\r\nDTEND;TZID=Europe/Berlin:20260311T121500\r\nSUMMARY:1:1\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Dana Whitfield:mailto:dana.whitfield@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nDESCRIPTION:Agenda and notes for 1:1 are in the team wiki under Platform/20\r\n 26/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:02b18ec5-0efd-4ee2-9380-41c6157c553e@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260311T144500\r\nDTEND;TZID=Europe/Berlin:20260311T150000\r\nSUMMARY:Daily standup\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Lotte Visser:mailto:lotte.visser@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nDESCRIPTION:Agenda and notes for daily standup are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:823a8f3c-1aa6-433f-9668-f2c0e29af4bf@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260312T144500\r\nDTEND;TZID=Europe/Berlin:20260312T154500\r\nSUMMARY:Incident review\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Dana Whitfield:mailto:dana.whitfield@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nDESCRIPTION:Agenda and notes for incident review are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:0a85d92a-641d-4f6d-aee2-9ef44d92ec9c@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260313T114500\r\nDTEND;TZID=Europe/Berlin:20260313T123000\r\nSUMMARY:Architecture sync\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Lotte Visser:mailto:lotte.visser@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nDESCRIPTION:Agenda and notes for architecture sync are in the team wiki und\r\n er Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:6c1ade24-1439-4f51-af14-f71c23a49480@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260316T103000\r\nDTEND;TZID=Europe/Berlin:20260316T110000\r\nSUMMARY:Backlog refinement\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Samuel Adeyemi:mailto:samuel.adeyemi@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nDESCRIPTION:Agenda and notes for backlog refinement are in the team wiki un\r\n der Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:f0be4fe6-f8ee-4ece-9c41-8bb86f87e69f@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260316T163000\r\nDTEND;TZID=Europe/Berlin:20260316T164500\r\nSUMMARY:Daily standup\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Dana Whitfield:mailto:dana.whitfield@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nDESCRIPTION:Agenda and notes for daily standup are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:69a923e0-05a3-4b37-b130-d7186fa27f6b@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260317T114500\r\nDTEND;TZID=Europe/Berlin:20260317T124500\r\nSUMMARY:Incident review\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Arjun Mehta:mailto:arjun.mehta@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nDESCRIPTION:Agenda and notes for incident review are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:b5add840-f9af-41b0-b8ec-542ac18f500b@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260317T151500\r\nDTEND;TZID=Europe/Berlin:20260317T161500\r\nSUMMARY:Incident review\n\n[calc:a259f63e0774]\n(17 * 60 + 45) - (15 * 60 + 45) = 120",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-ics-01",
+     "text": "**Mar 10**: Demo day prep (10:15–11:45) — 90 min [chunk:team_calendar_ics:c1] [calc:f040b03caa44]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:team_calendar_ics:c1",
+      "calc:f040b03caa44"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:team_calendar_ics:c1]\nteam_calendar.ics\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nDESCRIPTION:Agenda and notes for design review are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:cda03061-b979-4fdc-b842-6e9a5383043c@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260305T111500\r\nDTEND;TZID=Europe/Berlin:20260305T121500\r\nSUMMARY:Backlog refinement\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Lotte Visser:mailto:lotte.visser@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nDESCRIPTION:Agenda and notes for backlog refinement are in the team wiki un\r\n der Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:da864774-2e83-4791-93fa-34b8cc9cc59c@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260305T143000\r\nDTEND;TZID=Europe/Berlin:20260305T151500\r\nSUMMARY:Backlog refinement\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Dana Whitfield:mailto:dana.whitfield@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nDESCRIPTION:Agenda and notes for backlog refinement are in the team wiki un\r\n der Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:ba69bbdf-23c2-46f1-92c1-e09f930bcab8@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260306T121500\r\nDTEND;TZID=Europe/Berlin:20260306T134500\r\nSUMMARY:Architecture sync\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Samuel Adeyemi:mailto:samuel.adeyemi@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nDESCRIPTION:Agenda and notes for architecture sync are in the team wiki und\r\n er Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:2bba3ec1-8462-4fdd-b649-f04aa10ca1f0@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260309T154500\r\nDTEND;TZID=Europe/Berlin:20260309T174500\r\nSUMMARY:1:1\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Arjun Mehta:mailto:arjun.mehta@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nDESCRIPTION:Agenda and notes for 1:1 are in the team wiki under Platform/20\r\n 26/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:b4980a51-6287-4394-a9db-aaf2232e0aa1@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260310T101500\r\nDTEND;TZID=Europe/Berlin:20260310T114500\r\nSUMMARY:Demo day prep\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Lotte Visser:mailto:lotte.visser@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nDESCRIPTION:Agenda and notes for demo day prep are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:c51dc872-78cd-4f1a-a5e4-46beff592742@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260310T134500\r\nDTEND;TZID=Europe/Berlin:20260310T154500\r\nSUMMARY:Design review\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Samuel Adeyemi:mailto:samuel.adeyemi@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nDESCRIPTION:Agenda and notes for design review are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:ba8fcf20-9346-4468-89bb-98ae33f59bca@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260311T113000\r\nDTEND;TZID=Europe/Berlin:20260311T121500\r\nSUMMARY:1:1\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Dana Whitfield:mailto:dana.whitfield@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nDESCRIPTION:Agenda and notes for 1:1 are in the team wiki under Platform/20\r\n 26/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:02b18ec5-0efd-4ee2-9380-41c6157c553e@kestrel.example\n\n[calc:f040b03caa44]\n(11 * 60 + 45) - (10 * 60 + 15) = 90",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-ics-01",
+     "text": "**Mar 10**: Design review (13:45–15:45) — 120 min [chunk:team_calendar_ics:c2]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:team_calendar_ics:c2"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:team_calendar_ics:c2]\nteam_calendar.ics\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nDESCRIPTION:Agenda and notes for design review are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:ba8fcf20-9346-4468-89bb-98ae33f59bca@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260311T113000\r\nDTEND;TZID=Europe/Berlin:20260311T121500\r\nSUMMARY:1:1\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Dana Whitfield:mailto:dana.whitfield@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nDESCRIPTION:Agenda and notes for 1:1 are in the team wiki under Platform/20\r\n 26/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:02b18ec5-0efd-4ee2-9380-41c6157c553e@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260311T144500\r\nDTEND;TZID=Europe/Berlin:20260311T150000\r\nSUMMARY:Daily standup\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Lotte Visser:mailto:lotte.visser@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nDESCRIPTION:Agenda and notes for daily standup are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:823a8f3c-1aa6-433f-9668-f2c0e29af4bf@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260312T144500\r\nDTEND;TZID=Europe/Berlin:20260312T154500\r\nSUMMARY:Incident review\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Dana Whitfield:mailto:dana.whitfield@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nDESCRIPTION:Agenda and notes for incident review are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:0a85d92a-641d-4f6d-aee2-9ef44d92ec9c@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260313T114500\r\nDTEND;TZID=Europe/Berlin:20260313T123000\r\nSUMMARY:Architecture sync\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Lotte Visser:mailto:lotte.visser@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nDESCRIPTION:Agenda and notes for architecture sync are in the team wiki und\r\n er Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:6c1ade24-1439-4f51-af14-f71c23a49480@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260316T103000\r\nDTEND;TZID=Europe/Berlin:20260316T110000\r\nSUMMARY:Backlog refinement\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Samuel Adeyemi:mailto:samuel.adeyemi@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nDESCRIPTION:Agenda and notes for backlog refinement are in the team wiki un\r\n der Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:f0be4fe6-f8ee-4ece-9c41-8bb86f87e69f@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260316T163000\r\nDTEND;TZID=Europe/Berlin:20260316T164500\r\nSUMMARY:Daily standup\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Dana Whitfield:mailto:dana.whitfield@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nDESCRIPTION:Agenda and notes for daily standup are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:69a923e0-05a3-4b37-b130-d7186fa27f6b@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260317T114500\r\nDTEND;TZID=Europe/Berlin:20260317T124500\r\nSUMMARY:Incident review\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Arjun Mehta:mailto:arjun.mehta@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nDESCRIPTION:Agenda and notes for incident review are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:b5add840-f9af-41b0-b8ec-542ac18f500b@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260317T151500\r\nDTEND;TZID=Europe/Berlin:20260317T161500\r\nSUMMARY:Incident review",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-ics-01",
+     "text": "**Mar 11**: 1:1 (11:30–12:15) — 45 min [chunk:team_calendar_ics:c2] [calc:055e2b8860b9]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:team_calendar_ics:c2",
+      "calc:055e2b8860b9"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:team_calendar_ics:c2]\nteam_calendar.ics\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nDESCRIPTION:Agenda and notes for design review are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:ba8fcf20-9346-4468-89bb-98ae33f59bca@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260311T113000\r\nDTEND;TZID=Europe/Berlin:20260311T121500\r\nSUMMARY:1:1\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Dana Whitfield:mailto:dana.whitfield@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nDESCRIPTION:Agenda and notes for 1:1 are in the team wiki under Platform/20\r\n 26/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:02b18ec5-0efd-4ee2-9380-41c6157c553e@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260311T144500\r\nDTEND;TZID=Europe/Berlin:20260311T150000\r\nSUMMARY:Daily standup\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Lotte Visser:mailto:lotte.visser@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nDESCRIPTION:Agenda and notes for daily standup are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:823a8f3c-1aa6-433f-9668-f2c0e29af4bf@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260312T144500\r\nDTEND;TZID=Europe/Berlin:20260312T154500\r\nSUMMARY:Incident review\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Dana Whitfield:mailto:dana.whitfield@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nDESCRIPTION:Agenda and notes for incident review are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:0a85d92a-641d-4f6d-aee2-9ef44d92ec9c@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260313T114500\r\nDTEND;TZID=Europe/Berlin:20260313T123000\r\nSUMMARY:Architecture sync\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Lotte Visser:mailto:lotte.visser@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nDESCRIPTION:Agenda and notes for architecture sync are in the team wiki und\r\n er Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:6c1ade24-1439-4f51-af14-f71c23a49480@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260316T103000\r\nDTEND;TZID=Europe/Berlin:20260316T110000\r\nSUMMARY:Backlog refinement\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Samuel Adeyemi:mailto:samuel.adeyemi@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nDESCRIPTION:Agenda and notes for backlog refinement are in the team wiki un\r\n der Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:f0be4fe6-f8ee-4ece-9c41-8bb86f87e69f@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260316T163000\r\nDTEND;TZID=Europe/Berlin:20260316T164500\r\nSUMMARY:Daily standup\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Dana Whitfield:mailto:dana.whitfield@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nDESCRIPTION:Agenda and notes for daily standup are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:69a923e0-05a3-4b37-b130-d7186fa27f6b@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260317T114500\r\nDTEND;TZID=Europe/Berlin:20260317T124500\r\nSUMMARY:Incident review\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Arjun Mehta:mailto:arjun.mehta@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nDESCRIPTION:Agenda and notes for incident review are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:b5add840-f9af-41b0-b8ec-542ac18f500b@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260317T151500\r\nDTEND;TZID=Europe/Berlin:20260317T161500\r\nSUMMARY:Incident review\n\n[calc:055e2b8860b9]\n12*60+15 - (11*60+30) = 45",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-ics-01",
+     "text": "**Mar 13**: Architecture sync (11:45–12:30) — 45 min [chunk:team_calendar_ics:c3]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:team_calendar_ics:c3"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:team_calendar_ics:c3]\nteam_calendar.ics\nare in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:69a923e0-05a3-4b37-b130-d7186fa27f6b@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260317T114500\r\nDTEND;TZID=Europe/Berlin:20260317T124500\r\nSUMMARY:Incident review\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Arjun Mehta:mailto:arjun.mehta@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nDESCRIPTION:Agenda and notes for incident review are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:b5add840-f9af-41b0-b8ec-542ac18f500b@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260317T151500\r\nDTEND;TZID=Europe/Berlin:20260317T161500\r\nSUMMARY:Incident review\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Samuel Adeyemi:mailto:samuel.adeyemi@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nDESCRIPTION:Agenda and notes for incident review are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:a6ba2e7a-cb44-45ff-a678-27dee6fb8ee8@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260318T093000\r\nDTEND;TZID=Europe/Berlin:20260318T094500\r\nSUMMARY:Daily standup\r\nLOCATION:Atrium\r\nORGANIZER;CN=Arjun Mehta:mailto:arjun.mehta@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nDESCRIPTION:Agenda and notes for daily standup are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:0e09f403-bbd2-4796-ac4c-9d8279ff6d85@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260318T161500\r\nDTEND;TZID=Europe/Berlin:20260318T163000\r\nSUMMARY:Daily standup\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Dana Whitfield:mailto:dana.whitfield@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nDESCRIPTION:Agenda and notes for daily standup are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:7c922971-4be8-4a97-a8af-444bee4c87db@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260319T091500\r\nDTEND;TZID=Europe/Berlin:20260319T093000\r\nSUMMARY:Daily standup\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Samuel Adeyemi:mailto:samuel.adeyemi@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nDESCRIPTION:Agenda and notes for daily standup are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:3647784e-1edf-4467-ab5b-30a18ec70ded@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260319T094500\r\nDTEND;TZID=Europe/Berlin:20260319T104500\r\nSUMMARY:Architecture sync\r\nLOCATION:Atrium\r\nORGANIZER;CN=Ben Kaplan:mailto:ben.kaplan@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nDESCRIPTION:Agenda and notes for architecture sync are in the team wiki und\r\n er Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:f62474d5-bc53-4f03-8763-4dce24a7a8b0@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260319T113000\r\nDTEND;TZID=Europe/Berlin:20260319T130000\r\nSUMMARY:Sprint planning\r\nLOCATION:Zoom\r\nORGANIZER;CN=Arjun Mehta:mailto:arjun.mehta@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nDESCRIPTION:Agenda and notes for sprint planning are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:71b0394d-7e0b-4dee-80f7-30ae89af1883@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260320T130000\r\nDTEND;TZID=Europe/Berlin:20260320T143000\r\nSUMMARY:Sprint",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-ics-01",
+     "text": "**Mar 16**: Daily standup (16:30–16:45) — 15 min [chunk:team_calendar_ics:c3] [calc:bcd55e8a7c72]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:team_calendar_ics:c3",
+      "calc:bcd55e8a7c72"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:team_calendar_ics:c3]\nteam_calendar.ics\nare in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:69a923e0-05a3-4b37-b130-d7186fa27f6b@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260317T114500\r\nDTEND;TZID=Europe/Berlin:20260317T124500\r\nSUMMARY:Incident review\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Arjun Mehta:mailto:arjun.mehta@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nDESCRIPTION:Agenda and notes for incident review are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:b5add840-f9af-41b0-b8ec-542ac18f500b@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260317T151500\r\nDTEND;TZID=Europe/Berlin:20260317T161500\r\nSUMMARY:Incident review\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Samuel Adeyemi:mailto:samuel.adeyemi@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nDESCRIPTION:Agenda and notes for incident review are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:a6ba2e7a-cb44-45ff-a678-27dee6fb8ee8@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260318T093000\r\nDTEND;TZID=Europe/Berlin:20260318T094500\r\nSUMMARY:Daily standup\r\nLOCATION:Atrium\r\nORGANIZER;CN=Arjun Mehta:mailto:arjun.mehta@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nDESCRIPTION:Agenda and notes for daily standup are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:0e09f403-bbd2-4796-ac4c-9d8279ff6d85@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260318T161500\r\nDTEND;TZID=Europe/Berlin:20260318T163000\r\nSUMMARY:Daily standup\r\nLOCATION:Room 2A\r\nORGANIZER;CN=Dana Whitfield:mailto:dana.whitfield@kestrel.example\r\nATTENDEE;CN=Ben Kaplan;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:ben.ka\r\n plan@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nDESCRIPTION:Agenda and notes for daily standup are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:7c922971-4be8-4a97-a8af-444bee4c87db@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260319T091500\r\nDTEND;TZID=Europe/Berlin:20260319T093000\r\nSUMMARY:Daily standup\r\nLOCATION:Room 4B\r\nORGANIZER;CN=Samuel Adeyemi:mailto:samuel.adeyemi@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Dana Whitfield;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:da\r\n na.whitfield@kestrel.example\r\nDESCRIPTION:Agenda and notes for daily standup are in the team wiki under P\r\n latform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:3647784e-1edf-4467-ab5b-30a18ec70ded@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260319T094500\r\nDTEND;TZID=Europe/Berlin:20260319T104500\r\nSUMMARY:Architecture sync\r\nLOCATION:Atrium\r\nORGANIZER;CN=Ben Kaplan:mailto:ben.kaplan@kestrel.example\r\nATTENDEE;CN=Arjun Mehta;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:arjun\r\n .mehta@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nDESCRIPTION:Agenda and notes for architecture sync are in the team wiki und\r\n er Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:f62474d5-bc53-4f03-8763-4dce24a7a8b0@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260319T113000\r\nDTEND;TZID=Europe/Berlin:20260319T130000\r\nSUMMARY:Sprint planning\r\nLOCATION:Zoom\r\nORGANIZER;CN=Arjun Mehta:mailto:arjun.mehta@kestrel.example\r\nATTENDEE;CN=Chiara Russo;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:chia\r\n ra.russo@kestrel.example\r\nATTENDEE;CN=Samuel Adeyemi;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:sa\r\n muel.adeyemi@kestrel.example\r\nATTENDEE;CN=Lotte Visser;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:lott\r\n e.visser@kestrel.example\r\nDESCRIPTION:Agenda and notes for sprint planning are in the team wiki under\r\n  Platform/2026/03. Please add discussion points beforehand.\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:71b0394d-7e0b-4dee-80f7-30ae89af1883@kestrel.example\r\nDTSTAMP:20260301T080000Z\r\nDTSTART;TZID=Europe/Berlin:20260320T130000\r\nDTEND;TZID=Europe/Berlin:20260320T143000\r\nSUMMARY:Sprint\n\n[calc:bcd55e8a7c72]\n16*60+45 - (16*60+30) = 15",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-ics-01",
+     "text": "Total: 900 minutes = 15 hours [calc:25403f01cfeb] [calc:2384bba15851]",
+     "status": "unchecked",
+     "evidence_ids": [
+      "calc:25403f01cfeb",
+      "calc:2384bba15851"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:25403f01cfeb]\n60 + 90 + 60 + 120 + 90 + 120 + 45 + 45 + 15 + 15 + 120 + 90 + 30 = 900\n\n[calc:2384bba15851]\n900 / 60 = 15",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 11,
+   "n_cited_factual": 10,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-ics-02",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_ics",
+   "gold_type": "number",
+   "unit": "events",
+   "format": "ics",
+   "difficulty": "easy",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data — the sources do not contain: The specific evidence chunks for the 20 events listed in the draft answer (e.g., chunks for Apr 2, Apr 3, Apr 6, Apr 7, Apr 9, Apr 13, Apr 20, Apr 22, Apr 24, Apr 27, Apr 28, Apr 29) are not provided in the cited evidence.; Verification that Dana Whitfield is listed as an attendee (not organizer) in the missing chunks.; Verification that no other events in April 2026 list Dana Whitfield as an attendee are present in the provided chunks.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "draft_source": null,
+   "draft_correct": null,
+   "draft_correct_secondary": null,
+   "draft_score": null,
+   "draft_method": null,
+   "draft_needs_judge": false,
+   "draft_transition": null,
+   "verification_summary": null,
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "simple",
+   "tool_calls": 14,
+   "steps": 18,
+   "tokens": 174119,
+   "cost_usd": 0.0,
+   "gpu_s": 208.4650697922334,
+   "latency_s": 208.636,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "team_calendar.ics"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 1,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": false,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-srt-01",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_srt",
+   "gold_type": "number",
+   "unit": "cues",
+   "format": "srt",
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "There are 48 subtitle cues in the pilot episode spoken by MARA [sql:7a23fd38f769].",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    48.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": "counted_noun",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "There are 48 subtitle cues in the pilot episode spoken by MARA [sql:7a23fd38f769].",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 1,
+     "cited": 1,
+     "uncited": 0
+    },
+    "final": {
+     "claims": 1,
+     "cited": 1
+    },
+    "statuses": {
+     "verified": 1,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 0,
+    "lead": "verified",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 1,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 1,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 0,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 1,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 1,
+   "ver_final_cited": 1,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 1,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 1,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 0,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 4,
+   "steps": 7,
+   "tokens": 18219,
+   "cost_usd": 0.0,
+   "gpu_s": 9.354743039235473,
+   "latency_s": 9.447,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "pilot_episode.srt"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 1,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "devformat-srt-01",
+     "text": "There are 48 subtitle cues in the pilot episode spoken by MARA [sql:7a23fd38f769].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:7a23fd38f769"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:7a23fd38f769]\nSQL: SELECT COUNT(*) FROM pilot_episode__subtitles WHERE text LIKE 'MARA:%'\nCOUNT(*)\n48\nrow_count: 1\nlineage: pilot_episode__subtitles=48",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 1,
+   "n_cited_factual": 1,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-srt-02",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_srt",
+   "gold_type": "number",
+   "unit": "s",
+   "format": "srt",
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The total on-screen time of subtitle cues in episode 2 that start at or after 00:10:00 and before 00:20:00 is approximately **257.75 seconds** (or about 4 minutes and 18 seconds), across 97 subtitle cues [sql:6a4faa3a3491].",
+   "needs_judge": true,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    2.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": true,
+   "method": "number_ambiguous_nojudge",
+   "signal": null,
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "draft_source": "record",
+   "draft_answer": "The total on-screen time of subtitle cues in episode 2 that start at or after 00:10:00 and before 00:20:00 is approximately **257.75 seconds** (or about 4 minutes and 18 seconds), across 97 subtitle cues [sql:6a4faa3a3491].",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "number_ambiguous_nojudge",
+   "draft_needs_judge": true,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 1,
+     "cited": 1,
+     "uncited": 0
+    },
+    "final": {
+     "claims": 1,
+     "cited": 1
+    },
+    "statuses": {
+     "verified": 1,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 0,
+    "lead": "verified",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 5,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 1,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 0,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 1,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 1,
+   "ver_final_cited": 1,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 5,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 1,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 0,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 8,
+   "steps": 12,
+   "tokens": 37254,
+   "cost_usd": 0.0,
+   "gpu_s": 24.01745403930545,
+   "latency_s": 24.151,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "episode_02.srt"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 1,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "devformat-srt-02",
+     "text": "The total on-screen time of subtitle cues in episode 2 that start at or after 00:10:00 and before 00:20:00 is approximately **257.75 seconds** (or about 4 minutes and 18 seconds), across 97 subtitle cues [sql:6a4faa3a3491].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:6a4faa3a3491"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:6a4faa3a3491]\nSQL: WITH filtered AS (\n  SELECT \n    start_time,\n    end_time,\n    (CAST(substr(start_time, 1, 2) AS INTEGER) * 3600 \n     + CAST(substr(start_time, 4, 2) AS INTEGER) * 60 \n     + CAST(substr(start_time, 7, 2) AS INTEGER) \n     + CAST(substr(start_time, 10, 4) AS INTEGER) / 1000.0) AS start_seconds,\n    (CAST(substr(end_time, 1, 2) AS INTEGER) * 3600 \n     + CAST(substr(end_time, 4, 2) AS INTEGER) * 60 \n     + CAST(substr(end_time, 7, 2) AS INTEGER) \n     + CAST(substr(end_time, 10, 4) AS INTEGER) / 1000.0) AS end_seconds\n  FROM episode_02__subtitles\n  WHERE start_time >= '00:10:00,000' AND start_time < '00:20:00,000'\n)\nSELECT \n  COUNT(*) AS num_cues,\n  SUM(end_seconds - start_seconds) AS total_seconds\nFROM filtered\nnum_cues | total_seconds\n97 | 257.74799999999937\nrow_count: 1\nlineage note: queries with WITH (CTEs) are not traced",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 1,
+   "n_cited_factual": 1,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-vcf-01",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_vcf",
+   "gold_type": "number",
+   "unit": "contacts",
+   "format": "vcf",
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "Based on the vendors.vcf file, there are **4 contacts** who work for Lumen Freight:\n\n- **Rafael Petrova** – Account Manager [chunk:vendors_vcf:c0]\n- **Hana Schulz** – Partner [chunk:vendors_vcf:c0]\n- **Ingrid Rossi** – Account Manager [chunk:vendors_vcf:c0]\n- **Kwame Moreau** – Partner [chunk:vendors_vcf:c1]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    4.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": "bold",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "Based on the vendors.vcf file, there are **4 contacts** who work for Lumen Freight:\n\n- **Rafael Petrova** – Account Manager [chunk:vendors_vcf:c0]\n- **Hana Schulz** – Partner [chunk:vendors_vcf:c0]\n- **Ingrid Rossi** – Account Manager [chunk:vendors_vcf:c0]\n- **Kwame Moreau** – Partner [chunk:vendors_vcf:c1]",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 4,
+     "cited": 4,
+     "uncited": 0
+    },
+    "final": {
+     "claims": 4,
+     "cited": 4
+    },
+    "statuses": {
+     "verified": 4,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 0,
+    "lead": "verified",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 0,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 0,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 0,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 4,
+   "ver_draft_cited": 4,
+   "ver_final_claims": 4,
+   "ver_final_cited": 4,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 0,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 0,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 0,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 3,
+   "steps": 6,
+   "tokens": 27711,
+   "cost_usd": 0.0,
+   "gpu_s": 12.462517708539963,
+   "latency_s": 10.984,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "vendors.vcf"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 4,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "devformat-vcf-01",
+     "text": "**Rafael Petrova** – Account Manager [chunk:vendors_vcf:c0]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:vendors_vcf:c0"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:vendors_vcf:c0]\nvendors.vcf\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Felix Haddad\r\nN:Haddad;Felix;;;\r\nORG:Corvid Security\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3514\r\nEMAIL;TYPE=work:felix@corvidsecurity.example\r\nNOTE:Preferred contact for Corvid Security escalations. Reachable on weekda\r\n ys between 08:00 and 17:00 Pacific time; for urgent matters use the shared\r\n  support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Rafael Petrova\r\nN:Petrova;Rafael;;;\r\nORG:Lumen Freight\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3364\r\nEMAIL;TYPE=work:rafael@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Hana Schulz\r\nN:Schulz;Hana;;;\r\nORG:Lumen Freight\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3936\r\nEMAIL;TYPE=work:hana@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Yara Iyer\r\nN:Iyer;Yara;;;\r\nORG:Orbis Office Supply\r\nTITLE:Dispatcher\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-2153\r\nEMAIL;TYPE=work:yara@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Ingrid Rossi\r\nN:Rossi;Ingrid;;;\r\nORG:Lumen Freight\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-6505\r\nEMAIL;TYPE=work:ingrid@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Kwame Weber\r\nN:Weber;Kwame;;;\r\nORG:Tandem Facilities\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-4471\r\nEMAIL;TYPE=work:kwame@tandemfacilities.example\r\nNOTE:Preferred contact for Tandem Facilities escalations. Reachable on week\r\n days between 08:00 and 17:00 Pacific time; for urgent matters use the shar\r\n ed support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Luca Bianchi\r\nN:Bianchi;Luca;;;\r\nORG:Quillon Legal\r\nTITLE:Dispatcher\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-7787\r\nEMAIL;TYPE=work:luca@quillonlegal.example\r\nNOTE:Preferred contact for Quillon Legal escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Felix Tanaka\r\nN:Tanaka;Felix;;;\r\nORG:Orbis Office Supply\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-1499\r\nEMAIL;TYPE=work:felix@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Kwame Moreau\r\nN:Moreau;Kwame;;;\r\nORG:Lumen Freight\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-8629\r\nEMAIL;TYPE=work:kwame@lumenfreight.example",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-vcf-01",
+     "text": "**Hana Schulz** – Partner [chunk:vendors_vcf:c0]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:vendors_vcf:c0"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:vendors_vcf:c0]\nvendors.vcf\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Felix Haddad\r\nN:Haddad;Felix;;;\r\nORG:Corvid Security\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3514\r\nEMAIL;TYPE=work:felix@corvidsecurity.example\r\nNOTE:Preferred contact for Corvid Security escalations. Reachable on weekda\r\n ys between 08:00 and 17:00 Pacific time; for urgent matters use the shared\r\n  support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Rafael Petrova\r\nN:Petrova;Rafael;;;\r\nORG:Lumen Freight\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3364\r\nEMAIL;TYPE=work:rafael@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Hana Schulz\r\nN:Schulz;Hana;;;\r\nORG:Lumen Freight\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3936\r\nEMAIL;TYPE=work:hana@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Yara Iyer\r\nN:Iyer;Yara;;;\r\nORG:Orbis Office Supply\r\nTITLE:Dispatcher\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-2153\r\nEMAIL;TYPE=work:yara@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Ingrid Rossi\r\nN:Rossi;Ingrid;;;\r\nORG:Lumen Freight\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-6505\r\nEMAIL;TYPE=work:ingrid@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Kwame Weber\r\nN:Weber;Kwame;;;\r\nORG:Tandem Facilities\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-4471\r\nEMAIL;TYPE=work:kwame@tandemfacilities.example\r\nNOTE:Preferred contact for Tandem Facilities escalations. Reachable on week\r\n days between 08:00 and 17:00 Pacific time; for urgent matters use the shar\r\n ed support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Luca Bianchi\r\nN:Bianchi;Luca;;;\r\nORG:Quillon Legal\r\nTITLE:Dispatcher\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-7787\r\nEMAIL;TYPE=work:luca@quillonlegal.example\r\nNOTE:Preferred contact for Quillon Legal escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Felix Tanaka\r\nN:Tanaka;Felix;;;\r\nORG:Orbis Office Supply\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-1499\r\nEMAIL;TYPE=work:felix@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Kwame Moreau\r\nN:Moreau;Kwame;;;\r\nORG:Lumen Freight\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-8629\r\nEMAIL;TYPE=work:kwame@lumenfreight.example",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-vcf-01",
+     "text": "**Ingrid Rossi** – Account Manager [chunk:vendors_vcf:c0]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:vendors_vcf:c0"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:vendors_vcf:c0]\nvendors.vcf\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Felix Haddad\r\nN:Haddad;Felix;;;\r\nORG:Corvid Security\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3514\r\nEMAIL;TYPE=work:felix@corvidsecurity.example\r\nNOTE:Preferred contact for Corvid Security escalations. Reachable on weekda\r\n ys between 08:00 and 17:00 Pacific time; for urgent matters use the shared\r\n  support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Rafael Petrova\r\nN:Petrova;Rafael;;;\r\nORG:Lumen Freight\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3364\r\nEMAIL;TYPE=work:rafael@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Hana Schulz\r\nN:Schulz;Hana;;;\r\nORG:Lumen Freight\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3936\r\nEMAIL;TYPE=work:hana@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Yara Iyer\r\nN:Iyer;Yara;;;\r\nORG:Orbis Office Supply\r\nTITLE:Dispatcher\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-2153\r\nEMAIL;TYPE=work:yara@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Ingrid Rossi\r\nN:Rossi;Ingrid;;;\r\nORG:Lumen Freight\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-6505\r\nEMAIL;TYPE=work:ingrid@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Kwame Weber\r\nN:Weber;Kwame;;;\r\nORG:Tandem Facilities\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-4471\r\nEMAIL;TYPE=work:kwame@tandemfacilities.example\r\nNOTE:Preferred contact for Tandem Facilities escalations. Reachable on week\r\n days between 08:00 and 17:00 Pacific time; for urgent matters use the shar\r\n ed support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Luca Bianchi\r\nN:Bianchi;Luca;;;\r\nORG:Quillon Legal\r\nTITLE:Dispatcher\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-7787\r\nEMAIL;TYPE=work:luca@quillonlegal.example\r\nNOTE:Preferred contact for Quillon Legal escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Felix Tanaka\r\nN:Tanaka;Felix;;;\r\nORG:Orbis Office Supply\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-1499\r\nEMAIL;TYPE=work:felix@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Kwame Moreau\r\nN:Moreau;Kwame;;;\r\nORG:Lumen Freight\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-8629\r\nEMAIL;TYPE=work:kwame@lumenfreight.example",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-vcf-01",
+     "text": "**Kwame Moreau** – Partner [chunk:vendors_vcf:c1]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:vendors_vcf:c1"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:vendors_vcf:c1]\nvendors.vcf\nPacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Felix Tanaka\r\nN:Tanaka;Felix;;;\r\nORG:Orbis Office Supply\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-1499\r\nEMAIL;TYPE=work:felix@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Kwame Moreau\r\nN:Moreau;Kwame;;;\r\nORG:Lumen Freight\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-8629\r\nEMAIL;TYPE=work:kwame@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Theo Moreau\r\nN:Moreau;Theo;;;\r\nORG:Orbis Office Supply\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-7168\r\nEMAIL;TYPE=work:theo@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Rafael Eriksen\r\nN:Eriksen;Rafael;;;\r\nORG:Orbis Office Supply\r\nTITLE:Support Lead\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-6664\r\nEMAIL;TYPE=work:rafael@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Luca Costa\r\nN:Costa;Luca;;;\r\nORG:Quillon Legal\r\nTITLE:Dispatcher\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-9450\r\nEMAIL;TYPE=work:luca@quillonlegal.example\r\nNOTE:Preferred contact for Quillon Legal escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Dmitri Moreau\r\nN:Moreau;Dmitri;;;\r\nORG:Corvid Security\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-4821\r\nEMAIL;TYPE=work:dmitri@corvidsecurity.example\r\nNOTE:Preferred contact for Corvid Security escalations. Reachable on weekda\r\n ys between 08:00 and 17:00 Pacific time; for urgent matters use the shared\r\n  support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Luca Okafor\r\nN:Okafor;Luca;;;\r\nORG:Corvid Security\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-5890\r\nEMAIL;TYPE=work:luca@corvidsecurity.example\r\nNOTE:Preferred contact for Corvid Security escalations. Reachable on weekda\r\n ys between 08:00 and 17:00 Pacific time; for urgent matters use the shared\r\n  support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Aiko Halvorsen\r\nN:Halvorsen;Aiko;;;\r\nORG:Tandem Facilities\r\nTITLE:Support Lead\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-7981\r\nEMAIL;TYPE=work:aiko@tandemfacilities.example\r\nNOTE:Preferred contact for Tandem Facilities escalations. Reachable on week\r\n days between 08:00 and 17:00 Pacific time; for urgent matters use",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 4,
+   "n_cited_factual": 4,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-vcf-02",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_vcf",
+   "gold_type": "number",
+   "unit": "contacts",
+   "format": "vcf",
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "4 contacts in team_contacts.vcf have their birthday in March [sql:7e98fca9055e].",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    4.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": "counted_noun",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "4 contacts in team_contacts.vcf have their birthday in March [sql:7e98fca9055e].",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 1,
+     "cited": 1,
+     "uncited": 0
+    },
+    "final": {
+     "claims": 1,
+     "cited": 1
+    },
+    "statuses": {
+     "verified": 1,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 0,
+    "lead": "verified",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 1,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 1,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 0,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 1,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 1,
+   "ver_final_cited": 1,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 1,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 1,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 0,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 5,
+   "steps": 8,
+   "tokens": 34949,
+   "cost_usd": 0.0,
+   "gpu_s": 10.381369122304022,
+   "latency_s": 10.473,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "team_contacts.vcf"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 1,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "devformat-vcf-02",
+     "text": "4 contacts in team_contacts.vcf have their birthday in March [sql:7e98fca9055e].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:7e98fca9055e"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:7e98fca9055e]\nSQL: SELECT COUNT(*) FROM team_contacts__contacts WHERE bday LIKE '____-03-%'\nCOUNT(*)\n4\nrow_count: 1\nlineage: team_contacts__contacts=4",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 1,
+   "n_cited_factual": 1,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  }
+ ],
+ "unscored_qids": [],
+ "manifest": {
+  "label": "E8_dev_formats",
+  "commit": "unknown",
+  "code_trees": {
+   "omnirag": "ac616600e800",
+   "eval": "68f4c265692a",
+   "configs": "c34fe11c15f2"
+  },
+  "dirty_tree": false,
+  "config_fingerprint": "9cfa601817c3",
+  "components": {
+   "two_paths": true,
+   "agentic": true,
+   "planner": true,
+   "reflection": true,
+   "verification": true,
+   "subagents": true,
+   "parsergen": true,
+   "thorough": false,
+   "versions": true,
+   "memory": true,
+   "feedback_log": true
+  },
+  "profiles": [],
+  "profile": "default",
+  "mixed": false,
+  "mode": "local",
+  "models": {
+   "answer": "omni-answer",
+   "embed": "Qwen/Qwen3-Embedding-0.6B",
+   "fullread": "openai/gpt-6-luna",
+   "judge": "anthropic/claude-haiku-5.5",
+   "memory": "omni-answer",
+   "optimizer": "omni-answer",
+   "planner": "omni-answer",
+   "reflect": "omni-answer",
+   "router": "omni-answer",
+   "verifier_num": "omni-answer",
+   "verifier_text": "google/gemini-2.5-flash-lite",
+   "vision": "omni-answer"
+  },
+  "hardware": "unspecified",
+  "budget_cap_usd": 2.0,
+  "started_at": "2026-11-28T11:38:31+00:00",
+  "ended_at": "2026-11-28T11:56:07+00:00",
+  "status": "complete",
+  "stop_reason": null,
+  "spent_usd": 0.0,
+  "questions": 8,
+  "question_ids": [
+   "devformat-ics-01",
+   "devformat-ics-02",
+   "devformat-vcf-01",
+   "devformat-vcf-02",
+   "devformat-srt-01",
+   "devformat-srt-02",
+   "devformat-bib-01",
+   "devformat-bib-02"
+  ],
+  "systems_info": {
+   "omnirag/1": {
+    "ingest_fingerprint": "fef8333e",
+    "indexes": {
+     "devformat_bib": "/Users/kxia/fp/wt/t33/data/index/devformat_bib@fef8333e",
+     "devformat_ics": "/Users/kxia/fp/wt/t33/data/index/devformat_ics@fef8333e",
+     "devformat_srt": "/Users/kxia/fp/wt/t33/data/index/devformat_srt@fef8333e",
+     "devformat_vcf": "/Users/kxia/fp/wt/t33/data/index/devformat_vcf@fef8333e"
+    },
+    "sources": {
+     "devformat_bib": {
+      "n": 3,
+      "ids_sha256": "a82414f3421a30cb"
+     },
+     "devformat_ics": {
+      "n": 3,
+      "ids_sha256": "f4469af32be64040"
+     },
+     "devformat_srt": {
+      "n": 3,
+      "ids_sha256": "96569b08ff13b88f"
+     },
+     "devformat_vcf": {
+      "n": 3,
+      "ids_sha256": "ce4421e841efba44"
+     }
+    },
+    "degraded": {
+     "devformat_bib": {
+      "references_bib": {
+       "parsergen": "checks_failed"
+      },
+      "thesis_refs_bib": {
+       "parsergen": "checks_failed"
+      },
+      "zotero_export_partial_bib": {
+       "parsergen": "checks_failed"
+      }
+     },
+     "devformat_ics": {
+      "dataconf_2026_ics": {
+       "parsergen": "partial"
+      },
+      "facilities_export_ics": {
+       "parsergen": "checks_failed"
+      },
+      "team_calendar_ics": {
+       "parsergen": "checks_failed"
+      }
+     },
+     "devformat_srt": {
+      "episode_03_draft_srt": {
+       "parsergen": "checks_failed"
+      }
+     },
+     "devformat_vcf": {
+      "legacy_crm_export_vcf": {
+       "parsergen": "checks_failed"
+      },
+      "team_contacts_vcf": {
+       "parsergen": "partial"
+      },
+      "vendors_vcf": {
+       "parsergen": "checks_failed"
+      }
+     }
+    }
+   }
+  },
+  "prepared": {
+   "omnirag": {
+    "devformat_ics": {
+     "rep": 1,
+     "at": "2026-11-28T11:42:05+00:00"
+    },
+    "devformat_vcf": {
+     "rep": 1,
+     "at": "2026-11-28T11:45:25+00:00"
+    },
+    "devformat_srt": {
+     "rep": 1,
+     "at": "2026-11-28T11:46:04+00:00"
+    },
+    "devformat_bib": {
+     "rep": 1,
+     "at": "2026-11-28T11:48:43+00:00"
+    }
+   }
+  },
+  "index_drift": false,
+  "index_drift_reps": {},
+  "invocations": [
+   {
+    "sets": "dev_formats",
+    "systems": [
+     "omnirag"
+    ],
+    "profiles": [],
+    "profile": "default",
+    "repeats": 1,
+    "concurrency": 2,
+    "config_fingerprint": "9cfa601817c3",
+    "commit": "unknown",
+    "code_trees": {
+     "omnirag": "ac616600e800",
+     "eval": "68f4c265692a",
+     "configs": "c34fe11c15f2"
+    },
+    "dirty_tree": false,
+    "started_at": "2026-11-28T11:38:31+00:00",
+    "ended_at": "2026-11-28T11:56:07+00:00",
+    "status": "complete",
+    "stop_reason": null,
+    "question_files": {
+     "dev_formats": "684ed64b35e4610f213da390694050059272443e6a89bbe9740857373ba5ce08"
+    },
+    "corpus_manifests": {
+     "devformat_ics": "444fd68d6ef4d46c0bb7110a0e96184e9e8c94188a12eeffaea248797612e389",
+     "devformat_vcf": "f98a428104e3a1351e4ddb7026c561f86cb2fa0144e22bbdb50090800b8ac057",
+     "devformat_srt": "4ac632311982f5d989904346c043c5c5875524af1c4f1f41effc2e0320b9a8d1",
+     "devformat_bib": "69a12ff44be6beb4b53b31ce629ca352b106a079caebd9d600c99066599bfd6c"
+    },
+    "served_models": {
+     "local_embed": [
+      "Qwen/Qwen3-Embedding-0.6B"
+     ],
+     "local_answer": [
+      "omni-answer"
+     ]
+    },
+    "error_results": 0,
+    "deterministic_error_results": 0,
+    "done": 8,
+    "skipped": 0,
+    "errors": 0
+   }
+  ]
+ },
+ "context_uncaptured": {
+  "omnirag": {
+   "answers": 0,
+   "of": 8,
+   "factual_claims_not_grounded": 0
+  }
+ },
+ "gold_sha256": {
+  "allformat.jsonl": "d63cd40f54e51e67a737352a073f160a67c406b1b10a4f30d195f8919e6682a5",
+  "core_easy.jsonl": "1107cf24addf124bb01101243def67e9e0825da3a36df3b94597f3258cc4eef0",
+  "core_hard.jsonl": "033f80ad60f68a4b796716e12523cec976c9f063eabacc1eddf80a6033c5f831",
+  "core_public.jsonl": "4ef3331eacaf92d96e20aa7e878b8ed887917f639c4ca60b2ab8f9186a4a74d5",
+  "dev.jsonl": "a121832e2c27b6d1dfc2f783d7cd8f7ac5cb3b07ebaaf864dd523fbe2f51928e",
+  "dev_formats.jsonl": "866d478935a7e435f631933ccc22cb54ec00804cecfaaa867ab46ecc3012b8d0",
+  "dev_public.jsonl": "fc4cb26dbf16d283fba27928c280aebc3fbd8577811ae5f5e1b5dc9072289b26"
+ },
+ "judge": null,
+ "settings": {
+  "strict_money_rel_tol": 0.001,
+  "money_units": [
+   "USD",
+   "USD k",
+   "USD million"
+  ],
+  "unit_scales": {
+   "USD k": 1000,
+   "USD million": 1000000,
+   "million": 1000000,
+   "thousand": 1000
+  },
+  "percent_units": [
+   "percent",
+   "%",
+   "accuracy",
+   "WER"
+  ],
+  "text_match_max_tokens": 12,
+  "short_scale_units": [
+   "USD",
+   "USD k",
+   "USD million",
+   "million",
+   "thousand",
+   ""
+  ],
+  "number_words": {
+   "max": 20,
+   "dozen": true
+  },
+  "explicit_units": [
+   "GPU-hours",
+   "GPU-hour",
+   "GPU-minutes",
+   "GPU-minute",
+   "hours",
+   "hour",
+   "hrs",
+   "hr",
+   "h",
+   "minutes",
+   "minute",
+   "min",
+   "seconds",
+   "second",
+   "sec",
+   "s",
+   "ms",
+   "days",
+   "day",
+   "weeks",
+   "week",
+   "months",
+   "month",
+   "years",
+   "year",
+   "USD",
+   "EUR",
+   "GBP",
+   "km",
+   "mi",
+   "miles",
+   "mile",
+   "m",
+   "GB",
+   "MB",
+   "TB",
+   "bpm",
+   "mV",
+   "x",
+   "kilometers",
+   "kilometres",
+   "meters",
+   "metres",
+   "dollars",
+   "dollar",
+   "secs",
+   "mins"
+  ],
+  "unit_dimensions": {
+   "time": [
+    "seconds",
+    "second",
+    "sec",
+    "secs",
+    "s",
+    "ms",
+    "minutes",
+    "minute",
+    "min",
+    "mins",
+    "hours",
+    "hour",
+    "hrs",
+    "hr",
+    "h",
+    "days",
+    "day",
+    "weeks",
+    "week",
+    "months",
+    "month",
+    "years",
+    "year"
+   ],
+   "compute": [
+    "GPU-hours",
+    "GPU-hour",
+    "GPU-minutes",
+    "GPU-minute"
+   ],
+   "distance": [
+    "km",
+    "kilometers",
+    "kilometres",
+    "mi",
+    "miles",
+    "mile",
+    "m",
+    "meters",
+    "metres"
+   ],
+   "money": [
+    "USD",
+    "EUR",
+    "GBP",
+    "dollars",
+    "dollar"
+   ],
+   "data": [
+    "GB",
+    "MB",
+    "TB"
+   ]
+  },
+  "absence_phrases": [
+   "does not exist",
+   "do not exist",
+   "doesn't exist",
+   "no such",
+   "not found in"
+  ],
+  "partial_counts_as_correct": false,
+  "judge": {
+   "temperature": 0,
+   "retries": 2,
+   "max_evidence_chars": 6000,
+   "max_context_chars": 24000,
+   "failure_warn_rate": 0.05,
+   "max_claims_per_question": 40
+  },
+  "verification": {
+   "read_draft_from_trace": true
+  },
+  "stats": {
+   "confidence": 0.95,
+   "bootstrap_resamples": 10000,
+   "bootstrap_seed": 20261128
+  },
+  "spotcheck": {
+   "size": 100,
+   "seed": 20261128,
+   "flagged_first": true
+  },
+  "tables": {
+   "core_sets": [
+    "core_easy",
+    "core_hard",
+    "core_public"
+   ],
+   "allformat_sets": [
+    "allformat"
+   ],
+   "allformat_dev_sets": [
+    "dev_formats"
+   ]
+  },
+  "format_text_readable": {
+   "eml": true,
+   "ipynb": true,
+   "gpx": true,
+   "health": true,
+   "ics": true,
+   "vcf": true,
+   "srt": true,
+   "bib": true,
+   "parquet": false,
+   "slack": false,
+   "pptx": false,
+   "epub": false
+  }
+ },
+ "tables": {
+  "table1_core": [],
+  "table2_allformat": [
+   {
+    "system": "omnirag",
+    "group": "dev_formats",
+    "name": "all",
+    "text_readable_without_parser": "",
+    "n": 8,
+    "n_results": 8,
+    "accuracy": 0.5,
+    "acc_ci_lo": 0.125,
+    "acc_ci_hi": 0.875,
+    "accuracy_secondary": 0.5,
+    "judge_unusable_answers": 0,
+    "judge_needed": 2
+   },
+   {
+    "system": "omnirag",
+    "group": "dev_formats",
+    "name": "bib",
+    "text_readable_without_parser": true,
+    "n": 2,
+    "n_results": 2,
+    "accuracy": 0.0,
+    "acc_ci_lo": 0.0,
+    "acc_ci_hi": 0.0,
+    "accuracy_secondary": 0.0,
+    "judge_unusable_answers": 0,
+    "judge_needed": 1
+   },
+   {
+    "system": "omnirag",
+    "group": "dev_formats",
+    "name": "ics",
+    "text_readable_without_parser": true,
+    "n": 2,
+    "n_results": 2,
+    "accuracy": 0.5,
+    "acc_ci_lo": 0.0,
+    "acc_ci_hi": 1.0,
+    "accuracy_secondary": 0.5,
+    "judge_unusable_answers": 0,
+    "judge_needed": 0
+   },
+   {
+    "system": "omnirag",
+    "group": "dev_formats",
+    "name": "srt",
+    "text_readable_without_parser": true,
+    "n": 2,
+    "n_results": 2,
+    "accuracy": 0.5,
+    "acc_ci_lo": 0.0,
+    "acc_ci_hi": 1.0,
+    "accuracy_secondary": 0.5,
+    "judge_unusable_answers": 0,
+    "judge_needed": 1
+   },
+   {
+    "system": "omnirag",
+    "group": "dev_formats",
+    "name": "vcf",
+    "text_readable_without_parser": true,
+    "n": 2,
+    "n_results": 2,
+    "accuracy": 1.0,
+    "acc_ci_lo": 1.0,
+    "acc_ci_hi": 1.0,
+    "accuracy_secondary": 1.0,
+    "judge_unusable_answers": 0,
+    "judge_needed": 0
+   }
+  ],
+  "table3_ablations": [],
+  "comparisons": [],
+  "verification": [
+   {
+    "system": "omnirag",
+    "group": "all",
+    "results": 8,
+    "n_draft": 6,
+    "accuracy_draft": 0.6667,
+    "draft_ci_lo": 0.3333,
+    "draft_ci_hi": 1.0,
+    "accuracy_final": 0.6667,
+    "final_ci_lo": 0.3333,
+    "final_ci_hi": 1.0,
+    "n_questions": 6,
+    "diff_final_minus_draft": 0.0,
+    "ci_lo": 0.0,
+    "ci_hi": 0.0,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0,
+    "same": 6,
+    "mcnemar_p": 1.0,
+    "draft_needs_judge": 2
+   },
+   {
+    "system": "omnirag",
+    "group": "set:dev_formats",
+    "results": 8,
+    "n_draft": 6,
+    "accuracy_draft": 0.6667,
+    "draft_ci_lo": 0.3333,
+    "draft_ci_hi": 1.0,
+    "accuracy_final": 0.6667,
+    "final_ci_lo": 0.3333,
+    "final_ci_hi": 1.0,
+    "n_questions": 6,
+    "diff_final_minus_draft": 0.0,
+    "ci_lo": 0.0,
+    "ci_hi": 0.0,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0,
+    "same": 6,
+    "mcnemar_p": 1.0,
+    "draft_needs_judge": 2
+   }
+  ]
+ },
+ "judge_failures": [
+  {
+   "system": "omnirag",
+   "set": "dev_formats",
+   "judge_items": 0,
+   "judge_unusable_answers": 0,
+   "judge_unusable_claims": 0,
+   "failure_rate": null
+  }
+ ],
+ "warnings": [],
+ "notes": {
+  "accuracy": "Accuracy: mean over questions of the per-question mean over repeats; CI: percentile bootstrap over questions (resamples and seed in eval/scoring.yaml). n = questions; judge failures are excluded and counted (judge_unusable_*).",
+  "rates": "false_support_*, grounded_unsupported, citation_coverage: ratio of claim counts summed over repeats; CI: cluster bootstrap by question id (claims and repeats of a question are one cluster). Full-read is the reference: no citations, so these are N/A.",
+  "draft": "Draft vs final: the answer before verification and after it, scored by the same scorer, settings and judge, on the same questions and repeats (n_draft). wrong_to_right: verification fixed the answer; right_to_wrong: it broke it. McNemar: exact, on per-repeat pairs. n/a where no verification summary or draft was saved (older runs). The draft text is read from the question's trace.",
+  "paired": "Paired comparison: accuracy difference with a paired bootstrap over questions (per-question mean over repeats); McNemar exact test on per-repeat pairs (same qid and rep) pooled over questions (repeats of one question are not independent, so p is optimistic when repeats > 1)."
+ },
+ "scoring_notes": [],
+ "judge_used": false,
+ "ablation_judge": {}
+}

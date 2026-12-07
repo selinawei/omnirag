@@ -1,0 +1,1600 @@
+{
+ "label": "E5_dev_formats",
+ "records": [
+  {
+   "qid": "devformat-bib-01",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_bib",
+   "gold_type": "number",
+   "unit": "entries",
+   "format": "bib",
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "There are 15 @inproceedings entries published in 2021 or later [sql:a7723437b715].\n\nThe breakdown by year is:\n- 2021: 2 entries [sql:70a8fc9454f1]\n- 2022: 3 entries [sql:bb046fc89ff9] [sql:5ee9a6c23e4a]\n- 2023: 2 entries [sql:39aaed73bafa] [sql:9b03364de6bd]\n- 2024: 3 entries [sql:12135e6d0e07] [sql:d927903b44d3]\n- 2025: 2 entries [sql:5cd25b5d5b92] [chunk:references_bib:c14] [chunk:references_bib:c22]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    15.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": "committed",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "There are 15 @inproceedings entries published in 2021 or later [sql:a7723437b715].\n\nThe breakdown by year is:\n- 2021: 2 entries\n- 2022: 3 entries\n- 2023: 2 entries\n- 2024: 3 entries\n- 2025: 2 entries\n- 2026: 3 entries\n\nThese entries are identified as @inproceedings because they have a non-NULL `booktitle` and a NULL `journal` [sql:a1028b42a5db] [sec:references_bib:0].",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 8,
+     "cited": 2,
+     "uncited": 6
+    },
+    "final": {
+     "claims": 6,
+     "cited": 6
+    },
+    "statuses": {
+     "verified": 5,
+     "revised": 0,
+     "removed": 2,
+     "unchecked": 1,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 5,
+    "text_changed": 0,
+    "lead": "unchecked",
+    "matched_on_recheck": 1,
+    "numbers": {
+     "match": 5,
+     "mismatch": 1,
+     "unconfirmed": 0,
+     "unverifiable": 1,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 1
+    },
+    "work": {
+     "recomputes": 9,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 1,
+     "matched_on_recheck": 1,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 2,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 8,
+   "ver_draft_cited": 2,
+   "ver_final_claims": 6,
+   "ver_final_cited": 6,
+   "ver_cited_by_verifier": 5,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 1,
+   "ver_numbers_match": 5,
+   "ver_numbers_mismatch": 1,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 1,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 9,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 1,
+   "ver_work_matched_on_recheck": 1,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 2,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 64,
+   "steps": 82,
+   "tokens": 371883,
+   "cost_usd": 0.0,
+   "gpu_s": 289.8142701750621,
+   "latency_s": 182.271,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "references.bib",
+    "thesis_refs.bib",
+    "zotero_export_partial.bib"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 5,
+    "revised": 0,
+    "removed": 2,
+    "unchecked": 1,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "devformat-bib-01",
+     "text": "There are 15 @inproceedings entries published in 2021 or later [sql:a7723437b715].",
+     "status": "unchecked",
+     "evidence_ids": [
+      "sql:a7723437b715"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:a7723437b715]\nSQL: SELECT year, COUNT(*) as cnt FROM references__references WHERE booktitle IS NOT NULL AND journal IS NULL AND year >= 2021 GROUP BY year ORDER BY year\nyear | cnt\n2021 | 2\n2022 | 3\n2023 | 2\n2024 | 3\n2025 | 2\n2026 | 3\nrow_count: 6\nlineage: references__references=15",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-01",
+     "text": "2021: 2 entries [sql:70a8fc9454f1]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:70a8fc9454f1"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:70a8fc9454f1]\nSQL: SELECT year, COUNT(*) as count FROM references__references WHERE booktitle IS NOT NULL AND year >= 2021 GROUP BY year ORDER BY year\nyear | count\n2021 | 2\n2022 | 3\n2023 | 2\n2024 | 3\n2025 | 2\n2026 | 3\nrow_count: 6\nlineage: references__references=15",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-01",
+     "text": "2022: 3 entries [sql:bb046fc89ff9] [sql:5ee9a6c23e4a]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:bb046fc89ff9",
+      "sql:5ee9a6c23e4a"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:bb046fc89ff9]\nSQL: SELECT COUNT(*) FROM references__references WHERE year = 2022 AND booktitle IS NOT NULL\nCOUNT(*)\n3\nrow_count: 1\nlineage: references__references=3\n\n[sql:5ee9a6c23e4a]\nSQL: SELECT title, year, booktitle, journal FROM references__references WHERE year = 2022\ntitle | year | booktitle | journal\n{Parsing for Schemas: An Evaluation} | 2022 | Proceedings of the VLDB Endowment Workshops | \n{Benchmarks for Parsing: Methods and Limits} | 2022 | International Conference on Data Engineering | \n{Long Context for Provenance: An Evaluation} | 2022 | ACM SIGMOD Conference | \n{Agents for Tables: An Evaluation} | 2022 |  | Transactions on Information Retrieval\nrow_count: 4\nlineage: references__references=4",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-01",
+     "text": "2023: 2 entries [sql:39aaed73bafa] [sql:9b03364de6bd]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:39aaed73bafa",
+      "sql:9b03364de6bd"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:39aaed73bafa]\nSQL: SELECT COUNT(*) as total, \n       SUM(CASE WHEN booktitle IS NOT NULL AND journal IS NULL THEN 1 ELSE 0 END) as has_booktitle_only,\n       SUM(CASE WHEN journal IS NOT NULL AND booktitle IS NULL THEN 1 ELSE 0 END) as has_journal_only,\n       SUM(CASE WHEN booktitle IS NOT NULL AND journal IS NOT NULL THEN 1 ELSE 0 END) as has_both,\n       SUM(CASE WHEN booktitle IS NULL AND journal IS NULL THEN 1 ELSE 0 END) as has_neither\nFROM references__references\ntotal | has_booktitle_only | has_journal_only | has_both | has_neither\n40 | 26 | 8 | 0 | 6\nrow_count: 1\nlineage: references__references=40\n\n[sql:9b03364de6bd]\nSQL: SELECT * FROM references__references LIMIT 5\n_rid | author | booktitle | doi | howpublished | journal | note | number | pages | publisher | title | volume | year\n1 | Halvorsen, Elias and Duarte, Callum and Chen, Jonas | Proceedings of the VLDB Endowment Workshops | 10.9235/578931 |  |  |  |  | 187--413 |  | {Question Answering for Question Answering: An Evaluation} |  | 2016\n2 | Iyer, Hana and Moreau, Kenji and Ibarra, Amara and Okada, Kenji | Conference on Information and Knowledge Management | 10.1411/375358 |  |  |  |  | 82--406 |  | {Documents for Documents: An Evaluation} |  | 2024\n3 | MacLeod, Sofia and Mensah, Luca and Chen, Aiko and Iyer, Luca | Proceedings of the VLDB Endowment Workshops |  |  |  |  |  | 294--403 |  | {Parsing for Schemas: An Evaluation} |  | 2022\n4 | Duarte, Kwame and Okafor, Nadia | ACM SIGMOD Conference | 10.5091/182356 |  |  |  |  | 224--412 |  | {Long Context for Provenance: Lessons Learned} |  | 2019\n5 | Sato, Luca and Weber, Saanvi and Brandt, Aiko and Tanaka, Saanvi | ACM SIGMOD Conference | 10.6608/737087 |  |  |  |  | 257--418 |  | {Verification for Tables: Methods and Limits} |  | 2024\nrow_count: 5\nlineage: references__references=5",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-01",
+     "text": "2024: 3 entries [sql:12135e6d0e07] [sql:d927903b44d3]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:12135e6d0e07",
+      "sql:d927903b44d3"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:12135e6d0e07]\nSQL: SELECT COUNT(*) as count\nFROM references__references\nWHERE booktitle IS NOT NULL \n  AND journal IS NULL\n  AND year = 2024\ncount\n3\nrow_count: 1\nlineage: references__references=3\n\n[sql:d927903b44d3]\nSQL: SELECT title, author, year, booktitle\nFROM references__references\nWHERE booktitle IS NOT NULL \n  AND journal IS NULL\n  AND year = 2024\ntitle | author | year | booktitle\n{Documents for Documents: An Evaluation} | Iyer, Hana and Moreau, Kenji and Ibarra, Amara and Okada, Kenji | 2024 | Conference on Information and Knowledge Management\n{Verification for Tables: Methods and Limits} | Sato, Luca and Weber, Saanvi and Brandt, Aiko and Tanaka, Saanvi | 2024 | ACM SIGMOD Conference\n{Agents for Long Context: Methods and Limits} | Okada, Dmitri and Ibarra, Felix | 2024 | ACM SIGMOD Conference\nrow_count: 3\nlineage: references__references=3",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-01",
+     "text": "2025: 2 entries [sql:5cd25b5d5b92] [chunk:references_bib:c14] [chunk:references_bib:c22]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:5cd25b5d5b92",
+      "chunk:references_bib:c14",
+      "chunk:references_bib:c22"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:5cd25b5d5b92]\nSQL: SELECT title, year FROM references__references WHERE year = 2025\ntitle | year\n{Schemas for Parsing: A Study} | 2025\n{Tables for Agents: An Evaluation} | 2025\nrow_count: 2\nlineage: references__references=2\n\n[chunk:references_bib:c14]\nreferences.bib, section inproceedings\nSchemas for Parsing: A Study\nLong Context for Provenance: An Evaluation\n\n[chunk:references_bib:c22]\nreferences.bib, section inproceedings\nParsing for Verification: An Evaluation\nTables for Agents: An Evaluation",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 6,
+   "n_cited_factual": 6,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-bib-02",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_bib",
+   "gold_type": "text",
+   "unit": null,
+   "format": "bib",
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "**Proceedings of the VLDB Endowment Workshops** appears most often, with 8 occurrences [sql:9b28a63b8c90].\n\nThe distribution of booktitles among the @inproceedings entries is:\n\n- Proceedings of the VLDB Endowment Workshops: 8 [sql:fd29fdadb516] [sql:9c2b2ce1398e]\n- International Conference on Data Engineering: 6 [sql:a995d20dc9a7] [sql:aaca15cab59c]\n- ACM SIGMOD Conference: 6 [sql:8dc9b2136e41]\n- Conference on Information and Knowledge Management: 1 [sql:7b438eb684ec] [sql:31d1b7873613]\n- Empirical Methods in Natural Language Processing: 2\n\n[sql:751a7ba224a4]",
+   "needs_judge": true,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "text_nojudge",
+   "draft_source": "record",
+   "draft_answer": "**Proceedings of the VLDB Endowment Workshops** appears most often, with 8 occurrences.\n\nThe distribution of booktitles among the @inproceedings entries is:\n\n- Proceedings of the VLDB Endowment Workshops: 8\n- International Conference on Data Engineering: 6\n- ACM SIGMOD Conference: 6\n- Conference on Information and Knowledge Management: 4\n- Empirical Methods in Natural Language Processing: 2\n\n[sql:751a7ba224a4]",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "text_nojudge",
+   "draft_needs_judge": true,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 6,
+     "cited": 1,
+     "uncited": 5
+    },
+    "final": {
+     "claims": 6,
+     "cited": 6
+    },
+    "statuses": {
+     "verified": 5,
+     "revised": 1,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 4,
+    "text_changed": 1,
+    "lead": "verified",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 6,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 7,
+     "cached_recomputes": 1,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 1,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 1,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 6,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 6,
+   "ver_final_cited": 6,
+   "ver_cited_by_verifier": 4,
+   "ver_text_changed": 1,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 6,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 7,
+   "ver_work_cached_recomputes": 1,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 1,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 1,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 49,
+   "steps": 66,
+   "tokens": 281820,
+   "cost_usd": 0.0,
+   "gpu_s": 215.256559709087,
+   "latency_s": 127.819,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "references.bib"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 5,
+    "revised": 1,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "devformat-bib-02",
+     "text": "**Proceedings of the VLDB Endowment Workshops** appears most often, with 8 occurrences [sql:9b28a63b8c90].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:9b28a63b8c90"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:9b28a63b8c90]\nSQL: SELECT booktitle, COUNT(*) as count FROM references__references WHERE booktitle IS NOT NULL GROUP BY booktitle ORDER BY count DESC LIMIT 1\nbooktitle | count\nProceedings of the VLDB Endowment Workshops | 8\nrow_count: 1\nlineage: references__references=26\nlineage note: HAVING/LIMIT drop rows after aggregation; lineage lists every row that passed FROM/JOIN/WHERE (over-approximation)",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-02",
+     "text": "Proceedings of the VLDB Endowment Workshops: 8 [sql:fd29fdadb516] [sql:9c2b2ce1398e]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:fd29fdadb516",
+      "sql:9c2b2ce1398e"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:fd29fdadb516]\nSQL: SELECT COUNT(*) FROM references__references WHERE booktitle = 'Proceedings of the VLDB Endowment Workshops'\nCOUNT(*)\n8\nrow_count: 1\nlineage: references__references=8\n\n[sql:9c2b2ce1398e]\nSQL: SELECT DISTINCT journal, booktitle, publisher FROM references__references WHERE journal IS NOT NULL OR booktitle IS NOT NULL OR publisher IS NOT NULL\njournal | booktitle | publisher\n | Proceedings of the VLDB Endowment Workshops | \n | Conference on Information and Knowledge Management | \n | ACM SIGMOD Conference | \nTransactions on Information Retrieval |  | \n | International Conference on Data Engineering | \n | Empirical Methods in Natural Language Processing | \nComputational Linguistics Review |  | \n |  | MIT Press\n |  | Cambridge University Press\nJournal of Data Systems |  | \nrow_count: 10\nlineage: references__references=38",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-02",
+     "text": "International Conference on Data Engineering: 6 [sql:a995d20dc9a7] [sql:aaca15cab59c]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:a995d20dc9a7",
+      "sql:aaca15cab59c"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:a995d20dc9a7]\nSQL: SELECT COUNT(*) FROM references__references WHERE booktitle = 'International Conference on Data Engineering' AND journal IS NULL\nCOUNT(*)\n6\nrow_count: 1\nlineage: references__references=6\n\n[sql:aaca15cab59c]\nSQL: SELECT booktitle, COUNT(*) as count FROM references__references WHERE booktitle IS NOT NULL AND journal IS NULL GROUP BY booktitle ORDER BY count DESC\nbooktitle | count\nProceedings of the VLDB Endowment Workshops | 8\nInternational Conference on Data Engineering | 6\nACM SIGMOD Conference | 6\nConference on Information and Knowledge Management | 4\nEmpirical Methods in Natural Language Processing | 2\nrow_count: 5\nlineage: references__references=26",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-02",
+     "text": "ACM SIGMOD Conference: 6 [sql:8dc9b2136e41]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:8dc9b2136e41"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:8dc9b2136e41]\nSQL: SELECT booktitle, COUNT(*) as count FROM references__references GROUP BY booktitle ORDER BY count DESC\nbooktitle | count\n | 14\nProceedings of the VLDB Endowment Workshops | 8\nInternational Conference on Data Engineering | 6\nACM SIGMOD Conference | 6\nConference on Information and Knowledge Management | 4\nEmpirical Methods in Natural Language Processing | 2\nrow_count: 6\nlineage: references__references=40",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-02",
+     "text": "Conference on Information and Knowledge Management: 1 [sql:7b438eb684ec] [sql:31d1b7873613]",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:7b438eb684ec",
+      "sql:31d1b7873613"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:7b438eb684ec]\nSQL: SELECT DISTINCT booktitle FROM references__references WHERE booktitle LIKE '%Conference on Information and Knowledge%'\nbooktitle\nConference on Information and Knowledge Management\nrow_count: 1\nlineage: references__references=4\n\n[sql:31d1b7873613]\nSQL: SELECT \n  CASE \n    WHEN booktitle IS NOT NULL AND journal IS NULL THEN 'inproceedings'\n    WHEN journal IS NOT NULL AND booktitle IS NULL THEN 'article'\n    WHEN booktitle IS NULL AND journal IS NULL THEN 'misc'\n    ELSE 'other'\n  END as entry_type,\n  COUNT(*) as count\nFROM references__references\nGROUP BY entry_type\nentry_type | count\narticle | 8\ninproceedings | 26\nmisc | 6\nrow_count: 3\nlineage: references__references=40",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-02",
+     "text": "Empirical Methods in Natural Language Processing: 2",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:751a7ba224a4"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:751a7ba224a4]\nSQL: SELECT booktitle, COUNT(*) as cnt FROM references__references WHERE booktitle IS NOT NULL GROUP BY booktitle ORDER BY cnt DESC\nbooktitle | cnt\nProceedings of the VLDB Endowment Workshops | 8\nInternational Conference on Data Engineering | 6\nACM SIGMOD Conference | 6\nConference on Information and Knowledge Management | 4\nEmpirical Methods in Natural Language Processing | 2\nrow_count: 5\nlineage: references__references=26",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 6,
+   "n_cited_factual": 6,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-ics-01",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_ics",
+   "gold_type": "number",
+   "unit": "hours",
+   "format": "ics",
+   "difficulty": "hard",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data — the sources do not contain: Events in Room 4B on March 3 (Draft claims 14:00-15:30, evidence missing); Events in Room 4B on March 9 (Draft claims 15:45-17:45, evidence missing); Events in Room 4B on March 10 (Draft claims 10:15-11:45 and 13:45-15:45, evidence missing); Events in Room 4B on March 13 (Draft claims 11:45-12:30, evidence missing); Events in Room 4B on March 16 (Draft claims 16:30-16:45, evidence missing); Events in Room 4B on March 19 (Draft claims 09:15-09:30, evidence missing); Events in Room 4B on March 20 (Draft claims 15:15-17:15, evidence missing); Events in Room 4B on March 23 (Draft claims 13:30-15:00, evidence missing); Events in Room 4B on March 30 (Draft claims 15:30-16:00, evidence missing).",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "draft_source": null,
+   "draft_correct": null,
+   "draft_correct_secondary": null,
+   "draft_score": null,
+   "draft_method": null,
+   "draft_needs_judge": false,
+   "draft_transition": null,
+   "verification_summary": null,
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "simple",
+   "tool_calls": 15,
+   "steps": 19,
+   "tokens": 216477,
+   "cost_usd": 0.0,
+   "gpu_s": 178.15881525352597,
+   "latency_s": 178.213,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "team_calendar.ics"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 1,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": false,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-ics-02",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_ics",
+   "gold_type": "number",
+   "unit": "events",
+   "format": "ics",
+   "difficulty": "easy",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data — the sources do not contain: The specific list of events in April 2026 where Dana Whitfield is an attendee but NOT the organizer, to verify the count of 20.; Verification that the events listed in the draft answer (e.g., Apr 2 Backlog refinement, Apr 3 Backlog refinement, etc.) actually have Dana Whitfield as an attendee in the provided evidence chunks.; Verification that the events listed in the draft answer as 'Dana as organizer' (e.g., Apr 9 Demo day prep, Apr 10 Sprint planning, etc.) actually have Dana Whitfield as the organizer in the provided evidence chunks.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "draft_source": null,
+   "draft_correct": null,
+   "draft_correct_secondary": null,
+   "draft_score": null,
+   "draft_method": null,
+   "draft_needs_judge": false,
+   "draft_transition": null,
+   "verification_summary": null,
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "simple",
+   "tool_calls": 14,
+   "steps": 18,
+   "tokens": 204238,
+   "cost_usd": 0.0,
+   "gpu_s": 186.75815617013723,
+   "latency_s": 186.813,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "team_calendar.ics"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 1,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": false,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-srt-01",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_srt",
+   "gold_type": "number",
+   "unit": "cues",
+   "format": "srt",
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "There are 48 subtitle cues spoken by MARA in the pilot episode [sql:7a23fd38f769].",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    48.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": "counted_noun",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "There are 48 subtitle cues spoken by MARA in the pilot episode [sql:7a23fd38f769].",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 1,
+     "cited": 1,
+     "uncited": 0
+    },
+    "final": {
+     "claims": 1,
+     "cited": 1
+    },
+    "statuses": {
+     "verified": 1,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 0,
+    "lead": "verified",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 1,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 1,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 0,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 1,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 1,
+   "ver_final_cited": 1,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 1,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 1,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 0,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 4,
+   "steps": 7,
+   "tokens": 18653,
+   "cost_usd": 0.0,
+   "gpu_s": 14.083969957195222,
+   "latency_s": 14.171,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "pilot_episode.srt"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 1,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "devformat-srt-01",
+     "text": "There are 48 subtitle cues spoken by MARA in the pilot episode [sql:7a23fd38f769].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:7a23fd38f769"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:7a23fd38f769]\nSQL: SELECT COUNT(*) FROM pilot_episode__subtitles WHERE text LIKE 'MARA:%'\nCOUNT(*)\n48\nrow_count: 1\nlineage: pilot_episode__subtitles=48",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 1,
+   "n_cited_factual": 1,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-srt-02",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_srt",
+   "gold_type": "number",
+   "unit": "s",
+   "format": "srt",
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The total on-screen time of subtitle cues in episode 2 that start at or after 00:10:00 and before 00:20:00 is approximately **257.75 seconds** (about 4 minutes and 18 seconds) [sql:dd25c3d37f29].",
+   "needs_judge": true,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    2.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": true,
+   "method": "number_ambiguous_nojudge",
+   "signal": null,
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "draft_source": "record",
+   "draft_answer": "The total on-screen time of subtitle cues in episode 2 that start at or after 00:10:00 and before 00:20:00 is approximately **257.75 seconds** (about 4 minutes and 18 seconds) [sql:dd25c3d37f29].",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "number_ambiguous_nojudge",
+   "draft_needs_judge": true,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 1,
+     "cited": 1,
+     "uncited": 0
+    },
+    "final": {
+     "claims": 1,
+     "cited": 1
+    },
+    "statuses": {
+     "verified": 1,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 0,
+    "lead": "verified",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 4,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 1,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 0,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 1,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 1,
+   "ver_final_cited": 1,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 4,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 1,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 0,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 8,
+   "steps": 12,
+   "tokens": 49243,
+   "cost_usd": 0.0,
+   "gpu_s": 47.34117770567536,
+   "latency_s": 47.43,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "episode_02.srt"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 1,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "devformat-srt-02",
+     "text": "The total on-screen time of subtitle cues in episode 2 that start at or after 00:10:00 and before 00:20:00 is approximately **257.75 seconds** (about 4 minutes and 18 seconds) [sql:dd25c3d37f29].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:dd25c3d37f29"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:dd25c3d37f29]\nSQL: SELECT \n    SUM(\n        CAST(SUBSTR(end_time, 1, 2) AS REAL) * 3600 +\n        CAST(SUBSTR(end_time, 4, 2) AS REAL) * 60 +\n        CAST(SUBSTR(end_time, 7, 2) AS REAL) +\n        CAST(SUBSTR(end_time, 10, 3) AS REAL) / 1000.0\n    - (\n        CAST(SUBSTR(start_time, 1, 2) AS REAL) * 3600 +\n        CAST(SUBSTR(start_time, 4, 2) AS REAL) * 60 +\n        CAST(SUBSTR(start_time, 7, 2) AS REAL) +\n        CAST(SUBSTR(start_time, 10, 3) AS REAL) / 1000.0\n    )\n    ) AS total_seconds\nFROM episode_02__subtitles\nWHERE start_time >= '00:10:00,000' AND start_time < '00:20:00,000'\ntotal_seconds\n257.74799999999937\nrow_count: 1\nlineage: episode_02__subtitles=97",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 1,
+   "n_cited_factual": 1,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-vcf-01",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_vcf",
+   "gold_type": "number",
+   "unit": "contacts",
+   "format": "vcf",
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "4 contacts in vendors.vcf work for Lumen Freight:\n\n- Rafael Petrova (Account Manager) [chunk:vendors_vcf:c0]\n- Hana Schulz (Partner) [chunk:vendors_vcf:c0]\n- Ingrid Rossi (Account Manager) [chunk:vendors_vcf:c0]\n- Kwame Moreau (Partner) [chunk:vendors_vcf:c1]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    4.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": "counted_noun",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "4 contacts in vendors.vcf work for Lumen Freight:\n\n- Rafael Petrova (Account Manager) [chunk:vendors_vcf:c0]\n- Hana Schulz (Partner) [chunk:vendors_vcf:c0]\n- Ingrid Rossi (Account Manager) [chunk:vendors_vcf:c0]\n- Kwame Moreau (Partner) [chunk:vendors_vcf:c1]",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 4,
+     "cited": 4,
+     "uncited": 0
+    },
+    "final": {
+     "claims": 4,
+     "cited": 4
+    },
+    "statuses": {
+     "verified": 4,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 0,
+    "lead": "verified",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 0,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 0,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 0,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 4,
+   "ver_draft_cited": 4,
+   "ver_final_claims": 4,
+   "ver_final_cited": 4,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 0,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 0,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 0,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 4,
+   "steps": 7,
+   "tokens": 28043,
+   "cost_usd": 0.0,
+   "gpu_s": 18.73653320875019,
+   "latency_s": 17.302,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "vendors.vcf"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 4,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "devformat-vcf-01",
+     "text": "Rafael Petrova (Account Manager) [chunk:vendors_vcf:c0]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:vendors_vcf:c0"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:vendors_vcf:c0]\nvendors.vcf\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Felix Haddad\r\nN:Haddad;Felix;;;\r\nORG:Corvid Security\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3514\r\nEMAIL;TYPE=work:felix@corvidsecurity.example\r\nNOTE:Preferred contact for Corvid Security escalations. Reachable on weekda\r\n ys between 08:00 and 17:00 Pacific time; for urgent matters use the shared\r\n  support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Rafael Petrova\r\nN:Petrova;Rafael;;;\r\nORG:Lumen Freight\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3364\r\nEMAIL;TYPE=work:rafael@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Hana Schulz\r\nN:Schulz;Hana;;;\r\nORG:Lumen Freight\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3936\r\nEMAIL;TYPE=work:hana@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Yara Iyer\r\nN:Iyer;Yara;;;\r\nORG:Orbis Office Supply\r\nTITLE:Dispatcher\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-2153\r\nEMAIL;TYPE=work:yara@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Ingrid Rossi\r\nN:Rossi;Ingrid;;;\r\nORG:Lumen Freight\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-6505\r\nEMAIL;TYPE=work:ingrid@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Kwame Weber\r\nN:Weber;Kwame;;;\r\nORG:Tandem Facilities\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-4471\r\nEMAIL;TYPE=work:kwame@tandemfacilities.example\r\nNOTE:Preferred contact for Tandem Facilities escalations. Reachable on week\r\n days between 08:00 and 17:00 Pacific time; for urgent matters use the shar\r\n ed support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Luca Bianchi\r\nN:Bianchi;Luca;;;\r\nORG:Quillon Legal\r\nTITLE:Dispatcher\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-7787\r\nEMAIL;TYPE=work:luca@quillonlegal.example\r\nNOTE:Preferred contact for Quillon Legal escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Felix Tanaka\r\nN:Tanaka;Felix;;;\r\nORG:Orbis Office Supply\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-1499\r\nEMAIL;TYPE=work:felix@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Kwame Moreau\r\nN:Moreau;Kwame;;;\r\nORG:Lumen Freight\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-8629\r\nEMAIL;TYPE=work:kwame@lumenfreight.example",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-vcf-01",
+     "text": "Hana Schulz (Partner) [chunk:vendors_vcf:c0]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:vendors_vcf:c0"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:vendors_vcf:c0]\nvendors.vcf\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Felix Haddad\r\nN:Haddad;Felix;;;\r\nORG:Corvid Security\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3514\r\nEMAIL;TYPE=work:felix@corvidsecurity.example\r\nNOTE:Preferred contact for Corvid Security escalations. Reachable on weekda\r\n ys between 08:00 and 17:00 Pacific time; for urgent matters use the shared\r\n  support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Rafael Petrova\r\nN:Petrova;Rafael;;;\r\nORG:Lumen Freight\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3364\r\nEMAIL;TYPE=work:rafael@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Hana Schulz\r\nN:Schulz;Hana;;;\r\nORG:Lumen Freight\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3936\r\nEMAIL;TYPE=work:hana@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Yara Iyer\r\nN:Iyer;Yara;;;\r\nORG:Orbis Office Supply\r\nTITLE:Dispatcher\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-2153\r\nEMAIL;TYPE=work:yara@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Ingrid Rossi\r\nN:Rossi;Ingrid;;;\r\nORG:Lumen Freight\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-6505\r\nEMAIL;TYPE=work:ingrid@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Kwame Weber\r\nN:Weber;Kwame;;;\r\nORG:Tandem Facilities\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-4471\r\nEMAIL;TYPE=work:kwame@tandemfacilities.example\r\nNOTE:Preferred contact for Tandem Facilities escalations. Reachable on week\r\n days between 08:00 and 17:00 Pacific time; for urgent matters use the shar\r\n ed support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Luca Bianchi\r\nN:Bianchi;Luca;;;\r\nORG:Quillon Legal\r\nTITLE:Dispatcher\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-7787\r\nEMAIL;TYPE=work:luca@quillonlegal.example\r\nNOTE:Preferred contact for Quillon Legal escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Felix Tanaka\r\nN:Tanaka;Felix;;;\r\nORG:Orbis Office Supply\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-1499\r\nEMAIL;TYPE=work:felix@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Kwame Moreau\r\nN:Moreau;Kwame;;;\r\nORG:Lumen Freight\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-8629\r\nEMAIL;TYPE=work:kwame@lumenfreight.example",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-vcf-01",
+     "text": "Ingrid Rossi (Account Manager) [chunk:vendors_vcf:c0]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:vendors_vcf:c0"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:vendors_vcf:c0]\nvendors.vcf\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Felix Haddad\r\nN:Haddad;Felix;;;\r\nORG:Corvid Security\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3514\r\nEMAIL;TYPE=work:felix@corvidsecurity.example\r\nNOTE:Preferred contact for Corvid Security escalations. Reachable on weekda\r\n ys between 08:00 and 17:00 Pacific time; for urgent matters use the shared\r\n  support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Rafael Petrova\r\nN:Petrova;Rafael;;;\r\nORG:Lumen Freight\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3364\r\nEMAIL;TYPE=work:rafael@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Hana Schulz\r\nN:Schulz;Hana;;;\r\nORG:Lumen Freight\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-3936\r\nEMAIL;TYPE=work:hana@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Yara Iyer\r\nN:Iyer;Yara;;;\r\nORG:Orbis Office Supply\r\nTITLE:Dispatcher\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-2153\r\nEMAIL;TYPE=work:yara@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Ingrid Rossi\r\nN:Rossi;Ingrid;;;\r\nORG:Lumen Freight\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-6505\r\nEMAIL;TYPE=work:ingrid@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Kwame Weber\r\nN:Weber;Kwame;;;\r\nORG:Tandem Facilities\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-4471\r\nEMAIL;TYPE=work:kwame@tandemfacilities.example\r\nNOTE:Preferred contact for Tandem Facilities escalations. Reachable on week\r\n days between 08:00 and 17:00 Pacific time; for urgent matters use the shar\r\n ed support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Luca Bianchi\r\nN:Bianchi;Luca;;;\r\nORG:Quillon Legal\r\nTITLE:Dispatcher\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-7787\r\nEMAIL;TYPE=work:luca@quillonlegal.example\r\nNOTE:Preferred contact for Quillon Legal escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Felix Tanaka\r\nN:Tanaka;Felix;;;\r\nORG:Orbis Office Supply\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-1499\r\nEMAIL;TYPE=work:felix@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Kwame Moreau\r\nN:Moreau;Kwame;;;\r\nORG:Lumen Freight\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-8629\r\nEMAIL;TYPE=work:kwame@lumenfreight.example",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-vcf-01",
+     "text": "Kwame Moreau (Partner) [chunk:vendors_vcf:c1]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:vendors_vcf:c1"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:vendors_vcf:c1]\nvendors.vcf\nPacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Felix Tanaka\r\nN:Tanaka;Felix;;;\r\nORG:Orbis Office Supply\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-1499\r\nEMAIL;TYPE=work:felix@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Kwame Moreau\r\nN:Moreau;Kwame;;;\r\nORG:Lumen Freight\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-8629\r\nEMAIL;TYPE=work:kwame@lumenfreight.example\r\nNOTE:Preferred contact for Lumen Freight escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Theo Moreau\r\nN:Moreau;Theo;;;\r\nORG:Orbis Office Supply\r\nTITLE:Partner\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-7168\r\nEMAIL;TYPE=work:theo@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Rafael Eriksen\r\nN:Eriksen;Rafael;;;\r\nORG:Orbis Office Supply\r\nTITLE:Support Lead\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-6664\r\nEMAIL;TYPE=work:rafael@orbisofficesupply.example\r\nNOTE:Preferred contact for Orbis Office Supply escalations. Reachable on we\r\n ekdays between 08:00 and 17:00 Pacific time; for urgent matters use the sh\r\n ared support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Luca Costa\r\nN:Costa;Luca;;;\r\nORG:Quillon Legal\r\nTITLE:Dispatcher\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-9450\r\nEMAIL;TYPE=work:luca@quillonlegal.example\r\nNOTE:Preferred contact for Quillon Legal escalations. Reachable on weekdays\r\n  between 08:00 and 17:00 Pacific time; for urgent matters use the shared s\r\n upport line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Dmitri Moreau\r\nN:Moreau;Dmitri;;;\r\nORG:Corvid Security\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-4821\r\nEMAIL;TYPE=work:dmitri@corvidsecurity.example\r\nNOTE:Preferred contact for Corvid Security escalations. Reachable on weekda\r\n ys between 08:00 and 17:00 Pacific time; for urgent matters use the shared\r\n  support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Luca Okafor\r\nN:Okafor;Luca;;;\r\nORG:Corvid Security\r\nTITLE:Account Manager\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-5890\r\nEMAIL;TYPE=work:luca@corvidsecurity.example\r\nNOTE:Preferred contact for Corvid Security escalations. Reachable on weekda\r\n ys between 08:00 and 17:00 Pacific time; for urgent matters use the shared\r\n  support line.\r\nEND:VCARD\r\nBEGIN:VCARD\r\nVERSION:4.0\r\nFN:Aiko Halvorsen\r\nN:Halvorsen;Aiko;;;\r\nORG:Tandem Facilities\r\nTITLE:Support Lead\r\nTEL;TYPE=work;VALUE=uri:tel:+1-555-7981\r\nEMAIL;TYPE=work:aiko@tandemfacilities.example\r\nNOTE:Preferred contact for Tandem Facilities escalations. Reachable on week\r\n days between 08:00 and 17:00 Pacific time; for urgent matters use",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 4,
+   "n_cited_factual": 4,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-vcf-02",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_vcf",
+   "gold_type": "number",
+   "unit": "contacts",
+   "format": "vcf",
+   "difficulty": "easy",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data — the sources do not contain: Birthday of Aiko Ibarra; Birthday of Priya Lindqvist.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "draft_source": null,
+   "draft_correct": null,
+   "draft_correct_secondary": null,
+   "draft_score": null,
+   "draft_method": null,
+   "draft_needs_judge": false,
+   "draft_transition": null,
+   "verification_summary": null,
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "simple",
+   "tool_calls": 8,
+   "steps": 12,
+   "tokens": 88032,
+   "cost_usd": 0.0,
+   "gpu_s": 69.88298970833421,
+   "latency_s": 69.833,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "team_contacts.vcf"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 1,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": false,
+   "grounded_na_claims": 0
+  }
+ ],
+ "unscored_qids": [],
+ "manifest": {
+  "label": "E5_dev_formats",
+  "commit": "unknown",
+  "code_trees": {
+   "omnirag": "141f94e30592",
+   "eval": "d920a402cd63",
+   "configs": "598968ec60dc"
+  },
+  "dirty_tree": false,
+  "config_fingerprint": "2437e3662b44",
+  "components": {
+   "two_paths": true,
+   "agentic": true,
+   "planner": true,
+   "reflection": true,
+   "verification": true,
+   "subagents": true,
+   "parsergen": true,
+   "thorough": false
+  },
+  "profiles": [],
+  "profile": "default",
+  "mixed": false,
+  "mode": "local",
+  "models": {
+   "answer": "omni-answer",
+   "embed": "Qwen/Qwen3-Embedding-0.6B",
+   "fullread": "openai/gpt-6-luna",
+   "judge": "anthropic/claude-haiku-5.5",
+   "planner": "omni-answer",
+   "reflect": "omni-answer",
+   "router": "omni-answer",
+   "verifier_num": "omni-answer",
+   "verifier_text": "google/gemini-2.5-flash-lite",
+   "vision": "omni-answer"
+  },
+  "hardware": "unspecified",
+  "budget_cap_usd": 2.0,
+  "started_at": "2026-11-28T07:13:05+00:00",
+  "ended_at": "2026-11-28T07:35:37+00:00",
+  "status": "complete",
+  "stop_reason": null,
+  "spent_usd": 0.0,
+  "questions": 8,
+  "question_ids": [
+   "devformat-ics-01",
+   "devformat-ics-02",
+   "devformat-vcf-01",
+   "devformat-vcf-02",
+   "devformat-srt-01",
+   "devformat-srt-02",
+   "devformat-bib-01",
+   "devformat-bib-02"
+  ],
+  "systems_info": {
+   "omnirag/1": {
+    "ingest_fingerprint": "4dc2c4b0",
+    "indexes": {
+     "devformat_bib": "/Users/kxia/fp/wt/e3/data/index/devformat_bib@4dc2c4b0",
+     "devformat_ics": "/Users/kxia/fp/wt/e3/data/index/devformat_ics@4dc2c4b0",
+     "devformat_srt": "/Users/kxia/fp/wt/e3/data/index/devformat_srt@4dc2c4b0",
+     "devformat_vcf": "/Users/kxia/fp/wt/e3/data/index/devformat_vcf@4dc2c4b0"
+    },
+    "sources": {
+     "devformat_bib": {
+      "n": 3,
+      "ids_sha256": "a82414f3421a30cb"
+     },
+     "devformat_ics": {
+      "n": 3,
+      "ids_sha256": "f4469af32be64040"
+     },
+     "devformat_srt": {
+      "n": 3,
+      "ids_sha256": "96569b08ff13b88f"
+     },
+     "devformat_vcf": {
+      "n": 3,
+      "ids_sha256": "ce4421e841efba44"
+     }
+    },
+    "degraded": {
+     "devformat_bib": {
+      "zotero_export_partial_bib": {
+       "parsergen": "checks_failed"
+      }
+     },
+     "devformat_ics": {
+      "facilities_export_ics": {
+       "parsergen": "checks_failed"
+      },
+      "team_calendar_ics": {
+       "parsergen": "checks_failed"
+      }
+     },
+     "devformat_srt": {
+      "episode_03_draft_srt": {
+       "parsergen": "checks_failed"
+      }
+     },
+     "devformat_vcf": {
+      "legacy_crm_export_vcf": {
+       "parsergen": "checks_failed"
+      },
+      "team_contacts_vcf": {
+       "parsergen": "checks_failed"
+      },
+      "vendors_vcf": {
+       "parsergen": "checks_failed"
+      }
+     }
+    }
+   }
+  },
+  "prepared": {
+   "omnirag": {
+    "devformat_ics": {
+     "rep": 1,
+     "at": "2026-11-28T07:15:06+00:00"
+    },
+    "devformat_vcf": {
+     "rep": 1,
+     "at": "2026-11-28T07:17:18+00:00"
+    },
+    "devformat_srt": {
+     "rep": 1,
+     "at": "2026-11-28T07:25:51+00:00"
+    },
+    "devformat_bib": {
+     "rep": 1,
+     "at": "2026-11-28T07:28:18+00:00"
+    }
+   }
+  },
+  "index_drift": false,
+  "index_drift_reps": {},
+  "invocations": [
+   {
+    "sets": "dev_formats",
+    "systems": [
+     "omnirag"
+    ],
+    "profiles": [],
+    "profile": "default",
+    "repeats": 1,
+    "concurrency": 2,
+    "config_fingerprint": "2437e3662b44",
+    "commit": "unknown",
+    "code_trees": {
+     "omnirag": "141f94e30592",
+     "eval": "d920a402cd63",
+     "configs": "598968ec60dc"
+    },
+    "dirty_tree": false,
+    "started_at": "2026-11-28T07:13:05+00:00",
+    "ended_at": "2026-11-28T07:35:37+00:00",
+    "status": "complete",
+    "stop_reason": null,
+    "question_files": {
+     "dev_formats": "684ed64b35e4610f213da390694050059272443e6a89bbe9740857373ba5ce08"
+    },
+    "corpus_manifests": {
+     "devformat_ics": "444fd68d6ef4d46c0bb7110a0e96184e9e8c94188a12eeffaea248797612e389",
+     "devformat_vcf": "f98a428104e3a1351e4ddb7026c561f86cb2fa0144e22bbdb50090800b8ac057",
+     "devformat_srt": "4ac632311982f5d989904346c043c5c5875524af1c4f1f41effc2e0320b9a8d1",
+     "devformat_bib": "69a12ff44be6beb4b53b31ce629ca352b106a079caebd9d600c99066599bfd6c"
+    },
+    "served_models": {
+     "local_embed": [
+      "Qwen/Qwen3-Embedding-0.6B"
+     ],
+     "local_answer": [
+      "omni-answer"
+     ]
+    },
+    "error_results": 0,
+    "deterministic_error_results": 0,
+    "done": 8,
+    "skipped": 0,
+    "errors": 0
+   }
+  ]
+ },
+ "context_uncaptured": {
+  "omnirag": {
+   "answers": 0,
+   "of": 8,
+   "factual_claims_not_grounded": 0
+  }
+ },
+ "gold_sha256": {
+  "allformat.jsonl": "d63cd40f54e51e67a737352a073f160a67c406b1b10a4f30d195f8919e6682a5",
+  "core_easy.jsonl": "1107cf24addf124bb01101243def67e9e0825da3a36df3b94597f3258cc4eef0",
+  "core_hard.jsonl": "033f80ad60f68a4b796716e12523cec976c9f063eabacc1eddf80a6033c5f831",
+  "core_public.jsonl": "4ef3331eacaf92d96e20aa7e878b8ed887917f639c4ca60b2ab8f9186a4a74d5",
+  "dev.jsonl": "a121832e2c27b6d1dfc2f783d7cd8f7ac5cb3b07ebaaf864dd523fbe2f51928e",
+  "dev_formats.jsonl": "866d478935a7e435f631933ccc22cb54ec00804cecfaaa867ab46ecc3012b8d0",
+  "dev_public.jsonl": "fc4cb26dbf16d283fba27928c280aebc3fbd8577811ae5f5e1b5dc9072289b26"
+ },
+ "judge": null,
+ "settings": {
+  "strict_money_rel_tol": 0.001,
+  "money_units": [
+   "USD",
+   "USD k",
+   "USD million"
+  ],
+  "unit_scales": {
+   "USD k": 1000,
+   "USD million": 1000000,
+   "million": 1000000,
+   "thousand": 1000
+  },
+  "percent_units": [
+   "percent",
+   "%",
+   "accuracy",
+   "WER"
+  ],
+  "text_match_max_tokens": 12,
+  "short_scale_units": [
+   "USD",
+   "USD k",
+   "USD million",
+   "million",
+   "thousand",
+   ""
+  ],
+  "number_words": {
+   "max": 20,
+   "dozen": true
+  },
+  "explicit_units": [
+   "GPU-hours",
+   "GPU-hour",
+   "GPU-minutes",
+   "GPU-minute",
+   "hours",
+   "hour",
+   "hrs",
+   "hr",
+   "h",
+   "minutes",
+   "minute",
+   "min",
+   "seconds",
+   "second",
+   "sec",
+   "s",
+   "ms",
+   "days",
+   "day",
+   "weeks",
+   "week",
+   "months",
+   "month",
+   "years",
+   "year",
+   "USD",
+   "EUR",
+   "GBP",
+   "km",
+   "mi",
+   "miles",
+   "mile",
+   "m",
+   "GB",
+   "MB",
+   "TB",
+   "bpm",
+   "mV",
+   "x",
+   "kilometers",
+   "kilometres",
+   "meters",
+   "metres",
+   "dollars",
+   "dollar",
+   "secs",
+   "mins"
+  ],
+  "unit_dimensions": {
+   "time": [
+    "seconds",
+    "second",
+    "sec",
+    "secs",
+    "s",
+    "ms",
+    "minutes",
+    "minute",
+    "min",
+    "mins",
+    "hours",
+    "hour",
+    "hrs",
+    "hr",
+    "h",
+    "days",
+    "day",
+    "weeks",
+    "week",
+    "months",
+    "month",
+    "years",
+    "year"
+   ],
+   "compute": [
+    "GPU-hours",
+    "GPU-hour",
+    "GPU-minutes",
+    "GPU-minute"
+   ],
+   "distance": [
+    "km",
+    "kilometers",
+    "kilometres",
+    "mi",
+    "miles",
+    "mile",
+    "m",
+    "meters",
+    "metres"
+   ],
+   "money": [
+    "USD",
+    "EUR",
+    "GBP",
+    "dollars",
+    "dollar"
+   ],
+   "data": [
+    "GB",
+    "MB",
+    "TB"
+   ]
+  },
+  "absence_phrases": [
+   "does not exist",
+   "do not exist",
+   "doesn't exist",
+   "no such",
+   "not found in"
+  ],
+  "partial_counts_as_correct": false,
+  "judge": {
+   "temperature": 0,
+   "retries": 2,
+   "max_evidence_chars": 6000,
+   "max_context_chars": 24000,
+   "failure_warn_rate": 0.05,
+   "max_claims_per_question": 40
+  },
+  "verification": {
+   "read_draft_from_trace": true
+  },
+  "stats": {
+   "confidence": 0.95,
+   "bootstrap_resamples": 10000,
+   "bootstrap_seed": 20261128
+  },
+  "spotcheck": {
+   "size": 100,
+   "seed": 20261128,
+   "flagged_first": true
+  },
+  "tables": {
+   "core_sets": [
+    "core_easy",
+    "core_hard",
+    "core_public"
+   ],
+   "allformat_sets": [
+    "allformat"
+   ],
+   "allformat_dev_sets": [
+    "dev_formats"
+   ]
+  },
+  "format_text_readable": {
+   "eml": true,
+   "ipynb": true,
+   "gpx": true,
+   "health": true,
+   "ics": true,
+   "vcf": true,
+   "srt": true,
+   "bib": true,
+   "parquet": false,
+   "slack": false,
+   "pptx": false,
+   "epub": false
+  }
+ },
+ "tables": {
+  "table1_core": [],
+  "table2_allformat": [
+   {
+    "system": "omnirag",
+    "group": "dev_formats",
+    "name": "all",
+    "text_readable_without_parser": "",
+    "n": 8,
+    "n_results": 8,
+    "accuracy": 0.375,
+    "acc_ci_lo": 0.125,
+    "acc_ci_hi": 0.75,
+    "accuracy_secondary": 0.375,
+    "judge_unusable_answers": 0,
+    "judge_needed": 2
+   },
+   {
+    "system": "omnirag",
+    "group": "dev_formats",
+    "name": "bib",
+    "text_readable_without_parser": true,
+    "n": 2,
+    "n_results": 2,
+    "accuracy": 0.5,
+    "acc_ci_lo": 0.0,
+    "acc_ci_hi": 1.0,
+    "accuracy_secondary": 0.5,
+    "judge_unusable_answers": 0,
+    "judge_needed": 1
+   },
+   {
+    "system": "omnirag",
+    "group": "dev_formats",
+    "name": "ics",
+    "text_readable_without_parser": true,
+    "n": 2,
+    "n_results": 2,
+    "accuracy": 0.0,
+    "acc_ci_lo": 0.0,
+    "acc_ci_hi": 0.0,
+    "accuracy_secondary": 0.0,
+    "judge_unusable_answers": 0,
+    "judge_needed": 0
+   },
+   {
+    "system": "omnirag",
+    "group": "dev_formats",
+    "name": "srt",
+    "text_readable_without_parser": true,
+    "n": 2,
+    "n_results": 2,
+    "accuracy": 0.5,
+    "acc_ci_lo": 0.0,
+    "acc_ci_hi": 1.0,
+    "accuracy_secondary": 0.5,
+    "judge_unusable_answers": 0,
+    "judge_needed": 1
+   },
+   {
+    "system": "omnirag",
+    "group": "dev_formats",
+    "name": "vcf",
+    "text_readable_without_parser": true,
+    "n": 2,
+    "n_results": 2,
+    "accuracy": 0.5,
+    "acc_ci_lo": 0.0,
+    "acc_ci_hi": 1.0,
+    "accuracy_secondary": 0.5,
+    "judge_unusable_answers": 0,
+    "judge_needed": 0
+   }
+  ],
+  "table3_ablations": [],
+  "comparisons": [],
+  "verification": [
+   {
+    "system": "omnirag",
+    "group": "all",
+    "results": 8,
+    "n_draft": 5,
+    "accuracy_draft": 0.6,
+    "draft_ci_lo": 0.2,
+    "draft_ci_hi": 1.0,
+    "accuracy_final": 0.6,
+    "final_ci_lo": 0.2,
+    "final_ci_hi": 1.0,
+    "n_questions": 5,
+    "diff_final_minus_draft": 0.0,
+    "ci_lo": 0.0,
+    "ci_hi": 0.0,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0,
+    "same": 5,
+    "mcnemar_p": 1.0,
+    "draft_needs_judge": 2
+   },
+   {
+    "system": "omnirag",
+    "group": "set:dev_formats",
+    "results": 8,
+    "n_draft": 5,
+    "accuracy_draft": 0.6,
+    "draft_ci_lo": 0.2,
+    "draft_ci_hi": 1.0,
+    "accuracy_final": 0.6,
+    "final_ci_lo": 0.2,
+    "final_ci_hi": 1.0,
+    "n_questions": 5,
+    "diff_final_minus_draft": 0.0,
+    "ci_lo": 0.0,
+    "ci_hi": 0.0,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0,
+    "same": 5,
+    "mcnemar_p": 1.0,
+    "draft_needs_judge": 2
+   }
+  ]
+ },
+ "judge_failures": [
+  {
+   "system": "omnirag",
+   "set": "dev_formats",
+   "judge_items": 0,
+   "judge_unusable_answers": 0,
+   "judge_unusable_claims": 0,
+   "failure_rate": null
+  }
+ ],
+ "warnings": [],
+ "notes": {
+  "accuracy": "Accuracy: mean over questions of the per-question mean over repeats; CI: percentile bootstrap over questions (resamples and seed in eval/scoring.yaml). n = questions; judge failures are excluded and counted (judge_unusable_*).",
+  "rates": "false_support_*, grounded_unsupported, citation_coverage: ratio of claim counts summed over repeats; CI: cluster bootstrap by question id (claims and repeats of a question are one cluster). Full-read is the reference: no citations, so these are N/A.",
+  "draft": "Draft vs final: the answer before verification and after it, scored by the same scorer, settings and judge, on the same questions and repeats (n_draft). wrong_to_right: verification fixed the answer; right_to_wrong: it broke it. McNemar: exact, on per-repeat pairs. n/a where no verification summary or draft was saved (older runs). The draft text is read from the question's trace.",
+  "paired": "Paired comparison: accuracy difference with a paired bootstrap over questions (per-question mean over repeats); McNemar exact test on per-repeat pairs (same qid and rep) pooled over questions (repeats of one question are not independent, so p is optimistic when repeats > 1)."
+ },
+ "scoring_notes": [],
+ "judge_used": false,
+ "ablation_judge": {}
+}

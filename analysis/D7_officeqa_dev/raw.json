@@ -1,0 +1,2484 @@
+{
+ "label": "D7_officeqa_dev",
+ "records": [
+  {
+   "qid": "officeqa_dev-001",
+   "set": "officeqa_dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "officeqa_2003_03",
+   "gold_type": "number",
+   "unit": "",
+   "format": null,
+   "difficulty": "hard",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data. The provided Treasury Bulletin contains monthly average yields for AA-rated corporate bonds from January 1999 through December 2002, which yields a predicted value of 6.5204964539% for January 2003 via linear regression, but the source does not include the actual yield value for January 2003 required to compute the absolute difference.\n\nAnswer: Cannot determine",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "draft_source": "same_as_final",
+   "draft_answer": "Cannot determine: not in the data. The provided Treasury Bulletin contains monthly average yields for AA-rated corporate bonds from January 1999 through December 2002, which yields a predicted value of 6.5204964539% for January 2003 via linear regression, but the source does not include the actual yield value for January 2003 required to compute the absolute difference.\n\nAnswer: Cannot determine",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "abstained_on_answerable",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "skipped": "the draft abstains",
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "complex",
+   "tool_calls": 34,
+   "steps": 39,
+   "tokens": 302722,
+   "cost_usd": 0.0,
+   "gpu_s": 1118.505561334081,
+   "latency_s": 1118.395,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 3,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": false,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "officeqa_dev-002",
+   "set": "officeqa_dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "officeqa_2011_06__2012_06__2013_06",
+   "gold_type": "number",
+   "unit": "",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data because the provided Treasury Bulletin sources only report ESF asset balances through December 31, 2012, leaving the 2013 figure required for the final calculation unavailable.\n\nSupporting details:\n- ESF total assets as of Dec 31, 2010: 103,319.385 million USD [chunk:treasury_bulletin_2011_06_txt:c353]\n- ESF total assets as of Dec 31, 2011: 103,598.662 million USD [chunk:treasury_bulletin_2012_06_txt:c355] [chunk:treasury_bulletin_2012_06_txt:c356]\n- ESF total assets as of Dec 31, 2012: 102,854.007 million USD [chunk:treasury_bulletin_2013_06_txt:c351]\n- Three-point triangular weighted moving average centered on 2011 (normalized weights 1:2:1): 103,342.679 million USD [calc:ffa2e7260914]\n- The 2013 ESF asset value is absent from the provided sources, preventing the computation of L = ln(ESF_2013) − ln(WMA_2011).\n\nAnswer: Cannot determine",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "draft_source": "same_as_final",
+   "draft_answer": "Cannot determine: not in the data because the provided Treasury Bulletin sources only report ESF asset balances through December 31, 2012, leaving the 2013 figure required for the final calculation unavailable.\n\nSupporting details:\n- ESF total assets as of Dec 31, 2010: 103,319.385 million USD [chunk:treasury_bulletin_2011_06_txt:c353]\n- ESF total assets as of Dec 31, 2011: 103,598.662 million USD [chunk:treasury_bulletin_2012_06_txt:c355] [chunk:treasury_bulletin_2012_06_txt:c356]\n- ESF total assets as of Dec 31, 2012: 102,854.007 million USD [chunk:treasury_bulletin_2013_06_txt:c351]\n- Three-point triangular weighted moving average centered on 2011 (normalized weights 1:2:1): 103,342.679 million USD [calc:ffa2e7260914]\n- The 2013 ESF asset value is absent from the provided sources, preventing the computation of L = ln(ESF_2013) − ln(WMA_2011).\n\nAnswer: Cannot determine",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "abstained_on_answerable",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "skipped": "the draft abstains",
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "complex",
+   "tool_calls": 18,
+   "steps": 20,
+   "tokens": 206220,
+   "cost_usd": 0.0,
+   "gpu_s": 394.07238945923746,
+   "latency_s": 318.568,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 7,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "officeqa_dev-003",
+   "set": "officeqa_dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "officeqa_2003_12__2008_12",
+   "gold_type": "number",
+   "unit": "",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "Based on the U.S. Federal Government Debt data from the Treasury Bulletins:\n\n- **Fiscal Year 2000** (as reported in the December 2003 Treasury Bulletin): Total federal debt securities amount outstanding face value = **5,701,851 million USD** [chunk:treasury_bulletin_2003_12_txt:c103]\n- **Fiscal Year 2005** (as reported in the December 2008 Treasury Bulletin): Total Federal securities outstanding = **7,956,346 million USD** [chunk:treasury_bulletin_2008_12_txt:c150]\n\nThe ratio of FY 2000 to FY 2005 is:\n5,701,851 / 7,956,346 = 0.7166419107464657771293505837981405 [chunk:treasury_bulletin_2003_12_txt:c101] [chunk:treasury_bulletin_2008_12_txt:c101] [chunk:treasury_bulletin_2008_12_txt:c103] [chunk:treasury_bulletin_2008_12_txt:c106] [chunk:treasury_bulletin_2008_12_txt:c102] [chunk:treasury_bulletin_2008_12_txt:c96]\n\nRounded to three decimal places: 0.717 [chunk:treasury_bulletin_2003_12_txt:c101] [chunk:treasury_bulletin_2008_12_txt:c99] [calc:f7294a86ae71]\n\nAnswer: 0.717 [chunk:treasury_bulletin_2003_12_txt:c101] [chunk:treasury_bulletin_2008_12_txt:c103] [chunk:treasury_bulletin_2008_12_txt:c106]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "method": "officeqa_reward",
+   "final_answer": "0.717",
+   "draft_source": "record",
+   "draft_answer": "Based on the U.S. Federal Government Debt data from the Treasury Bulletins:\n\n- **Fiscal Year 2000** (as reported in the December 2003 Treasury Bulletin): Total federal debt securities amount outstanding face value = **5,701,851 million USD** [chunk:treasury_bulletin_2003_12_txt:c103]\n- **Fiscal Year 2005** (as reported in the December 2008 Treasury Bulletin): Total Federal securities outstanding = **7,956,346 million USD** [chunk:treasury_bulletin_2008_12_txt:c150]\n\nThe ratio of FY 2000 to FY 2005 is:\n5,701,851 / 7,956,346 = 0.7166419107464657771293505837981405\n\nRounded to three decimal places: 0.717\n\nAnswer: 0.717",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "officeqa_reward",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 5,
+     "cited": 2,
+     "uncited": 3
+    },
+    "final": {
+     "claims": 5,
+     "cited": 5
+    },
+    "statuses": {
+     "verified": 5,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 3,
+    "text_changed": 0,
+    "lead": "verified",
+    "matched_on_recheck": 1,
+    "numbers": {
+     "match": 7,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 1
+    },
+    "work": {
+     "recomputes": 6,
+     "cached_recomputes": 0,
+     "joint_recomputes": 0,
+     "joint_statements": 0,
+     "confirmed_by_replay": 0,
+     "tiebreak_recomputes": 0,
+     "confirmed_by_tiebreak": 0,
+     "tied_entries": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 1,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 0,
+     "revisions_rejected": 0,
+     "other_entry_disputes": 0,
+     "revisions_duplicate": 0,
+     "revisions_protected": 0,
+     "text_rechecks": 0,
+     "text_comparisons": 0,
+     "text_contradictions_confirmed": 0,
+     "text_contradictions_unconfirmed": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 5,
+   "ver_draft_cited": 2,
+   "ver_final_claims": 5,
+   "ver_final_cited": 5,
+   "ver_cited_by_verifier": 3,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 1,
+   "ver_numbers_match": 7,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 6,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_joint_recomputes": 0,
+   "ver_work_joint_statements": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_tiebreak_recomputes": 0,
+   "ver_work_confirmed_by_tiebreak": 0,
+   "ver_work_tied_entries": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 1,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 0,
+   "ver_work_revisions_rejected": 0,
+   "ver_work_other_entry_disputes": 0,
+   "ver_work_revisions_duplicate": 0,
+   "ver_work_revisions_protected": 0,
+   "ver_work_text_rechecks": 0,
+   "ver_work_text_comparisons": 0,
+   "ver_work_text_contradictions_confirmed": 0,
+   "ver_work_text_contradictions_unconfirmed": 0,
+   "ver_retry": null,
+   "ver_retry_accepted": null,
+   "route": "simple",
+   "tool_calls": 39,
+   "steps": 50,
+   "tokens": 641665,
+   "cost_usd": 0.0,
+   "gpu_s": 746.4369538724422,
+   "latency_s": 369.029,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 5,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "officeqa_dev-003",
+     "text": "**Fiscal Year 2000** (as reported in the December 2003 Treasury Bulletin): Total federal debt securities amount outstanding face value = **5,701,851 million USD** [chunk:treasury_bulletin_2003_12_txt:c103]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2003_12_txt:c103"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2003_12_txt:c103]\ntreasury_bulletin_2003_12.txt\nEnd of fiscal year or month > Unnamed: 0_level_1 | Federal debt securities > Amount outstanding face value (10) | Federal debt securities > Net unamortized premium and discount (11) | Federal debt securities > Accrual amount (12) | Securities held by Government accounts > Amount outstanding face value (13) | Securities held by Government accounts > Net unamortized premium and discount (14) | Securities held by Government accounts > Accrual amount (15) | Securities held by the public > Amount outstanding face value (16) | Securities held by the public > Net unamortized premium and discount (17) | Securities held by the public > Accrual amount (18) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1999 | 5684776 | 79367 | 5605409 | 1989308 | 16148 | 1973160 | 3695468 | 63219 | 3632249 |\n| 2000 | 5701851 | 73513 | 5628338 | 2235763 | 16867 | 2218896 | 3466088 | 56646 | 3409442 |\n| 2001 | 5834475 | 64897 | 5769579 | 2468757 | 18490 | 2450266 | 3365719 | 46407 | 3319312 |\n| 2002 | 6255406 | 57278 | 6198129 | 2675648 | 17673 | 2657974 | 3579758 | 39605 | 3540155 |\n| 2003 | 6810343 | 50550 | 6759792 | 2859381 | 14064 | 2845317 | 3950962 | 36487 | 3914475 |\n| 2002 - Sept | 6255406 | 57278 | 6198129 | 2675648 | 17673 | 2657974 | 3579758 | 39605 | 3540155 |\n| Oct | 6309253 | 56228 | 6253026 | 2696538 | 17053 | 2679486 | 3612715 | 39175 | 3573540 |\n| Nov | 6370323 | 54095 | 6316229 | 2694624 | 15180 | 2679444 | 3675699 | 38914 | 3636785 |",
+     "verdict": "not_supported",
+     "quote": "| 2000 | 5701851 | 73513 | 5628338 | 2235763 | 16867 | 2218896 | 3466088 | 56646 | 3409442 |"
+    },
+    {
+     "qid": "officeqa_dev-003",
+     "text": "**Fiscal Year 2005** (as reported in the December 2008 Treasury Bulletin): Total Federal securities outstanding = **7,956,346 million USD** [chunk:treasury_bulletin_2008_12_txt:c150]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2008_12_txt:c150"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2008_12_txt:c150]\ntreasury_bulletin_2008_12.txt\nholdings include special issues of nonmarketable securities to municipal entities and foreign official accounts. They also include municipal, foreign official, and private holdings of marketable Treasury securities. (See footnotes to the table for description of investor categories.)\n\nDecember 2008\n\nOWNERSHIP OF FEDERAL SECURITIES\n\n47\n\nTABLE OFS-1.—Distribution of Federal Securities by Class of Investors and Type of Issues\n\n| End of fiscal year or month > Unnamed: 0_level_1 | End of fiscal year or month > Unnamed: 1_level_1 | Total Federal securities outstanding (1) > Unnamed: 2_level_1 | Total outstanding (2) > Unnamed: 3_level_1 | Public debt securities Held by U.S. Government accounts > Total (3) | Public debt securities Held by U.S. Government accounts > Marketable (4) | Public debt securities Held by U.S. Government accounts > Nonmarketable (5) | Public issues held by Federal Reserve banks (6) > Unnamed: 7_level_1 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 2004 | nan | 7403236 | 7379053 | 3075687 | 142 | 3075545 | 698207 |\n| 2005 | nan | 7956346 | 7932710 | 3331333 | 1 | 3331332 | 733439 |\n| 2006 | nan | 8530366 | 8506974 | 3663773 | 1 | 3663772 | 764828 |\n| 2007 | nan | 9030612 | 9007653 | 3958417 | 1 | 3958416 | 774913 |\n| 2008 | nan | 10047828 | 10024725 | 4210491 | - | 4210491 | 484486 |\n| 2007 - Sept. | nan | 9030612 | 9007653 | 3958417 | 1 | 3958416 | 774913 |\n| Oct. | nan | 9102096 | 9079086 | 4012039 | 1 | 4012038 | 774913 |\n| Nov. | nan | 9172438 | 9149341 | 4002846 | 1 | 4002845 | 774913 |\n| Dec. |",
+     "verdict": "not_supported",
+     "quote": "| 2005 | nan | 7956346 | 7932710 | 3331333 | 1 | 3331332 | 733439 |"
+    },
+    {
+     "qid": "officeqa_dev-003",
+     "text": "5,701,851 / 7,956,346 = 0.7166419107464657771293505837981405 [chunk:treasury_bulletin_2003_12_txt:c101] [chunk:treasury_bulletin_2008_12_txt:c101] [chunk:treasury_bulletin_2008_12_txt:c103] [chunk:treasury_bulletin_2008_12_txt:c106] [chunk:treasury_bulletin_2008_12_txt:c102] [chunk:treasury_bulletin_2008_12_txt:c96]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2003_12_txt:c101",
+      "chunk:treasury_bulletin_2008_12_txt:c101",
+      "chunk:treasury_bulletin_2008_12_txt:c103",
+      "chunk:treasury_bulletin_2008_12_txt:c106",
+      "chunk:treasury_bulletin_2008_12_txt:c102",
+      "chunk:treasury_bulletin_2008_12_txt:c96"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2003_12_txt:c101]\ntreasury_bulletin_2003_12.txt\nof fiscal year or month > End of fiscal year or month | Amount outstanding > Total (1) | Amount outstanding > Public debt securities (2) | Amount outstanding > Agency securities (3) | Government accounts > Total (4) | Government accounts > Public debt Securities (5) | Government accounts > Agency securities (6) | The public > Total (7) | The public > Public debt securities (8) | The public > Agency securities (9) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1999 | 5684776 | 5656271 | 28505 | 1989308 | 1988674 | 634 | 3695468 | 3667597 | 27871 |\n| 2000 | 5701851 | 5674179 | 27672 | 2235763 | 2235712 | 51 | 3466088 | 3438467 | 27621 |\n| 2001 | 5834475 | 5807464 | 27011 | 2468757 | 2468757 | - | 3365718 | 3338707 | 27011 |\n| 2002 | 6255406 | 6228236 | 27170 | 2675648 | 2675648 | - | 3579758 | 3552589 | 27170 |\n| 2003 | 6810343 | 6783320 | 27023 | 2859381 | 2859381 | - | 3950962 | 3923939 | 27023 |\n| 2002 - Sept. | 6255406 | 6228236 | 27170 | 2675648 | 2675648 | - | 3579758 | 3552589 | 27170 |\n| Oct | 6309253 | 6282528 | 26725 | 2696538 | 2696538 | - | 3612715 | 3585990 | 26725 |\n| Nov | 6370323 | 6343460 | 26863 | 2694624 | 2694624 | - | 3675699 | 3648836 | 26863 |\n| Dec | 6432982 | 6405707 | 27275 | 2758322 | 2758322 | - | 3674660 | 3647385 | 27275 |\n| 2003 - Jan. | 6428300 | 6401377 | 26923 | 2764927\n\n[chunk:treasury_bulletin_2008_12_txt:c101]\ntreasury_bulletin_2008_12.txt\nheld by Government accounts > Amount outstanding face value (13) | Securities held by Government accounts > Net unamortized premium and discount (14) | Securities held by Government accounts > Accrual amount (15) | Securities held by the public > Amount outstanding face value (16) | Securities held by the public > Net unamortized premium and discount (17) | Securities held by the public > Accrual amount (18) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 2004 | 7403236 | 51219 | 7352017 | 3075687 | 16596 | 3059091 | 4327550 | 34623 | 4292926 |\n| 2005 | 7956346 | 53546 | 7902800 | 3331333 | 18145 | 3313188 | 4625013 | 35401 | 4589612 |\n| 2006 | 8530366 | 81375 | 8448991 | 3663773 | 41370 | 3622403 | 4866593 | 40005 | 4826588 |\n| 2007 | 9030612 | 82078 | 8948534 | 3958417 | 42796 | 3915621 | 5072195 | 39282 | 5032913 |\n| 2008 | 10047828 | 64135 | 9983694 | 4210491 | 27432 | 4183059 | 5837337 | 36703 | 5800635 |\n| 2007 - Sept | 9030612 | 82078 | 8948534 | 3958417 | 42796 | 3915621 | 5072195 | 39282 | 5032913 |\n| Oct | 9102096 | 80082 | 9022015 | 4012039 | 41814 | 3970225 | 5090057 | 38268 | 5051790 |\n| Nov | 9172438 | 78705 | 9093733 | 4002846 | 40417 | 3962430 | 5169592 | 38288 | 5131303 |\n| Dec | 9252317 | 79511 | 9172806 | 4092890 | 42422 | 4050468 | 5159427 | 37089 | 5122338 |\n| 2008 - Jan | 9261110 | 77244 | 9183866 | 4105795 | 40603 | 4065192 | 5155315 |\n\n[chunk:treasury_bulletin_2008_12_txt:c103]\ntreasury_bulletin_2008_12.txt\ndollars. Source: \"Monthly Treasury Statement of Receipts and Outlays of the United States Government\"]\n\nDecember 2008\n\nFEDERAL DEBT\n\n31\n\nTABLE FD-2.—Debt Held by the Public\n\n[In millions of dollars. Source: \"Monthly Statement of the Public Debt of the United States\"]\n\n| End of fiscal year or month > Unnamed: 0_level_1 | Total public debt securities outstanding (1) > Unnamed: 1_level_1 | Marketable > Total (2) | Marketable > Bills (3) | Marketable > Notes (4) | Marketable > Bonds (5) | Treasury inflation-protected securities (6) > Unnamed: 6_level_1 | Non-marketable Total (7) > Unnamed: 7_level_1 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 2004 | 4307345 | 3845855 | 961449 | 2109494 | 551904 | 223008 | 461490 |\n| 2005 | 4601239 | 4066053 | 910323 | 2328213 | 520507 | 307011 | 535186 |\n| 2006 | 4843121 | 4283804 | 908474 | 2445307 | 534473 | 395550 | 559317 |\n| 2007 | 5049306 | 4428405 | 954607 | 2456100 | 560922 | 456776 | 620900 |\n| 2008 | 5808692 | 5210151 | 1484332 | 2623364 | 578504 | 523951 | 598540 |\n| 2007 - Sept | 5049306 | 4428405 | 954607 | 2456100 | 560922 | 456776 | 620900 |\n| Oct | 5067079 | 4444884 | 934092 | 2480546 | 560937 | 469310 | 622194 |\n| Nov | 5146579 | 4523526 | 1030925 | 2463675 | 558445 | 470481 | 623054 |\n| Dec | 5136303 | 4516792 | 999547 | 2487368 | 558447 | 471430 | 619510 |\n| 2008 - Jan | 5132265 | 4513092 | 980012 | 2502767 | 558445 | 471868 | 619173 |\n| Feb | 5259804 | 4641684 | 1120975 | 2477293 | 571736 |\n\n[chunk:treasury_bulletin_2008_12_txt:c106]\ntreasury_bulletin_2008_12.txt\n| 29995 | 4265 |\n| June | 195003 | - | 3086 | 100989 | 275203 | 29995 | 4214 |\n| July | 194753 | - | 2986 | 103836 | 265534 | 29995 | 4053 |\n| Aug | 194467 | - | 2986 | 104441 | 261553 | 29995 | 3972 |\n| Sept | 194253 | - | 2986 | 107498 | 260238 | 29995 | 3569 |\n\nDecember 2008\n\n32\n\nFEDERAL DEBT\n\nTABLE FD-3.—Government Account Series\n\n[In millions of dollars. Source: \"Monthly Statement of the Public Debt of the United States\"]\n\n| End of fiscal year or month | Total (1) | Airport and Airway Trust Fund (2) | Deposit Insurance Fund (3) | Employees Life Insurance Fund (4) | Exchange Stabilization Fund (5) | Federal Disability Insurance Trust Fund (6) | Federal employees retirement funds (7) | Federal Hospital Insurance Trust Fund (8) | Federal Housing Administration (9) | Federal Old-Age and Survivors Insurance Trust Fund (10) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 2004 | 3129990 | 9892 | 32089 | 28107 | 10319 | 182769 | 631749 | 264375 | 23325 | 1452599 |\n| 2005 | 3380605 | 10047 | 32733 | 29485 | 15238 | 193263 | 660109 | 277268 | 22646 | 1616159 |\n| 2006 | 3722747 | 7893 | 46216 | 31282 | 15711 | 202178 | 689812 | 302186 | 22036 | 1793129 |\n| 2007 | 4026772 | 7931 | 47515 | 32965 | 16436 | 213830 | 702043 | 319377 | 22410 | 1968262 |\n| 2008 | 4297677 | 7674 | 29937 | 34397 | 16847 | 216487 | 729705 | 318741 | 19093\n\n[chunk:treasury_bulletin_2008_12_txt:c102]\ntreasury_bulletin_2008_12.txt\nNov | 9172438 | 78705 | 9093733 | 4002846 | 404",
+     "verdict": "supported",
+     "quote": "| 2000 | 5701851 | 5674179 | 27672 | 2235763 | 2235712 | 51 | 3466088 | 3438467 | 27621 |\n| 2005 | 7956346 | 53546 | 7902800 | 3331333 | 18145 | 3313188 | 4625013 | 35401 | 4589612 |"
+    },
+    {
+     "qid": "officeqa_dev-003",
+     "text": "Rounded to three decimal places: 0.717 [chunk:treasury_bulletin_2003_12_txt:c101] [chunk:treasury_bulletin_2008_12_txt:c99] [calc:f7294a86ae71]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2003_12_txt:c101",
+      "chunk:treasury_bulletin_2008_12_txt:c99",
+      "calc:f7294a86ae71"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2003_12_txt:c101]\ntreasury_bulletin_2003_12.txt\nof fiscal year or month > End of fiscal year or month | Amount outstanding > Total (1) | Amount outstanding > Public debt securities (2) | Amount outstanding > Agency securities (3) | Government accounts > Total (4) | Government accounts > Public debt Securities (5) | Government accounts > Agency securities (6) | The public > Total (7) | The public > Public debt securities (8) | The public > Agency securities (9) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1999 | 5684776 | 5656271 | 28505 | 1989308 | 1988674 | 634 | 3695468 | 3667597 | 27871 |\n| 2000 | 5701851 | 5674179 | 27672 | 2235763 | 2235712 | 51 | 3466088 | 3438467 | 27621 |\n| 2001 | 5834475 | 5807464 | 27011 | 2468757 | 2468757 | - | 3365718 | 3338707 | 27011 |\n| 2002 | 6255406 | 6228236 | 27170 | 2675648 | 2675648 | - | 3579758 | 3552589 | 27170 |\n| 2003 | 6810343 | 6783320 | 27023 | 2859381 | 2859381 | - | 3950962 | 3923939 | 27023 |\n| 2002 - Sept. | 6255406 | 6228236 | 27170 | 2675648 | 2675648 | - | 3579758 | 3552589 | 27170 |\n| Oct | 6309253 | 6282528 | 26725 | 2696538 | 2696538 | - | 3612715 | 3585990 | 26725 |\n| Nov | 6370323 | 6343460 | 26863 | 2694624 | 2694624 | - | 3675699 | 3648836 | 26863 |\n| Dec | 6432982 | 6405707 | 27275 | 2758322 | 2758322 | - | 3674660 | 3647385 | 27275 |\n| 2003 - Jan. | 6428300 | 6401377 | 26923 | 2764927\n\n[chunk:treasury_bulletin_2008_12_txt:c99]\ntreasury_bulletin_2008_12.txt\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 2004 | 7403236 | 7379053 | 24183 | 3075687 | 3075687 | 1 | 4327549 | 4303366 | 24182 | nan |\n| 2005 | 7956346 | 7932710 | 23637 | 3331333 | 3331332 | 1 | 4625013 | 4601378 | 23636 | nan |\n| 2006 | 8530366 | 8506974 | 23392 | 3663773 | 3663766 | 7 | 4866593 | 4843208 | 23385 | nan |\n| 2007 | 9030612 | 9007653 | 22959 | 3958417 | 3958411 | 6 | 5072195 | 5049242 | 22953 | nan |\n| 2008 | 10047828 | 10024725 | 23104 | 4210491 | 4210485 | 6 | 5837337 | 5814240 | 23098 | nan |\n| 2007 - Sept | 9030612 | 9007653 | 22959 | 3958417 | 3958411 | 6 | 5072195 | 5049242 | 22953 | nan |\n| Oct | 9102096 | 9079086 | 23011 | 4012039 | 4012033 | 6 | 5090057 | 5067053 | 23005 | nan |\n| Nov | 9172438 | 9149341 | 23097 | 4002846 | 4002840 | 6 | 5169592 | 5146501 | 23091 | nan |\n| Dec | 9252317 | 9229172 | 23145 | 4092890 | 4092884 | 6 | 5159427 | 5136288 | 23139 | nan |\n| 2008 - Jan | 9261110 | 9238008 | 23102 | 4105795 | 4105789 | 6 | 5155315 | 5132219 | 23096 | nan |\n| Feb | 9381029 | 9358051 | 22978 | 4098349 | 4098344 | 6 | 5282680 | 5259707 | 22972 | nan |\n| Mar | 9461058 | 9437594 | 23464 | 4103552 | 4103546 | 6 | 5357506 | 5334048 | 23458 | nan\n\n[calc:f7294a86ae71]\n5701851 / 7956346 = 0.7166419107464657771293505837981405",
+     "verdict": "supported",
+     "quote": "5701851 / 7956346 = 0.7166419107464657771293505837981405"
+    },
+    {
+     "qid": "officeqa_dev-003",
+     "text": "Answer: 0.717 [chunk:treasury_bulletin_2003_12_txt:c101] [chunk:treasury_bulletin_2008_12_txt:c103] [chunk:treasury_bulletin_2008_12_txt:c106]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2003_12_txt:c101",
+      "chunk:treasury_bulletin_2008_12_txt:c103",
+      "chunk:treasury_bulletin_2008_12_txt:c106"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2003_12_txt:c101]\ntreasury_bulletin_2003_12.txt\nof fiscal year or month > End of fiscal year or month | Amount outstanding > Total (1) | Amount outstanding > Public debt securities (2) | Amount outstanding > Agency securities (3) | Government accounts > Total (4) | Government accounts > Public debt Securities (5) | Government accounts > Agency securities (6) | The public > Total (7) | The public > Public debt securities (8) | The public > Agency securities (9) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1999 | 5684776 | 5656271 | 28505 | 1989308 | 1988674 | 634 | 3695468 | 3667597 | 27871 |\n| 2000 | 5701851 | 5674179 | 27672 | 2235763 | 2235712 | 51 | 3466088 | 3438467 | 27621 |\n| 2001 | 5834475 | 5807464 | 27011 | 2468757 | 2468757 | - | 3365718 | 3338707 | 27011 |\n| 2002 | 6255406 | 6228236 | 27170 | 2675648 | 2675648 | - | 3579758 | 3552589 | 27170 |\n| 2003 | 6810343 | 6783320 | 27023 | 2859381 | 2859381 | - | 3950962 | 3923939 | 27023 |\n| 2002 - Sept. | 6255406 | 6228236 | 27170 | 2675648 | 2675648 | - | 3579758 | 3552589 | 27170 |\n| Oct | 6309253 | 6282528 | 26725 | 2696538 | 2696538 | - | 3612715 | 3585990 | 26725 |\n| Nov | 6370323 | 6343460 | 26863 | 2694624 | 2694624 | - | 3675699 | 3648836 | 26863 |\n| Dec | 6432982 | 6405707 | 27275 | 2758322 | 2758322 | - | 3674660 | 3647385 | 27275 |\n| 2003 - Jan. | 6428300 | 6401377 | 26923 | 2764927\n\n[chunk:treasury_bulletin_2008_12_txt:c103]\ntreasury_bulletin_2008_12.txt\ndollars. Source: \"Monthly Treasury Statement of Receipts and Outlays of the United States Government\"]\n\nDecember 2008\n\nFEDERAL DEBT\n\n31\n\nTABLE FD-2.—Debt Held by the Public\n\n[In millions of dollars. Source: \"Monthly Statement of the Public Debt of the United States\"]\n\n| End of fiscal year or month > Unnamed: 0_level_1 | Total public debt securities outstanding (1) > Unnamed: 1_level_1 | Marketable > Total (2) | Marketable > Bills (3) | Marketable > Notes (4) | Marketable > Bonds (5) | Treasury inflation-protected securities (6) > Unnamed: 6_level_1 | Non-marketable Total (7) > Unnamed: 7_level_1 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 2004 | 4307345 | 3845855 | 961449 | 2109494 | 551904 | 223008 | 461490 |\n| 2005 | 4601239 | 4066053 | 910323 | 2328213 | 520507 | 307011 | 535186 |\n| 2006 | 4843121 | 4283804 | 908474 | 2445307 | 534473 | 395550 | 559317 |\n| 2007 | 5049306 | 4428405 | 954607 | 2456100 | 560922 | 456776 | 620900 |\n| 2008 | 5808692 | 5210151 | 1484332 | 2623364 | 578504 | 523951 | 598540 |\n| 2007 - Sept | 5049306 | 4428405 | 954607 | 2456100 | 560922 | 456776 | 620900 |\n| Oct | 5067079 | 4444884 | 934092 | 2480546 | 560937 | 469310 | 622194 |\n| Nov | 5146579 | 4523526 | 1030925 | 2463675 | 558445 | 470481 | 623054 |\n| Dec | 5136303 | 4516792 | 999547 | 2487368 | 558447 | 471430 | 619510 |\n| 2008 - Jan | 5132265 | 4513092 | 980012 | 2502767 | 558445 | 471868 | 619173 |\n| Feb | 5259804 | 4641684 | 1120975 | 2477293 | 571736 |\n\n[chunk:treasury_bulletin_2008_12_txt:c106]\ntreasury_bulletin_2008_12.txt\n| 29995 | 4265 |\n| June | 195003 | - | 3086 | 100989 | 275203 | 29995 | 4214 |\n| July | 194753 | - | 2986 | 103836 | 265534 | 29995 | 4053 |\n| Aug | 194467 | - | 2986 | 104441 | 261553 | 29995 | 3972 |\n| Sept | 194253 | - | 2986 | 107498 | 260238 | 29995 | 3569 |\n\nDecember 2008\n\n32\n\nFEDERAL DEBT\n\nTABLE FD-3.—Government Account Series\n\n[In millions of dollars. Source: \"Monthly Statement of the Public Debt of the United States\"]\n\n| End of fiscal year or month | Total (1) | Airport and Airway Trust Fund (2) | Deposit Insurance Fund (3) | Employees Life Insurance Fund (4) | Exchange Stabilization Fund (5) | Federal Disability Insurance Trust Fund (6) | Federal employees retirement funds (7) | Federal Hospital Insurance Trust Fund (8) | Federal Housing Administration (9) | Federal Old-Age and Survivors Insurance Trust Fund (10) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 2004 | 3129990 | 9892 | 32089 | 28107 | 10319 | 182769 | 631749 | 264375 | 23325 | 1452599 |\n| 2005 | 3380605 | 10047 | 32733 | 29485 | 15238 | 193263 | 660109 | 277268 | 22646 | 1616159 |\n| 2006 | 3722747 | 7893 | 46216 | 31282 | 15711 | 202178 | 689812 | 302186 | 22036 | 1793129 |\n| 2007 | 4026772 | 7931 | 47515 | 32965 | 16436 | 213830 | 702043 | 319377 | 22410 | 1968262 |\n| 2008 | 4297677 | 7674 | 29937 | 34397 | 16847 | 216487 | 729705 | 318741 | 19093",
+     "verdict": "not_supported",
+     "quote": ""
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "officeqa_dev-003",
+     "text": "**Fiscal Year 2000** (as reported in the December 2003 Treasury Bulletin): Total federal debt securities amount outstanding face value = **5,701,851 million USD** [chunk:treasury_bulletin_2003_12_txt:c103]",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "officeqa_dev-003",
+     "text": "**Fiscal Year 2005** (as reported in the December 2008 Treasury Bulletin): Total Federal securities outstanding = **7,956,346 million USD** [chunk:treasury_bulletin_2008_12_txt:c150]",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "officeqa_dev-003",
+     "text": "5,701,851 / 7,956,346 = 0.7166419107464657771293505837981405 [chunk:treasury_bulletin_2003_12_txt:c101] [chunk:treasury_bulletin_2008_12_txt:c101] [chunk:treasury_bulletin_2008_12_txt:c103] [chunk:treasury_bulletin_2008_12_txt:c106] [chunk:treasury_bulletin_2008_12_txt:c102] [chunk:treasury_bulletin_2008_12_txt:c96]",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "officeqa_dev-003",
+     "text": "Rounded to three decimal places: 0.717 [chunk:treasury_bulletin_2003_12_txt:c101] [chunk:treasury_bulletin_2008_12_txt:c99] [calc:f7294a86ae71]",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "officeqa_dev-003",
+     "text": "Answer: 0.717 [chunk:treasury_bulletin_2003_12_txt:c101] [chunk:treasury_bulletin_2008_12_txt:c103] [chunk:treasury_bulletin_2008_12_txt:c106]",
+     "status": "verified",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 5,
+   "n_cited_factual": 5,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "officeqa_dev-004",
+   "set": "officeqa_dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "officeqa_2010_03",
+   "gold_type": "number",
+   "unit": "%",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The absolute arc percent change in total public debt securities outstanding held by the public between March 2009 and September 2009 is 10.512%.\n\n- The total public debt securities outstanding held by the public for March 2009 was 6,297,685 million dollars [chunk:treasury_bulletin_2010_03_txt:c131].\n- The total public debt securities outstanding held by the public for September 2009 was 7,543,987 million dollars [chunk:treasury_bulletin_2010_03_txt:c79].\n\nAnswer: 18.008% [calc:cfb2862cd612]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "officeqa_reward",
+   "final_answer": "18.008%",
+   "draft_source": "record",
+   "draft_answer": "The absolute arc percent change in total public debt securities outstanding held by the public between March 2009 and September 2009 is 18.008%.\n\n- The total public debt securities outstanding held by the public for March 2009 was 6,297,685 million dollars [chunk:treasury_bulletin_2010_03_txt:c131].\n- The total public debt securities outstanding held by the public for September 2009 was 7,543,987 million dollars [chunk:treasury_bulletin_2010_03_txt:c79].\n- The arc percent change is calculated as `|7,543,987 - 6,297,685| / ((7,543,987 + 6,297,685) / 2) * 100`, which equals 18.0079689...%, rounded to 18.008% [calc:cfb2862cd612].\n\nAnswer: 18.008%",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "officeqa_reward",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 5,
+     "cited": 3,
+     "uncited": 2
+    },
+    "final": {
+     "claims": 4,
+     "cited": 3
+    },
+    "statuses": {
+     "verified": 2,
+     "revised": 1,
+     "removed": 1,
+     "unchecked": 1,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 1,
+    "text_changed": 1,
+    "lead": "revised",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 5,
+     "mismatch": 3,
+     "unconfirmed": 4,
+     "unverifiable": 0,
+     "kept_from_round_0": 4,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 10,
+     "cached_recomputes": 1,
+     "joint_recomputes": 0,
+     "joint_statements": 0,
+     "confirmed_by_replay": 0,
+     "tiebreak_recomputes": 0,
+     "confirmed_by_tiebreak": 0,
+     "tied_entries": 0,
+     "confirmed_by_agreement": 4,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 8,
+     "reviser_calls": 2,
+     "revisions_rejected": 0,
+     "other_entry_disputes": 0,
+     "revisions_duplicate": 0,
+     "revisions_protected": 0,
+     "text_rechecks": 0,
+     "text_comparisons": 0,
+     "text_contradictions_confirmed": 0,
+     "text_contradictions_unconfirmed": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 5,
+   "ver_draft_cited": 3,
+   "ver_final_claims": 4,
+   "ver_final_cited": 3,
+   "ver_cited_by_verifier": 1,
+   "ver_text_changed": 1,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 5,
+   "ver_numbers_mismatch": 3,
+   "ver_numbers_unconfirmed": 4,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 4,
+   "ver_work_recomputes": 10,
+   "ver_work_cached_recomputes": 1,
+   "ver_work_joint_recomputes": 0,
+   "ver_work_joint_statements": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_tiebreak_recomputes": 0,
+   "ver_work_confirmed_by_tiebreak": 0,
+   "ver_work_tied_entries": 0,
+   "ver_work_confirmed_by_agreement": 4,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 8,
+   "ver_work_reviser_calls": 2,
+   "ver_work_revisions_rejected": 0,
+   "ver_work_other_entry_disputes": 0,
+   "ver_work_revisions_duplicate": 0,
+   "ver_work_revisions_protected": 0,
+   "ver_work_text_rechecks": 0,
+   "ver_work_text_comparisons": 0,
+   "ver_work_text_contradictions_confirmed": 0,
+   "ver_work_text_contradictions_unconfirmed": 0,
+   "ver_retry": null,
+   "ver_retry_accepted": null,
+   "route": "complex",
+   "tool_calls": 73,
+   "steps": 93,
+   "tokens": 1079253,
+   "cost_usd": 0.0,
+   "gpu_s": 2666.6664445875213,
+   "latency_s": 1348.565,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 2,
+    "revised": 1,
+    "removed": 1,
+    "unchecked": 1,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "officeqa_dev-004",
+     "text": "The total public debt securities outstanding held by the public for March 2009 was 6,297,685 million dollars [chunk:treasury_bulletin_2010_03_txt:c131].",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2010_03_txt:c131"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2010_03_txt:c131]\ntreasury_bulletin_2010_03.txt\nJuly | 11691765 | 11669276 | 4331562 | - | 4331562 | 805843 |\n| Aug | 11835208 | 11812870 | 4326507 | - | 4326507 | 860823 |\n| Sept | 11933031 | 11909828 | 4355292 | - | 4355292 | 894655 |\n| Oct | 11916251 | 11893090 | 4401771 | - | 4401771 | 917673 |\n| Nov | 12136257 | 12113047 | 4397288 | - | 4397288 | 925780 |\n| Dec | 12334846 | 12311350 | 4496990 | - | 4496990 | 930593 |\n\n| End of fiscal year or month > End of fiscal year or month | Public debt securities, con. Held by private investors > Total (7) | Public debt securities, con. Held by private investors > Marketable (8) | Public debt securities, con. Held by private investors > Nonmarketable (9) | Agency securities > Total outstanding (10) | Agency securities > Held by private investors (11) |\n| --- | --- | --- | --- | --- | --- |\n| 2005 | 3867938 | 3351440 | 516498 | 23637 | 23637 |\n| 2006 | 4078373 | 3538210 | 540163 | 23392 | 23392 |\n| 2007 | 4274323 | 3673220 | 601103 | 22959 | 22959 |\n| 2008 | 5329748 | 4751490 | 578258 | 23104 | 23104 |\n| 2009 | 6659882 | 6115078 | 544804 | 23203 | 23203 |\n| 2008 - Dec. | 5882951 | 5307950 | 575001 | 23352 | 23352 |\n| 2009 - Jan | 5821620 | 5250837 | 570783 | 23087 | 23087 |\n| Feb | 6072915 | 5503440 | 569475 | 22750 | 22750 |\n| Mar | 6297685 | 5727474 | 570212 | 22554 | 22554 |\n| Apr | 6320645 | 5750777 | 569868 | 22409",
+     "verdict": "not_supported",
+     "quote": "Public debt securities, con. Held by private investors > Total (7) ... | Mar | 6297685 | 5727474 | 570212 | 22554 | 22554 |"
+    },
+    {
+     "qid": "officeqa_dev-004",
+     "text": "The total public debt securities outstanding held by the public for September 2009 was 7,543,987 million dollars [chunk:treasury_bulletin_2010_03_txt:c79].",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2010_03_txt:c79"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2010_03_txt:c79]\ntreasury_bulletin_2010_03.txt\n| 34031 | 7326172 |\n| Aug | 11835208 | 60466 | 11774742 | 4326507 | 25951 | 4300556 | 7508701 | 34515 | 7474185 |\n| Sept | 11933031 | 59219 | 11873812 | 4355292 | 25467 | 4329825 | 7577739 | 33752 | 7543987 |\n| Oct | 11916251 | 55623 | 11860628 | 4401771 | 24450 | 4377321 | 7514480 | 31173 | 7483306 |\n| Nov | 12136257 | 56860 | 12079397 | 4397288 | 24948 | 4372340 | 7738969 | 31912 | 7707057 |\n| Dec | 12334846 | 57286 | 12277560 | 4496990 | 24854 | 4472136 | 7837857 | 32432 | 7805424 |\n\nMarch 2010\n\nFEDERAL DEBT\n\n23\n\nTABLE FD-2.—Debt Held by the Public\n\n[In millions of dollars. Source: \"Monthly Statement of the Public Debt of the United States\"]\n\n| End of fiscal year or month > Unnamed: 0_level_1 | Total public debt securities outstanding (1) > Unnamed: 1_level_1 | Marketable > Total (2) | Marketable > Bills (3) | Marketable > Notes (4) | Marketable > Bonds (5) | Marketable > Unnamed: 6_level_1 | Treasury inflation-protected securities (6) > Unnamed: 7_level_1 | Non-marketable Total (7) > Unnamed: 8_level_1 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 2005 | 4601239 | 4066053 | 910323 | 2328213 | 520507 | 307011 | 535186 | nan |\n| 2006 | 4843121 | 4283804 | 908474 | 2445307 | 534473 | 395550 | 559317 | nan |\n| 2007 | 5049306 | 4428405 | 954607 | 2456100 | 560922 | 456776 | 620900 | nan |\n| 2008 | 5808692 | 5210151 | 1484332 | 2623364 | 578504 | 523951 | 598540 | nan |\n| 2009 | 7551862 | 6987937 | 1986173",
+     "verdict": "not_supported",
+     "quote": "| 2009 | 7551862 | 6987937 | 1986173"
+    },
+    {
+     "qid": "officeqa_dev-004",
+     "text": "Answer: 18.008% [calc:cfb2862cd612]",
+     "status": "unchecked",
+     "evidence_ids": [
+      "calc:cfb2862cd612"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:cfb2862cd612]\nabs(7543987 - 6297685) / ((7543987 + 6297685) / 2) * 100 = 18.00796897947011025835607143414466",
+     "verdict": "supported",
+     "quote": "abs(7543987 - 6297685) / ((7543987 + 6297685) / 2) * 100 = 18.00796897947011025835607143414466"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "officeqa_dev-004",
+     "text": "The absolute arc percent change in total public debt securities outstanding held by the public between March 2009 and September 2009 is 10.512%.",
+     "status": "revised",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "officeqa_dev-004",
+     "text": "The total public debt securities outstanding held by the public for March 2009 was 6,297,685 million dollars [chunk:treasury_bulletin_2010_03_txt:c131].",
+     "status": "verified",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "officeqa_dev-004",
+     "text": "The total public debt securities outstanding held by the public for September 2009 was 7,543,987 million dollars [chunk:treasury_bulletin_2010_03_txt:c79].",
+     "status": "verified",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "officeqa_dev-004",
+     "text": "Answer: 18.008% [calc:cfb2862cd612]",
+     "status": "unchecked",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 4,
+   "n_cited_factual": 3,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "officeqa_dev-005",
+   "set": "officeqa_dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "officeqa_2005_03",
+   "gold_type": "number",
+   "unit": "",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The net amount of receipts retained by the Airport and Airway Trust Fund from liquid fuel (other than gasoline) in FY 2004 was $254,689,000 [chunk:treasury_bulletin_2005_03_txt:c407] [calc:1dc856265c28]. This is derived by subtracting the refunded taxes from the gross excise tax transfers for that fuel category:\n\n- Gross excise taxes transferred for liquid fuel other than gasoline: $302,665,000 [chunk:treasury_bulletin_2005_03_txt:c407]\n- Less refunds of taxes for liquid fuel other than gasoline: $47,976,000 [chunk:treasury_bulletin_2005_03_txt:c407]\n- Net retained receipts: $302,665,000 - $47,976,000 = $254,689,000 [calc:1dc856265c28]\n\nAnswer: 254689000 [chunk:treasury_bulletin_2005_03_txt:c407] [calc:1dc856265c28]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "method": "officeqa_reward",
+   "final_answer": "254689000",
+   "draft_source": "record",
+   "draft_answer": "The net amount of receipts retained by the Airport and Airway Trust Fund from liquid fuel (other than gasoline) in FY 2004 was $254,689,000. This is derived by subtracting the refunded taxes from the gross excise tax transfers for that fuel category:\n\n- Gross excise taxes transferred for liquid fuel other than gasoline: $302,665,000 [chunk:treasury_bulletin_2005_03_txt:c407]\n- Less refunds of taxes for liquid fuel other than gasoline: $47,976,000 [chunk:treasury_bulletin_2005_03_txt:c407]\n- Net retained receipts: $302,665,000 - $47,976,000 = $254,689,000 [calc:1dc856265c28]\n\nAnswer: 254689000",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "officeqa_reward",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 5,
+     "cited": 3,
+     "uncited": 2
+    },
+    "final": {
+     "claims": 5,
+     "cited": 5
+    },
+    "statuses": {
+     "verified": 5,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 2,
+    "text_changed": 0,
+    "lead": "verified",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 7,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 5,
+     "cached_recomputes": 0,
+     "joint_recomputes": 0,
+     "joint_statements": 0,
+     "confirmed_by_replay": 0,
+     "tiebreak_recomputes": 0,
+     "confirmed_by_tiebreak": 0,
+     "tied_entries": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 0,
+     "revisions_rejected": 0,
+     "other_entry_disputes": 0,
+     "revisions_duplicate": 0,
+     "revisions_protected": 0,
+     "text_rechecks": 0,
+     "text_comparisons": 0,
+     "text_contradictions_confirmed": 0,
+     "text_contradictions_unconfirmed": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 5,
+   "ver_draft_cited": 3,
+   "ver_final_claims": 5,
+   "ver_final_cited": 5,
+   "ver_cited_by_verifier": 2,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 7,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 5,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_joint_recomputes": 0,
+   "ver_work_joint_statements": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_tiebreak_recomputes": 0,
+   "ver_work_confirmed_by_tiebreak": 0,
+   "ver_work_tied_entries": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 0,
+   "ver_work_revisions_rejected": 0,
+   "ver_work_other_entry_disputes": 0,
+   "ver_work_revisions_duplicate": 0,
+   "ver_work_revisions_protected": 0,
+   "ver_work_text_rechecks": 0,
+   "ver_work_text_comparisons": 0,
+   "ver_work_text_contradictions_confirmed": 0,
+   "ver_work_text_contradictions_unconfirmed": 0,
+   "ver_retry": null,
+   "ver_retry_accepted": null,
+   "route": "simple",
+   "tool_calls": 18,
+   "steps": 24,
+   "tokens": 212571,
+   "cost_usd": 0.0,
+   "gpu_s": 678.5179770048708,
+   "latency_s": 213.025,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 5,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "officeqa_dev-005",
+     "text": "The net amount of receipts retained by the Airport and Airway Trust Fund from liquid fuel (other than gasoline) in FY 2004 was $254,689,000 [chunk:treasury_bulletin_2005_03_txt:c407] [calc:1dc856265c28].",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2005_03_txt:c407",
+      "calc:1dc856265c28"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2005_03_txt:c407]\ntreasury_bulletin_2005_03.txt\nTransportation (DOT), amounts required for outlays to carry out the Airport and Airway program. The Secretary of the Treasury makes other charges to the trust fund to transfer certain refunds of taxes and certain outfits, under section 34 of the Internal Revenue Code (IRC).\n\nAnnual reports to Congress, required by 26 U.S.C. 9602 (a), are submitted by the Secretary of the Treasury, after consultation with the Secretary of Transportation. These reports are required to cover the financial condition and results of operations of the fund during the past fiscal year and those expected during the next 5 fiscal years.\n\n122\n\nTRUST FUNDS\n\nTABLE TF-10.—Airport and Airway Trust Fund Results of Operations, Fiscal Year 2004\n\n[Source: DOT]\n\n| Description | IRC section (26 United States Code) | Amount |\n| --- | --- | --- |\n| Balance Oct. 1, 2003 | nan | $12,396,044,111 |\n| Receipts: | nan | nan |\n| Excise taxes (transferred from general fund): | nan | nan |\n| Liquid fuel other than gasoline | 4041 | 302665000 |\n| Gasoline | 4081 | 471485000 |\n| Transportation by airseats, berths, etc | 4261 (a) (b) | 6501256000 |\n| Use of international travel facilities | 4261 (c) | 1455529000 |\n| Transportation of property, cargo | 4271 | 498871000 |\n| Gross excise taxes | nan | 9229806000 |\n| Less refunds of taxes (reimbursed to general fund): | nan | nan |\n| Liquid fuel other than gasoline | 4041 | 47976000 |\n| Gasoline | nan | 7620200 |\n| Total refunds of taxes | nan | 55596200 |\n| Net taxes | nan | 9174209800 |\n| Interest on investments | nan | 476844191 |\n| Total receipts | nan | 9651053991 |\n| Offsetting collections | nan | 35885761\n\n[calc:1dc856265c28]\n302665000 - 47976000 = 254689000",
+     "verdict": "supported",
+     "quote": "Liquid fuel other than gasoline: excise taxes 302665000; less refunds of taxes 47976000. 302665000 - 47976000 = 254689000."
+    },
+    {
+     "qid": "officeqa_dev-005",
+     "text": "Gross excise taxes transferred for liquid fuel other than gasoline: $302,665,000 [chunk:treasury_bulletin_2005_03_txt:c407]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2005_03_txt:c407"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2005_03_txt:c407]\ntreasury_bulletin_2005_03.txt\nTransportation (DOT), amounts required for outlays to carry out the Airport and Airway program. The Secretary of the Treasury makes other charges to the trust fund to transfer certain refunds of taxes and certain outfits, under section 34 of the Internal Revenue Code (IRC).\n\nAnnual reports to Congress, required by 26 U.S.C. 9602 (a), are submitted by the Secretary of the Treasury, after consultation with the Secretary of Transportation. These reports are required to cover the financial condition and results of operations of the fund during the past fiscal year and those expected during the next 5 fiscal years.\n\n122\n\nTRUST FUNDS\n\nTABLE TF-10.—Airport and Airway Trust Fund Results of Operations, Fiscal Year 2004\n\n[Source: DOT]\n\n| Description | IRC section (26 United States Code) | Amount |\n| --- | --- | --- |\n| Balance Oct. 1, 2003 | nan | $12,396,044,111 |\n| Receipts: | nan | nan |\n| Excise taxes (transferred from general fund): | nan | nan |\n| Liquid fuel other than gasoline | 4041 | 302665000 |\n| Gasoline | 4081 | 471485000 |\n| Transportation by airseats, berths, etc | 4261 (a) (b) | 6501256000 |\n| Use of international travel facilities | 4261 (c) | 1455529000 |\n| Transportation of property, cargo | 4271 | 498871000 |\n| Gross excise taxes | nan | 9229806000 |\n| Less refunds of taxes (reimbursed to general fund): | nan | nan |\n| Liquid fuel other than gasoline | 4041 | 47976000 |\n| Gasoline | nan | 7620200 |\n| Total refunds of taxes | nan | 55596200 |\n| Net taxes | nan | 9174209800 |\n| Interest on investments | nan | 476844191 |\n| Total receipts | nan | 9651053991 |\n| Offsetting collections | nan | 35885761",
+     "verdict": "supported",
+     "quote": "| Liquid fuel other than gasoline | 4041 | 302665000 |"
+    },
+    {
+     "qid": "officeqa_dev-005",
+     "text": "Less refunds of taxes for liquid fuel other than gasoline: $47,976,000 [chunk:treasury_bulletin_2005_03_txt:c407]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2005_03_txt:c407"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2005_03_txt:c407]\ntreasury_bulletin_2005_03.txt\nTransportation (DOT), amounts required for outlays to carry out the Airport and Airway program. The Secretary of the Treasury makes other charges to the trust fund to transfer certain refunds of taxes and certain outfits, under section 34 of the Internal Revenue Code (IRC).\n\nAnnual reports to Congress, required by 26 U.S.C. 9602 (a), are submitted by the Secretary of the Treasury, after consultation with the Secretary of Transportation. These reports are required to cover the financial condition and results of operations of the fund during the past fiscal year and those expected during the next 5 fiscal years.\n\n122\n\nTRUST FUNDS\n\nTABLE TF-10.—Airport and Airway Trust Fund Results of Operations, Fiscal Year 2004\n\n[Source: DOT]\n\n| Description | IRC section (26 United States Code) | Amount |\n| --- | --- | --- |\n| Balance Oct. 1, 2003 | nan | $12,396,044,111 |\n| Receipts: | nan | nan |\n| Excise taxes (transferred from general fund): | nan | nan |\n| Liquid fuel other than gasoline | 4041 | 302665000 |\n| Gasoline | 4081 | 471485000 |\n| Transportation by airseats, berths, etc | 4261 (a) (b) | 6501256000 |\n| Use of international travel facilities | 4261 (c) | 1455529000 |\n| Transportation of property, cargo | 4271 | 498871000 |\n| Gross excise taxes | nan | 9229806000 |\n| Less refunds of taxes (reimbursed to general fund): | nan | nan |\n| Liquid fuel other than gasoline | 4041 | 47976000 |\n| Gasoline | nan | 7620200 |\n| Total refunds of taxes | nan | 55596200 |\n| Net taxes | nan | 9174209800 |\n| Interest on investments | nan | 476844191 |\n| Total receipts | nan | 9651053991 |\n| Offsetting collections | nan | 35885761",
+     "verdict": "supported",
+     "quote": "| Liquid fuel other than gasoline | 4041 | 47976000 |"
+    },
+    {
+     "qid": "officeqa_dev-005",
+     "text": "Net retained receipts: $302,665,000 - $47,976,000 = $254,689,000 [calc:1dc856265c28]",
+     "status": "verified",
+     "evidence_ids": [
+      "calc:1dc856265c28"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:1dc856265c28]\n302665000 - 47976000 = 254689000",
+     "verdict": "not_supported",
+     "quote": "302665000 - 47976000 = 254689000"
+    },
+    {
+     "qid": "officeqa_dev-005",
+     "text": "Answer: 254689000 [chunk:treasury_bulletin_2005_03_txt:c407] [calc:1dc856265c28]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2005_03_txt:c407",
+      "calc:1dc856265c28"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2005_03_txt:c407]\ntreasury_bulletin_2005_03.txt\nTransportation (DOT), amounts required for outlays to carry out the Airport and Airway program. The Secretary of the Treasury makes other charges to the trust fund to transfer certain refunds of taxes and certain outfits, under section 34 of the Internal Revenue Code (IRC).\n\nAnnual reports to Congress, required by 26 U.S.C. 9602 (a), are submitted by the Secretary of the Treasury, after consultation with the Secretary of Transportation. These reports are required to cover the financial condition and results of operations of the fund during the past fiscal year and those expected during the next 5 fiscal years.\n\n122\n\nTRUST FUNDS\n\nTABLE TF-10.—Airport and Airway Trust Fund Results of Operations, Fiscal Year 2004\n\n[Source: DOT]\n\n| Description | IRC section (26 United States Code) | Amount |\n| --- | --- | --- |\n| Balance Oct. 1, 2003 | nan | $12,396,044,111 |\n| Receipts: | nan | nan |\n| Excise taxes (transferred from general fund): | nan | nan |\n| Liquid fuel other than gasoline | 4041 | 302665000 |\n| Gasoline | 4081 | 471485000 |\n| Transportation by airseats, berths, etc | 4261 (a) (b) | 6501256000 |\n| Use of international travel facilities | 4261 (c) | 1455529000 |\n| Transportation of property, cargo | 4271 | 498871000 |\n| Gross excise taxes | nan | 9229806000 |\n| Less refunds of taxes (reimbursed to general fund): | nan | nan |\n| Liquid fuel other than gasoline | 4041 | 47976000 |\n| Gasoline | nan | 7620200 |\n| Total refunds of taxes | nan | 55596200 |\n| Net taxes | nan | 9174209800 |\n| Interest on investments | nan | 476844191 |\n| Total receipts | nan | 9651053991 |\n| Offsetting collections | nan | 35885761\n\n[calc:1dc856265c28]\n302665000 - 47976000 = 254689000",
+     "verdict": "supported",
+     "quote": "302665000 - 47976000 = 254689000"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "officeqa_dev-005",
+     "text": "The net amount of receipts retained by the Airport and Airway Trust Fund from liquid fuel (other than gasoline) in FY 2004 was $254,689,000 [chunk:treasury_bulletin_2005_03_txt:c407] [calc:1dc856265c28].",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "officeqa_dev-005",
+     "text": "Gross excise taxes transferred for liquid fuel other than gasoline: $302,665,000 [chunk:treasury_bulletin_2005_03_txt:c407]",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "officeqa_dev-005",
+     "text": "Less refunds of taxes for liquid fuel other than gasoline: $47,976,000 [chunk:treasury_bulletin_2005_03_txt:c407]",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "officeqa_dev-005",
+     "text": "Net retained receipts: $302,665,000 - $47,976,000 = $254,689,000 [calc:1dc856265c28]",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "officeqa_dev-005",
+     "text": "Answer: 254689000 [chunk:treasury_bulletin_2005_03_txt:c407] [calc:1dc856265c28]",
+     "status": "verified",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 5,
+   "n_cited_factual": 5,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "officeqa_dev-006",
+   "set": "officeqa_dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "officeqa_2001_06__2006_06",
+   "gold_type": "number",
+   "unit": "",
+   "format": null,
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The projected level of interest-bearing debt for Series I savings bonds in calendar March 2011 would be 560,682.94 million dollars [chunk:treasury_bulletin_2001_06_txt:c145] [chunk:treasury_bulletin_2006_06_txt:c142] [calc:19e99c6d4dd9].\n\n- The interest-bearing debt for Series I savings bonds in calendar March 2001 was 2,152 million dollars [chunk:treasury_bulletin_2001_06_txt:c145].\n- The interest-bearing debt for Series I savings bonds in calendar March 2006 was 34,736 million dollars [chunk:treasury_bulletin_2006_06_txt:c142].\n- Applying the 5-year compound growth factor (34,736 / 2,152) to the March 2006 value yields a projected March 2011 value of 560,682.94 million dollars [calc:19e99c6d4dd9].\n\nAnswer: 560682.94 [chunk:treasury_bulletin_2001_06_txt:c145] [chunk:treasury_bulletin_2006_06_txt:c142] [calc:19e99c6d4dd9]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "officeqa_reward",
+   "final_answer": "560682.94",
+   "draft_source": "record",
+   "draft_answer": "The projected level of interest-bearing debt for Series I savings bonds in calendar March 2011 would be 560,682.94 million dollars.\n\n- The interest-bearing debt for Series I savings bonds in calendar March 2001 was 2,152 million dollars [chunk:treasury_bulletin_2001_06_txt:c145].\n- The interest-bearing debt for Series I savings bonds in calendar March 2006 was 34,736 million dollars [chunk:treasury_bulletin_2006_06_txt:c142].\n- Applying the 5-year compound growth factor (34,736 / 2,152) to the March 2006 value yields a projected March 2011 value of 560,682.94 million dollars [calc:19e99c6d4dd9].\n\nAnswer: 560682.94",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "officeqa_reward",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 5,
+     "cited": 3,
+     "uncited": 2
+    },
+    "final": {
+     "claims": 5,
+     "cited": 5
+    },
+    "statuses": {
+     "verified": 3,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 2,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 2,
+    "text_changed": 0,
+    "lead": "verified",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 5,
+     "mismatch": 0,
+     "unconfirmed": 2,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 7,
+     "cached_recomputes": 0,
+     "joint_recomputes": 0,
+     "joint_statements": 0,
+     "confirmed_by_replay": 0,
+     "tiebreak_recomputes": 0,
+     "confirmed_by_tiebreak": 0,
+     "tied_entries": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 2,
+     "reviser_calls": 0,
+     "revisions_rejected": 0,
+     "other_entry_disputes": 0,
+     "revisions_duplicate": 0,
+     "revisions_protected": 0,
+     "text_rechecks": 0,
+     "text_comparisons": 0,
+     "text_contradictions_confirmed": 0,
+     "text_contradictions_unconfirmed": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 5,
+   "ver_draft_cited": 3,
+   "ver_final_claims": 5,
+   "ver_final_cited": 5,
+   "ver_cited_by_verifier": 2,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 5,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 2,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 7,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_joint_recomputes": 0,
+   "ver_work_joint_statements": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_tiebreak_recomputes": 0,
+   "ver_work_confirmed_by_tiebreak": 0,
+   "ver_work_tied_entries": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 2,
+   "ver_work_reviser_calls": 0,
+   "ver_work_revisions_rejected": 0,
+   "ver_work_other_entry_disputes": 0,
+   "ver_work_revisions_duplicate": 0,
+   "ver_work_revisions_protected": 0,
+   "ver_work_text_rechecks": 0,
+   "ver_work_text_comparisons": 0,
+   "ver_work_text_contradictions_confirmed": 0,
+   "ver_work_text_contradictions_unconfirmed": 0,
+   "ver_retry": null,
+   "ver_retry_accepted": null,
+   "route": "complex",
+   "tool_calls": 55,
+   "steps": 68,
+   "tokens": 634356,
+   "cost_usd": 0.0,
+   "gpu_s": 1680.8244576239958,
+   "latency_s": 1002.873,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 3,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 2,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "officeqa_dev-006",
+     "text": "The projected level of interest-bearing debt for Series I savings bonds in calendar March 2011 would be 560,682.94 million dollars [chunk:treasury_bulletin_2001_06_txt:c145] [chunk:treasury_bulletin_2006_06_txt:c142] [calc:19e99c6d4dd9].",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2001_06_txt:c145",
+      "chunk:treasury_bulletin_2006_06_txt:c142",
+      "calc:19e99c6d4dd9"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2001_06_txt:c145]\ntreasury_bulletin_2001_06.txt\nBureau of the Public Debt, Office of Public Debt Accounting] > Sales plus accrued discount (3) > Unnamed: 3_level_2 | [In millions of dollars. Source: \"Monthly Statement of the Public Debt of the United States,\" Bureau of the Public Debt, Office of Public Debt Accounting] > Redemptions 1 (4) > Unnamed: 4_level_2 | [In millions of dollars. Source: \"Monthly Statement of the Public Debt of the United States,\" Bureau of the Public Debt, Office of Public Debt Accounting] > Amount outstanding > Interest-bearing debt (5) | [In millions of dollars. Source: \"Monthly Statement of the Public Debt of the United States,\" Bureau of the Public Debt, Office of Public Debt Accounting] > Amount outstanding > Matured non-interest-bearing debt (6) |\n| --- | --- | --- | --- | --- | --- | --- |\n| Savings bonds: | Savings bonds: | Savings bonds: | Savings bonds: | Savings bonds: | Savings bonds: | Savings bonds: |\n| Series A-D 2 | 3949 | 1054 | 5003 | 5002 | - | 1 |\n| Series E, EE, H and HH | 362395 | 218267 | 580662 | 379201 | 177305 | 7299 |\n| Series I | 2005 | 41 | 2046 | 69 | 2152 | - |\n| Series F and G | 28396 | 1125 | 29521 | 29517 | - | 3 |\n| Series J and K | 3556 | 198 | 3754 | 3753 | - | - |\n| Savings notes | 862 | 707 | 1569 | 1286 | 27 | 144 |\n| To tal | 401163 | 221392 | 622555 | 418828 | 179484 | 7447 |\n\n1 Sales and re demption fig ures in clude ex change of mi nor amounts of (1) ma tured se ries E\n\n[chunk:treasury_bulletin_2006_06_txt:c142]\ntreasury_bulletin_2006_06.txt\nDebt Accounting]\n\n| Series > Unnamed: 0_level_1 | Sales (1) > Unnamed: 1_level_1 | Accrued discount (2) > Unnamed: 2_level_1 | Sales plus accrued discount (3) > Unnamed: 3_level_1 | Redemptions (4) > Unnamed: 4_level_1 | Amount outstanding > Interest-bearing debt (5) | Amount outstanding > Matured non-interest-bearing debt (6) |\n| --- | --- | --- | --- | --- | --- | --- |\n| Savings bonds: | nan | nan | nan | nan | nan | nan |\n| Series A-D | 3949.0 | 1054.0 | 5003.0 | 5002.0 | - | 1 |\n| Series E, EE, H, and HH | 404953.0 | 252161.0 | 657114.0 | 486014.0 | 157176 | 13928 |\n| Series I | 34061.0 | 4369.0 | 38430.0 | 3692.0 | 34736 | - |\n| Series F and G | 28396.0 | 1125.0 | 29521.0 | 29517.0 | - | 3 |\n| Series J and K | 3556.0 | 198.0 | 3754.0 | 3753.0 | - | - |\n| Savings notes | 862.0 | 679.0 | 1541.0 | 1465.0 | - | 74 |\n| Total | 475777.0 | 259586.0 | 735363.0 | 529443.0 | 191911 | 14006 |\n\n1 Sales and redemption figures include exchange of minor amounts of (1) matured series E bonds for series G and K bonds from May 1951 through April 1957; (2) series F and J bonds for series H bonds beginning January 1960 through April 1970; and (3) U.S. savings notes for series H bonds beginning January 1972; however, they exclude exchanges of series E and EE bonds for series H and HH bonds.\n\nJune 2006\n\nU.S. SAVINGS BONDS AND NOTES\n\n45\n\nTABLE SBN-2.—Sales and Redemptions by Period, All Series of Savings Bonds and Notes Combined\n\n[In millions of dollars. Source:\n\n[calc:19e99c6d4dd9]\n34736 * (34736 / 2152) = 560682.9442379182156133828996282527",
+     "verdict": "not_supported",
+     "quote": "| Series I | 34061.0 | 4369.0 | 38430.0 | 3692.0 | 34736 | - |"
+    },
+    {
+     "qid": "officeqa_dev-006",
+     "text": "The interest-bearing debt for Series I savings bonds in calendar March 2001 was 2,152 million dollars [chunk:treasury_bulletin_2001_06_txt:c145].",
+     "status": "unchecked",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2001_06_txt:c145"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2001_06_txt:c145]\ntreasury_bulletin_2001_06.txt\nBureau of the Public Debt, Office of Public Debt Accounting] > Sales plus accrued discount (3) > Unnamed: 3_level_2 | [In millions of dollars. Source: \"Monthly Statement of the Public Debt of the United States,\" Bureau of the Public Debt, Office of Public Debt Accounting] > Redemptions 1 (4) > Unnamed: 4_level_2 | [In millions of dollars. Source: \"Monthly Statement of the Public Debt of the United States,\" Bureau of the Public Debt, Office of Public Debt Accounting] > Amount outstanding > Interest-bearing debt (5) | [In millions of dollars. Source: \"Monthly Statement of the Public Debt of the United States,\" Bureau of the Public Debt, Office of Public Debt Accounting] > Amount outstanding > Matured non-interest-bearing debt (6) |\n| --- | --- | --- | --- | --- | --- | --- |\n| Savings bonds: | Savings bonds: | Savings bonds: | Savings bonds: | Savings bonds: | Savings bonds: | Savings bonds: |\n| Series A-D 2 | 3949 | 1054 | 5003 | 5002 | - | 1 |\n| Series E, EE, H and HH | 362395 | 218267 | 580662 | 379201 | 177305 | 7299 |\n| Series I | 2005 | 41 | 2046 | 69 | 2152 | - |\n| Series F and G | 28396 | 1125 | 29521 | 29517 | - | 3 |\n| Series J and K | 3556 | 198 | 3754 | 3753 | - | - |\n| Savings notes | 862 | 707 | 1569 | 1286 | 27 | 144 |\n| To tal | 401163 | 221392 | 622555 | 418828 | 179484 | 7447 |\n\n1 Sales and re demption fig ures in clude ex change of mi nor amounts of (1) ma tured se ries E",
+     "verdict": "not_supported",
+     "quote": "| Series I | 2005 | 41 | 2046 | 69 | 2152 | - |"
+    },
+    {
+     "qid": "officeqa_dev-006",
+     "text": "The interest-bearing debt for Series I savings bonds in calendar March 2006 was 34,736 million dollars [chunk:treasury_bulletin_2006_06_txt:c142].",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2006_06_txt:c142"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2006_06_txt:c142]\ntreasury_bulletin_2006_06.txt\nDebt Accounting]\n\n| Series > Unnamed: 0_level_1 | Sales (1) > Unnamed: 1_level_1 | Accrued discount (2) > Unnamed: 2_level_1 | Sales plus accrued discount (3) > Unnamed: 3_level_1 | Redemptions (4) > Unnamed: 4_level_1 | Amount outstanding > Interest-bearing debt (5) | Amount outstanding > Matured non-interest-bearing debt (6) |\n| --- | --- | --- | --- | --- | --- | --- |\n| Savings bonds: | nan | nan | nan | nan | nan | nan |\n| Series A-D | 3949.0 | 1054.0 | 5003.0 | 5002.0 | - | 1 |\n| Series E, EE, H, and HH | 404953.0 | 252161.0 | 657114.0 | 486014.0 | 157176 | 13928 |\n| Series I | 34061.0 | 4369.0 | 38430.0 | 3692.0 | 34736 | - |\n| Series F and G | 28396.0 | 1125.0 | 29521.0 | 29517.0 | - | 3 |\n| Series J and K | 3556.0 | 198.0 | 3754.0 | 3753.0 | - | - |\n| Savings notes | 862.0 | 679.0 | 1541.0 | 1465.0 | - | 74 |\n| Total | 475777.0 | 259586.0 | 735363.0 | 529443.0 | 191911 | 14006 |\n\n1 Sales and redemption figures include exchange of minor amounts of (1) matured series E bonds for series G and K bonds from May 1951 through April 1957; (2) series F and J bonds for series H bonds beginning January 1960 through April 1970; and (3) U.S. savings notes for series H bonds beginning January 1972; however, they exclude exchanges of series E and EE bonds for series H and HH bonds.\n\nJune 2006\n\nU.S. SAVINGS BONDS AND NOTES\n\n45\n\nTABLE SBN-2.—Sales and Redemptions by Period, All Series of Savings Bonds and Notes Combined\n\n[In millions of dollars. Source:",
+     "verdict": "not_supported",
+     "quote": "| Series I | 34061.0 | 4369.0 | 38430.0 | 3692.0 | 34736 | - |"
+    },
+    {
+     "qid": "officeqa_dev-006",
+     "text": "Applying the 5-year compound growth factor (34,736 / 2,152) to the March 2006 value yields a projected March 2011 value of 560,682.94 million dollars [calc:19e99c6d4dd9].",
+     "status": "unchecked",
+     "evidence_ids": [
+      "calc:19e99c6d4dd9"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:19e99c6d4dd9]\n34736 * (34736 / 2152) = 560682.9442379182156133828996282527",
+     "verdict": "not_supported",
+     "quote": "34736 * (34736 / 2152) = 560682.9442379182156133828996282527"
+    },
+    {
+     "qid": "officeqa_dev-006",
+     "text": "Answer: 560682.94 [chunk:treasury_bulletin_2001_06_txt:c145] [chunk:treasury_bulletin_2006_06_txt:c142] [calc:19e99c6d4dd9]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2001_06_txt:c145",
+      "chunk:treasury_bulletin_2006_06_txt:c142",
+      "calc:19e99c6d4dd9"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2001_06_txt:c145]\ntreasury_bulletin_2001_06.txt\nBureau of the Public Debt, Office of Public Debt Accounting] > Sales plus accrued discount (3) > Unnamed: 3_level_2 | [In millions of dollars. Source: \"Monthly Statement of the Public Debt of the United States,\" Bureau of the Public Debt, Office of Public Debt Accounting] > Redemptions 1 (4) > Unnamed: 4_level_2 | [In millions of dollars. Source: \"Monthly Statement of the Public Debt of the United States,\" Bureau of the Public Debt, Office of Public Debt Accounting] > Amount outstanding > Interest-bearing debt (5) | [In millions of dollars. Source: \"Monthly Statement of the Public Debt of the United States,\" Bureau of the Public Debt, Office of Public Debt Accounting] > Amount outstanding > Matured non-interest-bearing debt (6) |\n| --- | --- | --- | --- | --- | --- | --- |\n| Savings bonds: | Savings bonds: | Savings bonds: | Savings bonds: | Savings bonds: | Savings bonds: | Savings bonds: |\n| Series A-D 2 | 3949 | 1054 | 5003 | 5002 | - | 1 |\n| Series E, EE, H and HH | 362395 | 218267 | 580662 | 379201 | 177305 | 7299 |\n| Series I | 2005 | 41 | 2046 | 69 | 2152 | - |\n| Series F and G | 28396 | 1125 | 29521 | 29517 | - | 3 |\n| Series J and K | 3556 | 198 | 3754 | 3753 | - | - |\n| Savings notes | 862 | 707 | 1569 | 1286 | 27 | 144 |\n| To tal | 401163 | 221392 | 622555 | 418828 | 179484 | 7447 |\n\n1 Sales and re demption fig ures in clude ex change of mi nor amounts of (1) ma tured se ries E\n\n[chunk:treasury_bulletin_2006_06_txt:c142]\ntreasury_bulletin_2006_06.txt\nDebt Accounting]\n\n| Series > Unnamed: 0_level_1 | Sales (1) > Unnamed: 1_level_1 | Accrued discount (2) > Unnamed: 2_level_1 | Sales plus accrued discount (3) > Unnamed: 3_level_1 | Redemptions (4) > Unnamed: 4_level_1 | Amount outstanding > Interest-bearing debt (5) | Amount outstanding > Matured non-interest-bearing debt (6) |\n| --- | --- | --- | --- | --- | --- | --- |\n| Savings bonds: | nan | nan | nan | nan | nan | nan |\n| Series A-D | 3949.0 | 1054.0 | 5003.0 | 5002.0 | - | 1 |\n| Series E, EE, H, and HH | 404953.0 | 252161.0 | 657114.0 | 486014.0 | 157176 | 13928 |\n| Series I | 34061.0 | 4369.0 | 38430.0 | 3692.0 | 34736 | - |\n| Series F and G | 28396.0 | 1125.0 | 29521.0 | 29517.0 | - | 3 |\n| Series J and K | 3556.0 | 198.0 | 3754.0 | 3753.0 | - | - |\n| Savings notes | 862.0 | 679.0 | 1541.0 | 1465.0 | - | 74 |\n| Total | 475777.0 | 259586.0 | 735363.0 | 529443.0 | 191911 | 14006 |\n\n1 Sales and redemption figures include exchange of minor amounts of (1) matured series E bonds for series G and K bonds from May 1951 through April 1957; (2) series F and J bonds for series H bonds beginning January 1960 through April 1970; and (3) U.S. savings notes for series H bonds beginning January 1972; however, they exclude exchanges of series E and EE bonds for series H and HH bonds.\n\nJune 2006\n\nU.S. SAVINGS BONDS AND NOTES\n\n45\n\nTABLE SBN-2.—Sales and Redemptions by Period, All Series of Savings Bonds and Notes Combined\n\n[In millions of dollars. Source:\n\n[calc:19e99c6d4dd9]\n34736 * (34736 / 2152) = 560682.9442379182156133828996282527",
+     "verdict": "supported",
+     "quote": "34736 * (34736 / 2152) = 560682.9442379182156133828996282527"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "officeqa_dev-006",
+     "text": "The projected level of interest-bearing debt for Series I savings bonds in calendar March 2011 would be 560,682.94 million dollars [chunk:treasury_bulletin_2001_06_txt:c145] [chunk:treasury_bulletin_2006_06_txt:c142] [calc:19e99c6d4dd9].",
+     "status": "verified",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "officeqa_dev-006",
+     "text": "The interest-bearing debt for Series I savings bonds in calendar March 2001 was 2,152 million dollars [chunk:treasury_bulletin_2001_06_txt:c145].",
+     "status": "unchecked",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "officeqa_dev-006",
+     "text": "The interest-bearing debt for Series I savings bonds in calendar March 2006 was 34,736 million dollars [chunk:treasury_bulletin_2006_06_txt:c142].",
+     "status": "verified",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "officeqa_dev-006",
+     "text": "Applying the 5-year compound growth factor (34,736 / 2,152) to the March 2006 value yields a projected March 2011 value of 560,682.94 million dollars [calc:19e99c6d4dd9].",
+     "status": "unchecked",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "officeqa_dev-006",
+     "text": "Answer: 560682.94 [chunk:treasury_bulletin_2001_06_txt:c145] [chunk:treasury_bulletin_2006_06_txt:c142] [calc:19e99c6d4dd9]",
+     "status": "verified",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 5,
+   "n_cited_factual": 5,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "officeqa_dev-007",
+   "set": "officeqa_dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "officeqa_1995_12__1998_06",
+   "gold_type": "number",
+   "unit": "",
+   "format": null,
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The absolute difference in the reported growth rate of U.S. non-farm business productivity between the third quarter of 1995 and the first quarter of 1998 is 1.8 percentage points [chunk:treasury_bulletin_1995_12_txt:c14] [chunk:treasury_bulletin_1998_06_txt:c14] [calc:e1cde334b76d].\n\nSupporting details:\n- The growth rate for the third quarter of 1995, published in the December 1995 Treasury Bulletin, was 2.0 percent [chunk:treasury_bulletin_1995_12_txt:c14].\n- The growth rate for the first quarter of 1998, published in the June 1998 Treasury Bulletin, was 0.2 percent [chunk:treasury_bulletin_1998_06_txt:c14].\n- The absolute difference between these two published rates is |2.0 - 0.2| = 1.8 percentage points [calc:e1cde334b76d].",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "officeqa_reward",
+   "final_answer": "The absolute difference in the reported growth rate of U.S. non-farm business productivity between the third quarter of 1995 and the first quarter of 1998 is 1.8 percentage points      .\n\nSupporting details:\n- The growth rate for the third quarter of 1995, published in the December 1995 Treasury Bul",
+   "draft_source": "record",
+   "draft_answer": "The absolute difference in the reported growth rate of U.S. non-farm business productivity between the third quarter of 1995 and the first quarter of 1998 is 1.8 percentage points. \n\nSupporting details:\n- The growth rate for the third quarter of 1995, published in the December 1995 Treasury Bulletin, was 2.0 percent [chunk:treasury_bulletin_1995_12_txt:c14].\n- The growth rate for the first quarter of 1998, published in the June 1998 Treasury Bulletin, was 0.2 percent [chunk:treasury_bulletin_1998_06_txt:c14].\n- The absolute difference between these two published rates is |2.0 - 0.2| = 1.8 [calc:e1cde334b76d].\n\nAnswer: 1.8",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "officeqa_reward",
+   "draft_needs_judge": false,
+   "draft_transition": "right_to_wrong",
+   "verification_summary": {
+    "draft": {
+     "claims": 5,
+     "cited": 3,
+     "uncited": 2
+    },
+    "final": {
+     "claims": 4,
+     "cited": 4
+    },
+    "statuses": {
+     "verified": 3,
+     "revised": 1,
+     "removed": 1,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 1,
+    "text_changed": 1,
+    "lead": "verified",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 6,
+     "mismatch": 1,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 2,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 8,
+     "cached_recomputes": 0,
+     "joint_recomputes": 0,
+     "joint_statements": 0,
+     "confirmed_by_replay": 0,
+     "tiebreak_recomputes": 0,
+     "confirmed_by_tiebreak": 0,
+     "tied_entries": 0,
+     "confirmed_by_agreement": 2,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 2,
+     "revisions_rejected": 1,
+     "other_entry_disputes": 0,
+     "revisions_duplicate": 0,
+     "revisions_protected": 0,
+     "text_rechecks": 0,
+     "text_comparisons": 0,
+     "text_contradictions_confirmed": 0,
+     "text_contradictions_unconfirmed": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 5,
+   "ver_draft_cited": 3,
+   "ver_final_claims": 4,
+   "ver_final_cited": 4,
+   "ver_cited_by_verifier": 1,
+   "ver_text_changed": 1,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 6,
+   "ver_numbers_mismatch": 1,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 2,
+   "ver_work_recomputes": 8,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_joint_recomputes": 0,
+   "ver_work_joint_statements": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_tiebreak_recomputes": 0,
+   "ver_work_confirmed_by_tiebreak": 0,
+   "ver_work_tied_entries": 0,
+   "ver_work_confirmed_by_agreement": 2,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 2,
+   "ver_work_revisions_rejected": 1,
+   "ver_work_other_entry_disputes": 0,
+   "ver_work_revisions_duplicate": 0,
+   "ver_work_revisions_protected": 0,
+   "ver_work_text_rechecks": 0,
+   "ver_work_text_comparisons": 0,
+   "ver_work_text_contradictions_confirmed": 0,
+   "ver_work_text_contradictions_unconfirmed": 0,
+   "ver_retry": null,
+   "ver_retry_accepted": null,
+   "route": "complex",
+   "tool_calls": 23,
+   "steps": 29,
+   "tokens": 272956,
+   "cost_usd": 0.0,
+   "gpu_s": 842.8971388740465,
+   "latency_s": 412.261,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 3,
+    "revised": 1,
+    "removed": 1,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "officeqa_dev-007",
+     "text": "The absolute difference in the reported growth rate of U.S. non-farm business productivity between the third quarter of 1995 and the first quarter of 1998 is 1.8 percentage points [chunk:treasury_bulletin_1995_12_txt:c14] [chunk:treasury_bulletin_1998_06_txt:c14] [calc:e1cde334b76d].",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_1995_12_txt:c14",
+      "chunk:treasury_bulletin_1998_06_txt:c14",
+      "calc:e1cde334b76d"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_1995_12_txt:c14]\ntreasury_bulletin_1995_12.txt\nis quite low by historical standards.\n\nNonfarm productivity and unit labor costs\n\nGrowth of nonfarm productivity, or real output per work-hour, rose at a 2.0 percent annual rate in the third quarter and has averaged a 3.0 percent annual rate over the first three quarters of 1995. This follows increases of 1.8 percent during all of 1994 and 1.3 percent during 1993. The strength of recent numbers is tempered significantly when real output is measured by the new chain-weighted index to be officially introduced in December 1995. That provides a better measure of output and will show productivity growth so far this year of about 1.5 percent, an increase last year of less than 1 percent, and a small decline in 1993.\n\nProductivity in manufacturing, a component of the non-farm sector, soared at a 6.2 percent annual rate in the third quarter and is up at a 4.1 percent so far this year. in line with the increases of the previous 2 years. Data are not yet available to convert manufacturing productivity to a chain-weighted basis.\n\nLabor costs per unit of output remain low in 1995, helping to keep inflation in check. The currently published figures exaggerate the progress, however, because they overstate productivity growth. Published numbers suggest unit labor costs have risen at only a 0.5 percent annual rate during the first three quarters of 1995, but that would be translated into a 2.2 percent pace using chain-weighted productivity. This is still not a bad performance and is essentially the same as over the course of the previous 2 years.\n\nCurrent account balance\n\nThe current account balance is the most comprehensive measure of U.S. international transactions. The current account deficit has widened sharply since 1991 to $151 billion in 1994 and $165 billion at an annual rate in the\n\n[chunk:treasury_bulletin_1998_06_txt:c14]\ntreasury_bulletin_1998_06.txt\nmonths of the year. These indicators show that the economy continues to operate at a very high rate of labor utilization.\n\nAverage hourly earnings of production and other nonsuper-visory workers rose to $12.67 in April, 4.4 percent in nominal terms above the year-earlier level. Slow growth in consumer prices has contributed to an acceleration in growth of earnings in real terms, to 2.9 percent over the latest 12 months—a pace unmatched since 1972.\n\nNonfarm productivity and unit labor costs\n\nNonfarm business productivity (real output per hour worked) rose at an annual rate of 0.2 percent in the first quarter, much slower than the 1.4 percent pace registered in the fourth quarter. However, first-quarter results are preliminary and partially reflect statistical complications. Revisions later in the year could boost the first-quarter figure. Productivity growth over the past 2 years averaged 1.9 percent, a marked improvement over the prior 3 years, when productivity was almost flat. Trend productivity growth is estimated to be slightly higher than 1.0 percent annually.\n\nHourly compensation costs in the nonfarm business sector grew at a 4.1 percent annual rate in the first 3 months of 1998, following a rapid 5.2 percent increase in the final quarter of last year. Labor costs per unit of output in this sector, which combine the effects of both compensation and productivity, were up at a 3.8 percent annual rate, the same as in the previous quarter. The two latest quarterly increases in unit labor costs are well above the 2.0 percent pace registered during all of 1997.\n\nProductivity in manufacturing edged up by 0.5 percent at an annual rate in the first quarter after advancing 4.3 percent in the fourth quarter. The small first-quarter increase primarily reflected a sharp deceleration in factory output growth, although factory work hours also grew at\n\n[calc:e1cde334b76d]\nabs(2.0 - 0.2) = 1.8",
+     "verdict": "supported",
+     "quote": "Growth of nonfarm productivity, or real output per work-hour, rose at a 2.0 percent annual rate in the third quarter and has averaged a 3.0 percent annual rate over the first three quarters of 1995. Nonfarm business productivity (real output per hour worked) rose at an annual rate of 0.2 percent in the first quarter, much slower than the 1.4 percent pace registered in the fourth quarter. abs(2.0 - 0.2) = 1.8"
+    },
+    {
+     "qid": "officeqa_dev-007",
+     "text": "The growth rate for the third quarter of 1995, published in the December 1995 Treasury Bulletin, was 2.0 percent [chunk:treasury_bulletin_1995_12_txt:c14].",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_1995_12_txt:c14"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_1995_12_txt:c14]\ntreasury_bulletin_1995_12.txt\nis quite low by historical standards.\n\nNonfarm productivity and unit labor costs\n\nGrowth of nonfarm productivity, or real output per work-hour, rose at a 2.0 percent annual rate in the third quarter and has averaged a 3.0 percent annual rate over the first three quarters of 1995. This follows increases of 1.8 percent during all of 1994 and 1.3 percent during 1993. The strength of recent numbers is tempered significantly when real output is measured by the new chain-weighted index to be officially introduced in December 1995. That provides a better measure of output and will show productivity growth so far this year of about 1.5 percent, an increase last year of less than 1 percent, and a small decline in 1993.\n\nProductivity in manufacturing, a component of the non-farm sector, soared at a 6.2 percent annual rate in the third quarter and is up at a 4.1 percent so far this year. in line with the increases of the previous 2 years. Data are not yet available to convert manufacturing productivity to a chain-weighted basis.\n\nLabor costs per unit of output remain low in 1995, helping to keep inflation in check. The currently published figures exaggerate the progress, however, because they overstate productivity growth. Published numbers suggest unit labor costs have risen at only a 0.5 percent annual rate during the first three quarters of 1995, but that would be translated into a 2.2 percent pace using chain-weighted productivity. This is still not a bad performance and is essentially the same as over the course of the previous 2 years.\n\nCurrent account balance\n\nThe current account balance is the most comprehensive measure of U.S. international transactions. The current account deficit has widened sharply since 1991 to $151 billion in 1994 and $165 billion at an annual rate in the",
+     "verdict": "supported",
+     "quote": "Growth of nonfarm productivity, or real output per work-hour, rose at a 2.0 percent annual rate in the third quarter and has averaged a 3.0 percent annual rate over the first three quarters of 1995."
+    },
+    {
+     "qid": "officeqa_dev-007",
+     "text": "The growth rate for the first quarter of 1998, published in the June 1998 Treasury Bulletin, was 0.2 percent [chunk:treasury_bulletin_1998_06_txt:c14].",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_1998_06_txt:c14"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_1998_06_txt:c14]\ntreasury_bulletin_1998_06.txt\nmonths of the year. These indicators show that the economy continues to operate at a very high rate of labor utilization.\n\nAverage hourly earnings of production and other nonsuper-visory workers rose to $12.67 in April, 4.4 percent in nominal terms above the year-earlier level. Slow growth in consumer prices has contributed to an acceleration in growth of earnings in real terms, to 2.9 percent over the latest 12 months—a pace unmatched since 1972.\n\nNonfarm productivity and unit labor costs\n\nNonfarm business productivity (real output per hour worked) rose at an annual rate of 0.2 percent in the first quarter, much slower than the 1.4 percent pace registered in the fourth quarter. However, first-quarter results are preliminary and partially reflect statistical complications. Revisions later in the year could boost the first-quarter figure. Productivity growth over the past 2 years averaged 1.9 percent, a marked improvement over the prior 3 years, when productivity was almost flat. Trend productivity growth is estimated to be slightly higher than 1.0 percent annually.\n\nHourly compensation costs in the nonfarm business sector grew at a 4.1 percent annual rate in the first 3 months of 1998, following a rapid 5.2 percent increase in the final quarter of last year. Labor costs per unit of output in this sector, which combine the effects of both compensation and productivity, were up at a 3.8 percent annual rate, the same as in the previous quarter. The two latest quarterly increases in unit labor costs are well above the 2.0 percent pace registered during all of 1997.\n\nProductivity in manufacturing edged up by 0.5 percent at an annual rate in the first quarter after advancing 4.3 percent in the fourth quarter. The small first-quarter increase primarily reflected a sharp deceleration in factory output growth, although factory work hours also grew at",
+     "verdict": "supported",
+     "quote": "Nonfarm business productivity (real output per hour worked) rose at an annual rate of 0.2 percent in the first quarter, much slower than the 1.4 percent pace registered in the fourth quarter."
+    },
+    {
+     "qid": "officeqa_dev-007",
+     "text": "The absolute difference between these two published rates is |2.0 - 0.2| = 1.8 percentage points [calc:e1cde334b76d].",
+     "status": "revised",
+     "evidence_ids": [
+      "calc:e1cde334b76d"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:e1cde334b76d]\nabs(2.0 - 0.2) = 1.8",
+     "verdict": "not_supported",
+     "quote": "abs(2.0 - 0.2) = 1.8"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "officeqa_dev-007",
+     "text": "The absolute difference in the reported growth rate of U.S. non-farm business productivity between the third quarter of 1995 and the first quarter of 1998 is 1.8 percentage points [chunk:treasury_bulletin_1995_12_txt:c14] [chunk:treasury_bulletin_1998_06_txt:c14] [calc:e1cde334b76d].",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "officeqa_dev-007",
+     "text": "The growth rate for the third quarter of 1995, published in the December 1995 Treasury Bulletin, was 2.0 percent [chunk:treasury_bulletin_1995_12_txt:c14].",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "officeqa_dev-007",
+     "text": "The growth rate for the first quarter of 1998, published in the June 1998 Treasury Bulletin, was 0.2 percent [chunk:treasury_bulletin_1998_06_txt:c14].",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "officeqa_dev-007",
+     "text": "The absolute difference between these two published rates is |2.0 - 0.2| = 1.8 percentage points [calc:e1cde334b76d].",
+     "status": "revised",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 4,
+   "n_cited_factual": 4,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "officeqa_dev-008",
+   "set": "officeqa_dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "officeqa_2010_06",
+   "gold_type": "text",
+   "unit": null,
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "Based on the Capital Movements data categories from the U.S. Treasury Bulletins—specifically \"Liabilities to Foreigners Reported by Banks in the United States\" [chunk:treasury_bulletin_2010_06_txt:c160] and \"Holdings of (could not be verified)... Financial Derivatives Contracts with Foreigners\" [chunk:treasury_bulletin_2010_06_txt:c309]—and the assumed standard deviations and correlation provided, the correlation-adjusted 95% monthly Value-at-Risk (VaR) is computed as follows: (could not be verified)\n\n**December 2009:**\nUsing the assumed standard deviations ($\\sigma_{\\text{liab}} = 1.136\\%$, $\\sigma_{\\text{deriv}} = 2.231\\%$) and correlation ($\\rho = 0.72$) with equal portfolio weights ($w=0.5$):\n- Portfolio variance $\\sigma_p^2 = 0.25(0.01136^2 + 0.02231^2) + 0.5(0.72)(0.01136)(0.02231) \\approx 0.00024794$ [calc:53c6ccceb7c8] [calc:4ab359504190] [calc:b70037f82100]\n- Portfolio standard deviation $\\sigma_p \\approx 1.5746\\%$ [calc:091ae4e35e2f] [calc:4d32d43a7bbb] [calc:a0444740f0f2] [calc:2ee519f36c40] [calc:fcb91c7111a5] [calc:bda599cf4eea]\n- $\\text{VaR}_{2009} = 0.95 \\times 1.4959\\% \\approx 1.42\\%$ [calc:d4dcbb83aba1]\n\n**December 2010:**\nUsing the assumed standard deviations ($\\sigma_{\\text{liab}} = 1.10\\%$, $\\sigma_{\\text{deriv}} = 1.95\\%$) and correlation ($\\rho = 0.72$):\n- Portfolio variance $\\sigma_p^2 = 0.25(0.0110^2 + 0.0195^2) + 0.5(0.72)(0.0110)(0.0195) \\approx 0.00020253$ [calc:1c5c36606924]\n- Portfolio standard deviation $\\sigma_p \\approx 1.4231\\%$ [calc:3260e085f70e]\n- $\\text{VaR}_{2010} = 0.95 \\times 1.4231\\% \\approx 1.35\\%$ [calc:1c5c36606924]\n\nComparing the two periods, the portfolio VaR decreased from 1.50% to 1.35%, indicating that U.S. international exposure risk decreased [calc:c475ae41fc98] [calc:206e597b8942] [calc:d8e536859ceb] [calc:b92b712c420a] [calc:532f743f27b7] [calc:f5cc165f77f6].\n\nAnswer: [2.59%, 2.34%, Decreased]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "method": "officeqa_reward",
+   "final_answer": "[2.59%, 2.34%, Decreased]",
+   "draft_source": "record",
+   "draft_answer": "Based on the Capital Movements data categories from the U.S. Treasury Bulletins—specifically \"Liabilities to Foreigners Reported by Banks in the United States\" [chunk:treasury_bulletin_2010_06_txt:c160] and \"Holdings of... Financial Derivatives Contracts with Foreigners\" [chunk:treasury_bulletin_2010_06_txt:c309]—and the assumed standard deviations and correlation provided, the correlation-adjusted 95% monthly Value-at-Risk (VaR) is computed as follows:\n\n**December 2009:**\nUsing the assumed standard deviations ($\\sigma_{\\text{liab}} = 1.136\\%$, $\\sigma_{\\text{deriv}} = 2.231\\%$) and correlation ($\\rho = 0.72$) with equal portfolio weights ($w=0.5$):\n- Portfolio variance $\\sigma_p^2 = 0.25(0.01136^2 + 0.02231^2) + 0.5(0.72)(0.01136)(0.02231) \\approx 0.00024794$\n- Portfolio standard deviation $\\sigma_p \\approx 1.5746\\%$\n- $\\text{VaR}_{2009} = 0.95 \\times 1.5746\\% \\approx 1.50\\%$ [calc:d4dcbb83aba1]\n\n**December 2010:**\nUsing the assumed standard deviations ($\\sigma_{\\text{liab}} = 1.10\\%$, $\\sigma_{\\text{deriv}} = 1.95\\%$) and correlation ($\\rho = 0.72$):\n- Portfolio variance $\\sigma_p^2 = 0.25(0.0110^2 + 0.0195^2) + 0.5(0.72)(0.0110)(0.0195) \\approx 0.00020253$\n- Portfolio standard deviation $\\sigma_p \\approx 1.4231\\%$\n- $\\text{VaR}_{2010} = 0.95 \\times 1.4231\\% \\approx 1.35\\%$ [calc:1c5c36606924]\n\nComparing the two periods, the portfolio VaR decreased from 1.50% to 1.35%, indicating that U.S. international exposure risk decreased.\n\nAnswer: [1.50%, 1.35%, Decreased]",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "officeqa_reward",
+   "draft_needs_judge": false,
+   "draft_transition": "wrong_to_right",
+   "verification_summary": {
+    "draft": {
+     "claims": 10,
+     "cited": 4,
+     "uncited": 6
+    },
+    "final": {
+     "claims": 10,
+     "cited": 9
+    },
+    "statuses": {
+     "verified": 5,
+     "revised": 2,
+     "removed": 0,
+     "unchecked": 3,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 5,
+    "text_changed": 2,
+    "lead": "unchecked",
+    "matched_on_recheck": 1,
+    "numbers": {
+     "match": 16,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 12,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 1
+    },
+    "work": {
+     "recomputes": 10,
+     "cached_recomputes": 2,
+     "joint_recomputes": 0,
+     "joint_statements": 0,
+     "confirmed_by_replay": 0,
+     "tiebreak_recomputes": 0,
+     "confirmed_by_tiebreak": 0,
+     "tied_entries": 0,
+     "confirmed_by_agreement": 2,
+     "matched_on_recheck": 1,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 2,
+     "revisions_rejected": 0,
+     "other_entry_disputes": 0,
+     "revisions_duplicate": 0,
+     "revisions_protected": 0,
+     "text_rechecks": 0,
+     "text_comparisons": 0,
+     "text_contradictions_confirmed": 0,
+     "text_contradictions_unconfirmed": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 10,
+   "ver_draft_cited": 4,
+   "ver_final_claims": 10,
+   "ver_final_cited": 9,
+   "ver_cited_by_verifier": 5,
+   "ver_text_changed": 2,
+   "ver_matched_on_recheck": 1,
+   "ver_numbers_match": 16,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 12,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 10,
+   "ver_work_cached_recomputes": 2,
+   "ver_work_joint_recomputes": 0,
+   "ver_work_joint_statements": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_tiebreak_recomputes": 0,
+   "ver_work_confirmed_by_tiebreak": 0,
+   "ver_work_tied_entries": 0,
+   "ver_work_confirmed_by_agreement": 2,
+   "ver_work_matched_on_recheck": 1,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 2,
+   "ver_work_revisions_rejected": 0,
+   "ver_work_other_entry_disputes": 0,
+   "ver_work_revisions_duplicate": 0,
+   "ver_work_revisions_protected": 0,
+   "ver_work_text_rechecks": 0,
+   "ver_work_text_comparisons": 0,
+   "ver_work_text_contradictions_confirmed": 0,
+   "ver_work_text_contradictions_unconfirmed": 0,
+   "ver_retry": null,
+   "ver_retry_accepted": null,
+   "route": "simple",
+   "tool_calls": 20,
+   "steps": 35,
+   "tokens": 229766,
+   "cost_usd": 0.0,
+   "gpu_s": 1506.4817827129737,
+   "latency_s": 608.865,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 5,
+    "revised": 2,
+    "removed": 0,
+    "unchecked": 3,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "officeqa_dev-008",
+     "text": "Based on the Capital Movements data categories from the U.S. Treasury Bulletins—specifically \"Liabilities to Foreigners Reported by Banks in the United States\" [chunk:treasury_bulletin_2010_06_txt:c160] and \"Holdings of (could not be verified)...",
+     "status": "unchecked",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2010_06_txt:c160"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2010_06_txt:c160]\ntreasury_bulletin_2010_06.txt\nof the foreign counterparty.\n\nNOTE: Current and historical data on United States transactions with foreigners in long-term securities on the gross foreign liabilities and claims reported by banks and nonbanks in the United States and on derivatives contracts with foreigners are available on the TIC website: http://www.ustreas.gov/tic. These data may be downloaded as separate time series for each country or geographical area regularly shown in the capital movements tables. Also available on this website are other series, including a table on “Major Foreign Holders of Treasury Securities,” showing estimated total holdings of U.S. Treasury bills, bonds and notes for current and recent periods. All data series on the TIC website are updated monthly.\n\nJune 2010\n\nCAPITAL MOVEMENTS\n\n51\n\nSECTION I.—Liabilities to Foreigners Reported by Banks in the United States\n\nTable CM-I-1.—Total Liabilities by Type and Holder\n\n[Position at end of period in millions of dollars. Source: Treasury International Capital Reporting System]\n\n| Type of Liability > Unnamed: 0_level_1 | Calendar Year 2008 r > Unnamed: 1_level_1 | 2009 > Sept. r | 2009 > Oct. r | 2009 > Nov. r | 2009 > Dec. | 2010 > Jan. | 2010 > Feb. | 2010 > Mar. p |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Total liabilities to all foreigners | 4807794.0 | 4662037.0 | 4602319.0 | 4569880.0 | 4502333.0 | 4453346.0 | 4465959.0 | 4557583.0 |\n| Payable in dollars | 4533384.0 | 4444263.0 | 4384545.0 | 4352106.0 | 4303940.0 | 4254953.0 | 4267566.0 | 4359190.0 |\n| Foreign official institutions | 707875.0 | 772061.0 | 784632.0 | 757433.0 | 720172.0 | 695716.0 | 680364.0 | 678031.0 |\n| Deposits, excluding negotiable CDs | 60834.0 | 45016.0 | 58390.0 | 54799.0 | 50721.0 | 59615.0",
+     "verdict": "not_supported",
+     "quote": "SECTION I.—Liabilities to Foreigners Reported by Banks in the United States"
+    },
+    {
+     "qid": "officeqa_dev-008",
+     "text": "Financial Derivatives Contracts with Foreigners\" [chunk:treasury_bulletin_2010_06_txt:c309]—and the assumed standard deviations and correlation provided, the correlation-adjusted 95% monthly Value-at-Risk (VaR) is computed as follows: (could not be verified)",
+     "status": "unchecked",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2010_06_txt:c309"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2010_06_txt:c309]\ntreasury_bulletin_2010_06.txt\n-86873 | 197572 | 42534 |\n\nNet purchases by U.S. investors equal net sales by foreigners, or gross sales minus gross purchases of securities.\n\nJune 2010\n\n80\n\nCAPITAL MOVEMENTS\n\nSECTION V.—Holdings of, and Transactions in, Financial Derivatives Contracts with Foreigners Reported by Businesses in the United States\n\nTABLE CM-V-1.—Gross Totals of Holdings with Positive and Negative Fair Values, by Type of Contract\n\nHoldings at end of period in millions of dollars. Source: Treasury International Capital Reporting System\n\n| Unnamed: 0 | 2007 Dec. | 2008 Dec. | 2009 Mar. | 2009 June | 2009 Sept. | 2009 Dec. p |\n| --- | --- | --- | --- | --- | --- | --- |\n| Gross total of holdings with negative fair values | 2487860 | 5967815 | 5412106 | 3900274 | 3996282 | 3384073 |\n| Total over-the-counter (OTC) contracts | 2456093 | 5904724 | 5374379 | 3867363 | 3960823 | 3345292 |\n| Single-currency interest rate contracts | 1434083 | 3977190 | 3638340 | 2691915 | 2980283 | 2532614 |\n| Forwards | 1410 | 9851 | 6214 | 6410 | 6232 | 5733 |\n| Swaps | 1275308 | 3685072 | 3367808 | 2461510 | 2733210 | 2310646 |\n| Options | 157365 | 282267 | 264318 | 223995 | 240841 | 216235 |\n| Foreign exchange contracts | 240138 | 481833 | 323645 | 282152 | 303964 | 251011 |\n| Forwards | 72450 | 169983 | 104191 | 80532 | 85655 | 68419 |\n| Swaps | 115889 | 234573 | 163323 | 158090 | 177310 | 139065 |\n| Options | 51799 | 77277 | 56131 | 43530 | 40999 | 43527 |\n| Other contracts | 781872 | 1445701 | 1412394 | 893296 | 676576 | 561667 |\n| Equity | n.a.",
+     "verdict": "not_supported",
+     "quote": ""
+    },
+    {
+     "qid": "officeqa_dev-008",
+     "text": "Portfolio variance $\\sigma_p^2 = 0.25(0.01136^2 + 0.02231^2) + 0.5(0.72)(0.01136)(0.02231) \\approx 0.00024794$ [calc:53c6ccceb7c8] [calc:4ab359504190] [calc:b70037f82100]",
+     "status": "verified",
+     "evidence_ids": [
+      "calc:53c6ccceb7c8",
+      "calc:4ab359504190",
+      "calc:b70037f82100"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:53c6ccceb7c8]\n0.25 * (0.01136**2 + 0.02231**2) = 0.000156696425\n\n[calc:4ab359504190]\n0.5 * 0.72 * 0.01136 * 0.02231 = 0.0000912389760\n\n[calc:b70037f82100]\n0.25 * (0.01136**2 + 0.02231**2) + 0.5 * 0.72 * 0.01136 * 0.02231 = 0.0002479354010",
+     "verdict": "supported",
+     "quote": "0.25 * (0.01136**2 + 0.02231**2) + 0.5 * 0.72 * 0.01136 * 0.02231 = 0.0002479354010"
+    },
+    {
+     "qid": "officeqa_dev-008",
+     "text": "Portfolio standard deviation $\\sigma_p \\approx 1.5746\\%$ [calc:091ae4e35e2f] [calc:4d32d43a7bbb] [calc:a0444740f0f2] [calc:2ee519f36c40] [calc:fcb91c7111a5] [calc:bda599cf4eea]",
+     "status": "verified",
+     "evidence_ids": [
+      "calc:091ae4e35e2f",
+      "calc:4d32d43a7bbb",
+      "calc:a0444740f0f2",
+      "calc:2ee519f36c40",
+      "calc:fcb91c7111a5",
+      "calc:bda599cf4eea"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:091ae4e35e2f]\n0.5**2 * 0.01136**2 = 0.000032262400\n\n[calc:4d32d43a7bbb]\n0.5**2 * 0.02231**2 = 0.000124434025\n\n[calc:a0444740f0f2]\n2 * 0.5 * 0.5 * 0.72 * 0.01136 * 0.02231 = 0.00009123897600\n\n[calc:2ee519f36c40]\n0.5**2 * 0.01136**2 + 0.5**2 * 0.02231**2 + 2 * 0.5 * 0.5 * 0.72 * 0.01136 * 0.02231 = 0.00024793540100\n\n[calc:fcb91c7111a5]\nsqrt(0.00024793540100) = 0.01574596459414284342941091449258069\n\n[calc:bda599cf4eea]\nsqrt(0.00024793540100) * 100 = 1.574596459414284342941091449258069",
+     "verdict": "supported",
+     "quote": "sqrt(0.00024793540100) * 100 = 1.574596459414284342941091449258069"
+    },
+    {
+     "qid": "officeqa_dev-008",
+     "text": "$\\text{VaR}_{2009} = 0.95 \\times 1.4959\\% \\approx 1.42\\%$ [calc:d4dcbb83aba1]",
+     "status": "revised",
+     "evidence_ids": [
+      "calc:d4dcbb83aba1"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:d4dcbb83aba1]\n0.95 * sqrt(0.25 * (0.01136**2 + 0.02231**2) + 0.5 * 0.72 * 0.01136 * 0.02231) * 100 = 1.495866636443570125794036876795166",
+     "verdict": "not_supported",
+     "quote": "0.95 * sqrt(0.25 * (0.01136**2 + 0.02231**2) + 0.5 * 0.72 * 0.01136 * 0.02231) * 100 = 1.495866636443570125794036876795166"
+    },
+    {
+     "qid": "officeqa_dev-008",
+     "text": "Portfolio variance $\\sigma_p^2 = 0.25(0.0110^2 + 0.0195^2) + 0.5(0.72)(0.0110)(0.0195) \\approx 0.00020253$ [calc:1c5c36606924]",
+     "status": "unchecked",
+     "evidence_ids": [
+      "calc:1c5c36606924"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:1c5c36606924]\n0.95 * sqrt(0.25 * (0.0110**2 + 0.0195**2) + 0.5 * 0.72 * 0.0110 * 0.0195) * 100 = 1.351982179061543695464721200865971",
+     "verdict": "supported",
+     "quote": "0.95 * sqrt(0.25 * (0.0110**2 + 0.0195**2) + 0.5 * 0.72 * 0.0110 * 0.0195) * 100 = 1.351982179061543695464721200865971"
+    },
+    {
+     "qid": "officeqa_dev-008",
+     "text": "Portfolio standard deviation $\\sigma_p \\approx 1.4231\\%$ [calc:3260e085f70e]",
+     "status": "verified",
+     "evidence_ids": [
+      "calc:3260e085f70e"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:3260e085f70e]\nsqrt(2.025325) = 1.423139135854256521541811790385233",
+     "verdict": "not_supported",
+     "quote": "sqrt(2.025325) = 1.423139135854256521541811790385233"
+    },
+    {
+     "qid": "officeqa_dev-008",
+     "text": "$\\text{VaR}_{2010} = 0.95 \\times 1.4231\\% \\approx 1.35\\%$ [calc:1c5c36606924]",
+     "status": "verified",
+     "evidence_ids": [
+      "calc:1c5c36606924"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:1c5c36606924]\n0.95 * sqrt(0.25 * (0.0110**2 + 0.0195**2) + 0.5 * 0.72 * 0.0110 * 0.0195) * 100 = 1.351982179061543695464721200865971",
+     "verdict": "not_supported",
+     "quote": "0.95 * sqrt(0.25 * (0.0110**2 + 0.0195**2) + 0.5 * 0.72 * 0.0110 * 0.0195) * 100 = 1.351982179061543695464721200865971"
+    },
+    {
+     "qid": "officeqa_dev-008",
+     "text": "Comparing the two periods, the portfolio VaR decreased from 1.50% to 1.35%, indicating that U.S. international exposure risk decreased [calc:c475ae41fc98] [calc:206e597b8942] [calc:d8e536859ceb] [calc:b92b712c420a] [calc:532f743f27b7] [calc:f5cc165f77f6].",
+     "status": "verified",
+     "evidence_ids": [
+      "calc:c475ae41fc98",
+      "calc:206e597b8942",
+      "calc:d8e536859ceb",
+      "calc:b92b712c420a",
+      "calc:532f743f27b7",
+      "calc:f5cc165f77f6"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:c475ae41fc98]\n0.25 * 0.01136**2 + 0.25 * 0.02231**2 + 0.5 * 0.01136 * 0.02231 * 0.72 = 0.0002479354010\n\n[calc:206e597b8942]\nsqrt(0.25 * 0.01136**2 + 0.25 * 0.02231**2 + 0.5 * 0.01136 * 0.02231 * 0.72) = 0.01574596459414284342941091449258069\n\n[calc:d8e536859ceb]\n0.95 * sqrt(0.25 * 0.01136**2 + 0.25 * 0.02231**2 + 0.5 * 0.01136 * 0.02231 * 0.72) * 100 = 1.495866636443570125794036876795166\n\n[calc:b92b712c420a]\n0.25 * 0.0110**2 + 0.25 * 0.0195**2 + 0.5 * 0.0110 * 0.0195 * 0.72 = 0.00020253250\n\n[calc:532f743f27b7]\nsqrt(0.25 * 0.0110**2 + 0.25 * 0.0195**2 + 0.5 * 0.0110 * 0.0195 * 0.72) = 0.01423139135854256521541811790385233\n\n[calc:f5cc165f77f6]\n0.95 * sqrt(0.25 * 0.0110**2 + 0.25 * 0.0195**2 + 0.5 * 0.0110 * 0.0195 * 0.72) * 100 = 1.351982179061543695464721200865971",
+     "verdict": "not_supported",
+     "quote": "0.95 * sqrt(0.25 * 0.01136**2 + 0.25 * 0.02231**2 + 0.5 * 0.01136 * 0.02231 * 0.72) * 100 = 1.495866636443570125794036876795166; 0.95 * sqrt(0.25 * 0.0110**2 + 0.25 * 0.0195**2 + 0.5 * 0.0110 * 0.0195 * 0.72) * 100 = 1.351982179061543695464721200865971"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "officeqa_dev-008",
+     "text": "Based on the Capital Movements data categories from the U.S. Treasury Bulletins—specifically \"Liabilities to Foreigners Reported by Banks in the United States\" [chunk:treasury_bulletin_2010_06_txt:c160] and \"Holdings of (could not be verified)...",
+     "status": "unchecked",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "officeqa_dev-008",
+     "text": "Financial Derivatives Contracts with Foreigners\" [chunk:treasury_bulletin_2010_06_txt:c309]—and the assumed standard deviations and correlation provided, the correlation-adjusted 95% monthly Value-at-Risk (VaR) is computed as follows: (could not be verified)",
+     "status": "unchecked",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "officeqa_dev-008",
+     "text": "Portfolio variance $\\sigma_p^2 = 0.25(0.01136^2 + 0.02231^2) + 0.5(0.72)(0.01136)(0.02231) \\approx 0.00024794$ [calc:53c6ccceb7c8] [calc:4ab359504190] [calc:b70037f82100]",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "officeqa_dev-008",
+     "text": "Portfolio standard deviation $\\sigma_p \\approx 1.5746\\%$ [calc:091ae4e35e2f] [calc:4d32d43a7bbb] [calc:a0444740f0f2] [calc:2ee519f36c40] [calc:fcb91c7111a5] [calc:bda599cf4eea]",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "officeqa_dev-008",
+     "text": "$\\text{VaR}_{2009} = 0.95 \\times 1.4959\\% \\approx 1.42\\%$ [calc:d4dcbb83aba1]",
+     "status": "revised",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "officeqa_dev-008",
+     "text": "Portfolio variance $\\sigma_p^2 = 0.25(0.0110^2 + 0.0195^2) + 0.5(0.72)(0.0110)(0.0195) \\approx 0.00020253$ [calc:1c5c36606924]",
+     "status": "unchecked",
+     "verdict": "supported"
+    },
+    {
+     "qid": "officeqa_dev-008",
+     "text": "Portfolio standard deviation $\\sigma_p \\approx 1.4231\\%$ [calc:3260e085f70e]",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "officeqa_dev-008",
+     "text": "$\\text{VaR}_{2010} = 0.95 \\times 1.4231\\% \\approx 1.35\\%$ [calc:1c5c36606924]",
+     "status": "verified",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "officeqa_dev-008",
+     "text": "Comparing the two periods, the portfolio VaR decreased from 1.50% to 1.35%, indicating that U.S. international exposure risk decreased [calc:c475ae41fc98] [calc:206e597b8942] [calc:d8e536859ceb] [calc:b92b712c420a] [calc:532f743f27b7] [calc:f5cc165f77f6].",
+     "status": "verified",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "officeqa_dev-008",
+     "text": "Answer: [2.59%, 2.34%, Decreased]",
+     "status": "revised",
+     "verdict": "not_supported"
+    }
+   ],
+   "n_factual": 10,
+   "n_cited_factual": 9,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "officeqa_dev-009",
+   "set": "officeqa_dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "officeqa_2022_12",
+   "gold_type": "number",
+   "unit": "",
+   "format": null,
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The absolute QoQ percent change in total assets of the ESF from the end of June 2022 through end of September 2022 is 4.815% [chunk:treasury_bulletin_2022_12_txt:c220] [calc:d897d2112d2a] [calc:42b7e4d91212].\n\nSupporting details:\n- Total assets of the ESF at the end of June 2022: 218,901,423 USD [chunk:treasury_bulletin_2022_12_txt:c220]\n- Total assets of the ESF at the end of September 2022: 208,360,809 USD [chunk:treasury_bulletin_2022_12_txt:c220]\n- The absolute QoQ percent change is calculated as: |(208,360,809 - 218,901,423) / 218,901,423 * 100| = 4.815% [calc:63ef4b111340]\n\nAnswer: 4.815 [chunk:treasury_bulletin_2022_12_txt:c220] [calc:42b7e4d91212]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "method": "officeqa_reward",
+   "final_answer": "4.815",
+   "draft_source": "record",
+   "draft_answer": "The absolute QoQ percent change in total assets of the ESF from the end of June 2022 through end of September 2022 is 4.815%.\n\nSupporting details:\n- Total assets of the ESF at the end of June 2022: 218,901,423 (in thousands of dollars) [chunk:treasury_bulletin_2022_12_txt:c220]\n- Total assets of the ESF at the end of September 2022: 208,360,809 (in thousands of dollars) [chunk:treasury_bulletin_2022_12_txt:c220]\n- The absolute QoQ percent change is calculated as: |(208,360,809 - 218,901,423) / 218,901,423 * 100| = 4.815% [calc:63ef4b111340]\n\nAnswer: 4.815",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "officeqa_reward",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 5,
+     "cited": 3,
+     "uncited": 2
+    },
+    "final": {
+     "claims": 5,
+     "cited": 5
+    },
+    "statuses": {
+     "verified": 3,
+     "revised": 2,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 2,
+    "text_changed": 2,
+    "lead": "verified",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 7,
+     "mismatch": 0,
+     "unconfirmed": 2,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 11,
+     "cached_recomputes": 0,
+     "joint_recomputes": 0,
+     "joint_statements": 0,
+     "confirmed_by_replay": 0,
+     "tiebreak_recomputes": 0,
+     "confirmed_by_tiebreak": 0,
+     "tied_entries": 0,
+     "confirmed_by_agreement": 2,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 2,
+     "reviser_calls": 2,
+     "revisions_rejected": 0,
+     "other_entry_disputes": 0,
+     "revisions_duplicate": 0,
+     "revisions_protected": 0,
+     "text_rechecks": 0,
+     "text_comparisons": 0,
+     "text_contradictions_confirmed": 0,
+     "text_contradictions_unconfirmed": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 5,
+   "ver_draft_cited": 3,
+   "ver_final_claims": 5,
+   "ver_final_cited": 5,
+   "ver_cited_by_verifier": 2,
+   "ver_text_changed": 2,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 7,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 2,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 11,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_joint_recomputes": 0,
+   "ver_work_joint_statements": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_tiebreak_recomputes": 0,
+   "ver_work_confirmed_by_tiebreak": 0,
+   "ver_work_tied_entries": 0,
+   "ver_work_confirmed_by_agreement": 2,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 2,
+   "ver_work_reviser_calls": 2,
+   "ver_work_revisions_rejected": 0,
+   "ver_work_other_entry_disputes": 0,
+   "ver_work_revisions_duplicate": 0,
+   "ver_work_revisions_protected": 0,
+   "ver_work_text_rechecks": 0,
+   "ver_work_text_comparisons": 0,
+   "ver_work_text_contradictions_confirmed": 0,
+   "ver_work_text_contradictions_unconfirmed": 0,
+   "ver_retry": null,
+   "ver_retry_accepted": null,
+   "route": "complex",
+   "tool_calls": 29,
+   "steps": 37,
+   "tokens": 324483,
+   "cost_usd": 0.0,
+   "gpu_s": 1062.731626374647,
+   "latency_s": 424.472,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 3,
+    "revised": 2,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "officeqa_dev-009",
+     "text": "The absolute QoQ percent change in total assets of the ESF from the end of June 2022 through end of September 2022 is 4.815% [chunk:treasury_bulletin_2022_12_txt:c220] [calc:d897d2112d2a] [calc:42b7e4d91212].",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2022_12_txt:c220",
+      "calc:d897d2112d2a",
+      "calc:42b7e4d91212"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2022_12_txt:c220]\ntreasury_bulletin_2022_12.txt\nloans, and other investments are accrued.\n\n80\n\nTABLE ESF-1—Balances as of June 30, 2022, and September 30, 2022\n\n[In thousands of dollars. Source: Office of the Assistant Secretary of the Treasury for Management]\n\n| Assets, liabilities, and capital | June 30, 2022 | June 30, 2022, through Sept. 30, 2022 | Sept. 30, 2022 |\n| --- | --- | --- | --- |\n| Assets | nan | nan | nan |\n| U.S. dollars: | nan | nan | nan |\n| Held with Treasury: | nan | nan | nan |\n| Fund Balance | 4468486 | (4,013,793) | 454693 |\n| U.S. Government securities | 18991655 | (590,266) | 18401389 |\n| Special drawing rights 1 | 158195316 | (5,020,155) | 153175161 |\n| Economic Recovery Program Investments | 17939733 | - | 17939733 |\n| Economic Recovery Program Loans Receivable | 1004470 | 5012 | 1009482 |\n| Foreign exchange and securities: | nan | nan | nan |\n| European euro | 11212966 | (747,350) | 10465616 |\n| Japanese yen | 6887992 | (429,176) | 6458816 |\n| Accounts receivable | 200805 | 255114 | 455919 |\n| Total assets | 218901423 | (10,540,614) | 208360809 |\n| Liabilities and capital | nan | nan | nan |\n| Current liabilities: | nan | nan | nan |\n| Accounts payable | 168709 | 236890 | 405599 |\n| Total current liabilities | 168709 | 236890 | 405599 |\n| Other liabilities: | nan | nan | nan |\n| SDR certificates | 5200000 | - | 5200000 |\n| SDR allocations | 152511319 | (5,501,885) | 147009434 |\n| Debt, including accrued interest payable | 18880352 | 593264 | 19473616 |\n| Total other liabilities | 176591671 | (4,908,621) | 171683050 |\n\n[calc:d897d2112d2a]\n(208360809 - 218901423) / 218901423 * 100 = -4.815233202024456460477189314571062\n\n[calc:42b7e4d91212]\nabs((208360809 - 218901423) / 218901423 * 100) = 4.815233202024456460477189314571062",
+     "verdict": "supported",
+     "quote": "| Total assets | 218901423 | (10,540,614) | 208360809 |"
+    },
+    {
+     "qid": "officeqa_dev-009",
+     "text": "Total assets of the ESF at the end of June 2022: 218,901,423 USD [chunk:treasury_bulletin_2022_12_txt:c220]",
+     "status": "revised",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2022_12_txt:c220"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2022_12_txt:c220]\ntreasury_bulletin_2022_12.txt\nloans, and other investments are accrued.\n\n80\n\nTABLE ESF-1—Balances as of June 30, 2022, and September 30, 2022\n\n[In thousands of dollars. Source: Office of the Assistant Secretary of the Treasury for Management]\n\n| Assets, liabilities, and capital | June 30, 2022 | June 30, 2022, through Sept. 30, 2022 | Sept. 30, 2022 |\n| --- | --- | --- | --- |\n| Assets | nan | nan | nan |\n| U.S. dollars: | nan | nan | nan |\n| Held with Treasury: | nan | nan | nan |\n| Fund Balance | 4468486 | (4,013,793) | 454693 |\n| U.S. Government securities | 18991655 | (590,266) | 18401389 |\n| Special drawing rights 1 | 158195316 | (5,020,155) | 153175161 |\n| Economic Recovery Program Investments | 17939733 | - | 17939733 |\n| Economic Recovery Program Loans Receivable | 1004470 | 5012 | 1009482 |\n| Foreign exchange and securities: | nan | nan | nan |\n| European euro | 11212966 | (747,350) | 10465616 |\n| Japanese yen | 6887992 | (429,176) | 6458816 |\n| Accounts receivable | 200805 | 255114 | 455919 |\n| Total assets | 218901423 | (10,540,614) | 208360809 |\n| Liabilities and capital | nan | nan | nan |\n| Current liabilities: | nan | nan | nan |\n| Accounts payable | 168709 | 236890 | 405599 |\n| Total current liabilities | 168709 | 236890 | 405599 |\n| Other liabilities: | nan | nan | nan |\n| SDR certificates | 5200000 | - | 5200000 |\n| SDR allocations | 152511319 | (5,501,885) | 147009434 |\n| Debt, including accrued interest payable | 18880352 | 593264 | 19473616 |\n| Total other liabilities | 176591671 | (4,908,621) | 171683050 |",
+     "verdict": "not_supported",
+     "quote": "[In thousands of dollars. Source: Office of the Assistant Secretary of the Treasury for Management] | Total assets | 218901423 | (10,540,614) | 208360809 |"
+    },
+    {
+     "qid": "officeqa_dev-009",
+     "text": "Total assets of the ESF at the end of September 2022: 208,360,809 USD [chunk:treasury_bulletin_2022_12_txt:c220]",
+     "status": "revised",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2022_12_txt:c220"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2022_12_txt:c220]\ntreasury_bulletin_2022_12.txt\nloans, and other investments are accrued.\n\n80\n\nTABLE ESF-1—Balances as of June 30, 2022, and September 30, 2022\n\n[In thousands of dollars. Source: Office of the Assistant Secretary of the Treasury for Management]\n\n| Assets, liabilities, and capital | June 30, 2022 | June 30, 2022, through Sept. 30, 2022 | Sept. 30, 2022 |\n| --- | --- | --- | --- |\n| Assets | nan | nan | nan |\n| U.S. dollars: | nan | nan | nan |\n| Held with Treasury: | nan | nan | nan |\n| Fund Balance | 4468486 | (4,013,793) | 454693 |\n| U.S. Government securities | 18991655 | (590,266) | 18401389 |\n| Special drawing rights 1 | 158195316 | (5,020,155) | 153175161 |\n| Economic Recovery Program Investments | 17939733 | - | 17939733 |\n| Economic Recovery Program Loans Receivable | 1004470 | 5012 | 1009482 |\n| Foreign exchange and securities: | nan | nan | nan |\n| European euro | 11212966 | (747,350) | 10465616 |\n| Japanese yen | 6887992 | (429,176) | 6458816 |\n| Accounts receivable | 200805 | 255114 | 455919 |\n| Total assets | 218901423 | (10,540,614) | 208360809 |\n| Liabilities and capital | nan | nan | nan |\n| Current liabilities: | nan | nan | nan |\n| Accounts payable | 168709 | 236890 | 405599 |\n| Total current liabilities | 168709 | 236890 | 405599 |\n| Other liabilities: | nan | nan | nan |\n| SDR certificates | 5200000 | - | 5200000 |\n| SDR allocations | 152511319 | (5,501,885) | 147009434 |\n| Debt, including accrued interest payable | 18880352 | 593264 | 19473616 |\n| Total other liabilities | 176591671 | (4,908,621) | 171683050 |",
+     "verdict": "not_supported",
+     "quote": "[In thousands of dollars. Source: Office of the Assistant Secretary of the Treasury for Management] | Total assets | 218901423 | (10,540,614) | 208360809 |"
+    },
+    {
+     "qid": "officeqa_dev-009",
+     "text": "The absolute QoQ percent change is calculated as: |(208,360,809 - 218,901,423) / 218,901,423 * 100| = 4.815% [calc:63ef4b111340]",
+     "status": "verified",
+     "evidence_ids": [
+      "calc:63ef4b111340"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:63ef4b111340]\nround(abs((208360809 - 218901423) / 218901423 * 100), 3) = 4.815",
+     "verdict": "supported",
+     "quote": "round(abs((208360809 - 218901423) / 218901423 * 100), 3) = 4.815"
+    },
+    {
+     "qid": "officeqa_dev-009",
+     "text": "Answer: 4.815 [chunk:treasury_bulletin_2022_12_txt:c220] [calc:42b7e4d91212]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:treasury_bulletin_2022_12_txt:c220",
+      "calc:42b7e4d91212"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:treasury_bulletin_2022_12_txt:c220]\ntreasury_bulletin_2022_12.txt\nloans, and other investments are accrued.\n\n80\n\nTABLE ESF-1—Balances as of June 30, 2022, and September 30, 2022\n\n[In thousands of dollars. Source: Office of the Assistant Secretary of the Treasury for Management]\n\n| Assets, liabilities, and capital | June 30, 2022 | June 30, 2022, through Sept. 30, 2022 | Sept. 30, 2022 |\n| --- | --- | --- | --- |\n| Assets | nan | nan | nan |\n| U.S. dollars: | nan | nan | nan |\n| Held with Treasury: | nan | nan | nan |\n| Fund Balance | 4468486 | (4,013,793) | 454693 |\n| U.S. Government securities | 18991655 | (590,266) | 18401389 |\n| Special drawing rights 1 | 158195316 | (5,020,155) | 153175161 |\n| Economic Recovery Program Investments | 17939733 | - | 17939733 |\n| Economic Recovery Program Loans Receivable | 1004470 | 5012 | 1009482 |\n| Foreign exchange and securities: | nan | nan | nan |\n| European euro | 11212966 | (747,350) | 10465616 |\n| Japanese yen | 6887992 | (429,176) | 6458816 |\n| Accounts receivable | 200805 | 255114 | 455919 |\n| Total assets | 218901423 | (10,540,614) | 208360809 |\n| Liabilities and capital | nan | nan | nan |\n| Current liabilities: | nan | nan | nan |\n| Accounts payable | 168709 | 236890 | 405599 |\n| Total current liabilities | 168709 | 236890 | 405599 |\n| Other liabilities: | nan | nan | nan |\n| SDR certificates | 5200000 | - | 5200000 |\n| SDR allocations | 152511319 | (5,501,885) | 147009434 |\n| Debt, including accrued interest payable | 18880352 | 593264 | 19473616 |\n| Total other liabilities | 176591671 | (4,908,621) | 171683050 |\n\n[calc:42b7e4d91212]\nabs((208360809 - 218901423) / 218901423 * 100) = 4.815233202024456460477189314571062",
+     "verdict": "supported",
+     "quote": "abs((208360809 - 218901423) / 218901423 * 100) = 4.815233202024456460477189314571062"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "officeqa_dev-009",
+     "text": "The absolute QoQ percent change in total assets of the ESF from the end of June 2022 through end of September 2022 is 4.815% [chunk:treasury_bulletin_2022_12_txt:c220] [calc:d897d2112d2a] [calc:42b7e4d91212].",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "officeqa_dev-009",
+     "text": "Total assets of the ESF at the end of June 2022: 218,901,423 USD [chunk:treasury_bulletin_2022_12_txt:c220]",
+     "status": "revised",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "officeqa_dev-009",
+     "text": "Total assets of the ESF at the end of September 2022: 208,360,809 USD [chunk:treasury_bulletin_2022_12_txt:c220]",
+     "status": "revised",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "officeqa_dev-009",
+     "text": "The absolute QoQ percent change is calculated as: |(208,360,809 - 218,901,423) / 218,901,423 * 100| = 4.815% [calc:63ef4b111340]",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "officeqa_dev-009",
+     "text": "Answer: 4.815 [chunk:treasury_bulletin_2022_12_txt:c220] [calc:42b7e4d91212]",
+     "status": "verified",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 5,
+   "n_cited_factual": 5,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "officeqa_dev-010",
+   "set": "officeqa_dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "officeqa_1990_12",
+   "gold_type": "number",
+   "unit": "",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data — I could not find this in the indexed sources.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "draft_source": null,
+   "draft_correct": null,
+   "draft_correct_secondary": null,
+   "draft_score": null,
+   "draft_method": null,
+   "draft_needs_judge": false,
+   "draft_transition": null,
+   "verification_summary": null,
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "simple",
+   "tool_calls": 10,
+   "steps": 13,
+   "tokens": 160811,
+   "cost_usd": 0.0,
+   "gpu_s": 220.488868704997,
+   "latency_s": 220.673,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 1,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": false,
+   "grounded_na_claims": 0
+  }
+ ],
+ "unscored_qids": [],
+ "manifest": {
+  "label": "D7_officeqa_dev",
+  "commit": "unknown",
+  "code_trees": {
+   "omnirag": "c6463e13e991",
+   "eval": "6a68ca58d2cb",
+   "configs": "068e9882c9ec"
+  },
+  "dirty_tree": false,
+  "config_fingerprint": "9c80e9034ef9",
+  "components": {
+   "two_paths": true,
+   "agentic": true,
+   "planner": true,
+   "reflection": true,
+   "verification": true,
+   "subagents": true,
+   "parsergen": true,
+   "thorough": false,
+   "versions": true,
+   "memory": true,
+   "feedback_log": true
+  },
+  "profiles": [
+   "freeze7_controls"
+  ],
+  "profile": "freeze7_controls",
+  "mixed": false,
+  "mode": "local",
+  "models": {
+   "answer": "omni-answer",
+   "embed": "Qwen/Qwen3-Embedding-0.6B",
+   "fullread": "openai/gpt-6-luna",
+   "judge": "anthropic/claude-haiku-5.5",
+   "memory": "omni-answer",
+   "optimizer": "omni-answer",
+   "planner": "omni-answer",
+   "reflect": "omni-answer",
+   "router": "omni-answer",
+   "verifier_num": "omni-answer",
+   "verifier_text": "google/gemini-2.5-flash-lite",
+   "vision": "omni-answer"
+  },
+  "hardware": "M1 Pro client + RTX PRO 4500 vLLM (Qwen3.6-35B-A3B)",
+  "budget_cap_usd": 2.0,
+  "started_at": "2026-12-04T08:18:53+00:00",
+  "ended_at": "2026-12-04T09:58:27+00:00",
+  "status": "complete",
+  "stop_reason": null,
+  "spent_usd": 0.0,
+  "questions": 10,
+  "question_ids": [
+   "officeqa_dev-001",
+   "officeqa_dev-002",
+   "officeqa_dev-003",
+   "officeqa_dev-004",
+   "officeqa_dev-005",
+   "officeqa_dev-006",
+   "officeqa_dev-007",
+   "officeqa_dev-008",
+   "officeqa_dev-009",
+   "officeqa_dev-010"
+  ],
+  "systems_info": {
+   "omnirag/1": {
+    "ingest_fingerprint": "86a8439e",
+    "indexes": {
+     "officeqa_1990_12": "/Users/kxia/fp/wt/r10/data/index/officeqa_1990_12@86a8439e",
+     "officeqa_1995_12__1998_06": "/Users/kxia/fp/wt/r10/data/index/officeqa_1995_12__1998_06@86a8439e",
+     "officeqa_2001_06__2006_06": "/Users/kxia/fp/wt/r10/data/index/officeqa_2001_06__2006_06@86a8439e",
+     "officeqa_2003_03": "/Users/kxia/fp/wt/r10/data/index/officeqa_2003_03@86a8439e",
+     "officeqa_2003_12__2008_12": "/Users/kxia/fp/wt/r10/data/index/officeqa_2003_12__2008_12@86a8439e",
+     "officeqa_2005_03": "/Users/kxia/fp/wt/r10/data/index/officeqa_2005_03@86a8439e",
+     "officeqa_2010_03": "/Users/kxia/fp/wt/r10/data/index/officeqa_2010_03@86a8439e",
+     "officeqa_2010_06": "/Users/kxia/fp/wt/r10/data/index/officeqa_2010_06@86a8439e",
+     "officeqa_2011_06__2012_06__2013_06": "/Users/kxia/fp/wt/r10/data/index/officeqa_2011_06__2012_06__2013_06@86a8439e",
+     "officeqa_2022_12": "/Users/kxia/fp/wt/r10/data/index/officeqa_2022_12@86a8439e"
+    },
+    "sources": {
+     "officeqa_1990_12": {
+      "n": 1,
+      "ids_sha256": "7524c32996cb99c2"
+     },
+     "officeqa_1995_12__1998_06": {
+      "n": 2,
+      "ids_sha256": "50395d9ab986bbf3"
+     },
+     "officeqa_2001_06__2006_06": {
+      "n": 2,
+      "ids_sha256": "113868316a35cfbe"
+     },
+     "officeqa_2003_03": {
+      "n": 1,
+      "ids_sha256": "07fa192db61338a3"
+     },
+     "officeqa_2003_12__2008_12": {
+      "n": 2,
+      "ids_sha256": "6a25bbd6b32651ac"
+     },
+     "officeqa_2005_03": {
+      "n": 1,
+      "ids_sha256": "ef1c8e1f3b8ac55a"
+     },
+     "officeqa_2010_03": {
+      "n": 1,
+      "ids_sha256": "b2111d6063c9c42f"
+     },
+     "officeqa_2010_06": {
+      "n": 1,
+      "ids_sha256": "106ad0ef964b9c66"
+     },
+     "officeqa_2011_06__2012_06__2013_06": {
+      "n": 3,
+      "ids_sha256": "7ebd9cc09ef56de6"
+     },
+     "officeqa_2022_12": {
+      "n": 1,
+      "ids_sha256": "29a55ab1d25c45cd"
+     }
+    },
+    "degraded": {
+     "officeqa_1990_12": {},
+     "officeqa_1995_12__1998_06": {},
+     "officeqa_2001_06__2006_06": {},
+     "officeqa_2003_03": {},
+     "officeqa_2003_12__2008_12": {},
+     "officeqa_2005_03": {
+      "treasury_bulletin_2005_03_txt": {
+       "card": "card written without the model: ValueError: card reply cut at cards.max_tokens=2048"
+      }
+     },
+     "officeqa_2010_03": {},
+     "officeqa_2010_06": {},
+     "officeqa_2011_06__2012_06__2013_06": {},
+     "officeqa_2022_12": {}
+    }
+   }
+  },
+  "prepared": {
+   "omnirag": {
+    "officeqa_2003_03": {
+     "rep": 1,
+     "at": "2026-12-04T08:23:29+00:00"
+    },
+    "officeqa_2011_06__2012_06__2013_06": {
+     "rep": 1,
+     "at": "2026-12-04T08:41:03+00:00"
+    },
+    "officeqa_2003_12__2008_12": {
+     "rep": 1,
+     "at": "2026-12-04T08:51:27+00:00"
+    },
+    "officeqa_2010_03": {
+     "rep": 1,
+     "at": "2026-12-04T08:56:41+00:00"
+    },
+    "officeqa_2005_03": {
+     "rep": 1,
+     "at": "2026-12-04T09:02:23+00:00"
+    },
+    "officeqa_2001_06__2006_06": {
+     "rep": 1,
+     "at": "2026-12-04T09:11:07+00:00"
+    },
+    "officeqa_1995_12__1998_06": {
+     "rep": 1,
+     "at": "2026-12-04T09:20:39+00:00"
+    },
+    "officeqa_2010_06": {
+     "rep": 1,
+     "at": "2026-12-04T09:25:01+00:00"
+    },
+    "officeqa_2022_12": {
+     "rep": 1,
+     "at": "2026-12-04T09:27:37+00:00"
+    },
+    "officeqa_1990_12": {
+     "rep": 1,
+     "at": "2026-12-04T09:32:18+00:00"
+    }
+   }
+  },
+  "index_drift": false,
+  "index_drift_reps": {},
+  "invocations": [
+   {
+    "sets": "officeqa_dev",
+    "corpora": null,
+    "qids": null,
+    "systems": [
+     "omnirag"
+    ],
+    "profiles": [
+     "freeze7_controls"
+    ],
+    "profile": "freeze7_controls",
+    "repeats": 1,
+    "concurrency": 4,
+    "config_fingerprint": "9c80e9034ef9",
+    "commit": "unknown",
+    "code_trees": {
+     "omnirag": "c6463e13e991",
+     "eval": "6a68ca58d2cb",
+     "configs": "068e9882c9ec"
+    },
+    "dirty_tree": false,
+    "started_at": "2026-12-04T08:18:53+00:00",
+    "ended_at": "2026-12-04T09:58:27+00:00",
+    "status": "complete",
+    "stop_reason": null,
+    "llm_slots": {
+     "127.0.0.1:30010": 4,
+     "127.0.0.1:30000": 8
+    },
+    "question_files": {
+     "officeqa_dev": "58c92ac265c96a91a9eee9637aca575ae958b571dba3e5ba4f9bebf9fe2f3361"
+    },
+    "corpus_manifests": {
+     "officeqa_2003_03": "6c05403e3ee2f29beb7970c50145af588d2cf358a389c765d9e62cc9c13c6e9c",
+     "officeqa_2011_06__2012_06__2013_06": "088b1c52fd0daa2b6df8c7a7bfc136fa2a5b4d4299df1716879d90fe67947e42",
+     "officeqa_2003_12__2008_12": "720190ba0650852d2f025b5a026d9dca526ee0b17bba6e551d85e5bd5bf53130",
+     "officeqa_2010_03": "bbd490b6bffc496b79fa0b23f8ca9cc7f47cb461a7e368197fc2cc9aa4cb47d6",
+     "officeqa_2005_03": "4032113925c34f1c16b63f819c84e514936d2bcb141f7bb5bc10c96875ab214d",
+     "officeqa_2001_06__2006_06": "a967a91f28bb1c05bce265ddaf85e576701dbe7f04dec43e74259115f089a69d",
+     "officeqa_1995_12__1998_06": "de87ad719334f47b99bcc69a56bc26af8cefbc23a5ded3ff31c6f24138a86c7c",
+     "officeqa_2010_06": "3ec63a20e8da11a2929d700dbc8b5c90b800daca8deeca6a1243caf5d6b8d90b",
+     "officeqa_2022_12": "7f64298e051d2a5cc632c50e03310de0f4be3dafa819a5c4f2390768492e15c8",
+     "officeqa_1990_12": "7f1f9e14eeef2854c0c8b66ef462dd262f8592da0bba97e4a2c574f44d0c4d61"
+    },
+    "served_models": {
+     "local_embed": [
+      "Qwen/Qwen3-Embedding-0.6B"
+     ],
+     "local_answer": [
+      "omni-answer"
+     ]
+    },
+    "answering_started_epoch": 1796376738.048,
+    "answering_started_at": "2026-12-04T09:32:18+00:00",
+    "error_results": 0,
+    "deterministic_error_results": 0,
+    "done": 10,
+    "skipped": 0,
+    "errors": 0
+   }
+  ]
+ },
+ "context_uncaptured": {
+  "omnirag": {
+   "answers": 0,
+   "of": 10,
+   "factual_claims_not_grounded": 0
+  }
+ },
+ "gold_sha256": {
+  "allformat.jsonl": "d63cd40f54e51e67a737352a073f160a67c406b1b10a4f30d195f8919e6682a5",
+  "bench_databench.jsonl": "0d903ec918e0826c2ff6eafd95d917e74d03ba8c4c7916b4c0288f638853784d",
+  "bench_databench_dev.jsonl": "5c7e1629dfccbe02724192e66f278323eafbecaa8285ac82aa2ce2f9e45290a7",
+  "bench_databench_heldout.jsonl": "5d90c28b4dc9526e807f3c01610f0cb5f61d4077accd762226705dbf330944b4",
+  "bench_oolong.jsonl": "5238cc6a79f256512b16fe525971b8aeb2f4dcf0fa66fc7d4960893d66402af3",
+  "bench_oolong_dev.jsonl": "923bbd8bbe762be57ac9161955365a9d92646c9595d4e8057b804272895a890b",
+  "bench_oolong_heldout.jsonl": "450f6752010ced11b6a606a8270f57e3703db7ce555698afc66bbe23cbcad2a9",
+  "chartqa_dev.jsonl": "5a0c27926348ebe25345755de70617d3290fd9606d78e21ff6e3a2534a806b19",
+  "core_easy.jsonl": "1107cf24addf124bb01101243def67e9e0825da3a36df3b94597f3258cc4eef0",
+  "core_hard.jsonl": "033f80ad60f68a4b796716e12523cec976c9f063eabacc1eddf80a6033c5f831",
+  "core_large.jsonl": "f89b32b0a7efe26d4a9f730d5199b665c771ec19fffa5a6197e132368d4cc61e",
+  "core_large_dev.jsonl": "bc98745b6984da40c1cf08ad9c97348eba678df5abada7eebf60d23da91c3c19",
+  "core_public.jsonl": "4ef3331eacaf92d96e20aa7e878b8ed887917f639c4ca60b2ab8f9186a4a74d5",
+  "dev.jsonl": "a121832e2c27b6d1dfc2f783d7cd8f7ac5cb3b07ebaaf864dd523fbe2f51928e",
+  "dev_formats.jsonl": "866d478935a7e435f631933ccc22cb54ec00804cecfaaa867ab46ecc3012b8d0",
+  "dev_public.jsonl": "fc4cb26dbf16d283fba27928c280aebc3fbd8577811ae5f5e1b5dc9072289b26",
+  "dev_tune.jsonl": "e3c99ad2b7e4a9bcb4299a3b7938d409efb9fed4b7165f2a37d2da2eb50c7fea",
+  "finlong_dev.jsonl": "fc7b3b4ba6bfe3a2238fa8824c6a4b86f3d7d1f3021fb3dc9a2931a34fe3e480",
+  "finlong_test.jsonl": "45edde54273cf030e8c8acc6d75c49173fd455d893dc91952ceea0eff8e25afa",
+  "officeqa_dev.jsonl": "be5389b0ed353f6232cc9419a73744c7b1adc30dbb98de15ba81571ea24f6af1",
+  "officeqa_test.jsonl": "9386258f12eac298bd74cbbaf2095ab1b0ff43e4506220ed0bac779ce8260f7e",
+  "tatqa_dev.jsonl": "94b9c5fc22dbdec40d9439c283fb7a5713ec3aba2e5a690eb5e747e85dc5e223"
+ },
+ "judge": {
+  "calls": 75,
+  "cache_hits": 0,
+  "cost_usd": 0.16391262499999995,
+  "cached_cost_usd": 0.0,
+  "malformed": 1,
+  "llm_errors": 0
+ },
+ "settings": {
+  "strict_money_rel_tol": 0.001,
+  "money_units": [
+   "USD",
+   "USD k",
+   "USD million"
+  ],
+  "reading_tolerance_evidence": [
+   ".png",
+   ".jpg",
+   ".jpeg",
+   ".gif",
+   ".webp",
+   ".bmp",
+   ".tif",
+   ".tiff"
+  ],
+  "reading_tolerance_min_rel_tol": 0.02,
+  "unit_scales": {
+   "USD k": 1000,
+   "USD million": 1000000,
+   "million": 1000000,
+   "thousand": 1000
+  },
+  "percent_units": [
+   "percent",
+   "%",
+   "accuracy",
+   "WER"
+  ],
+  "text_match_max_tokens": 12,
+  "short_scale_units": [
+   "USD",
+   "USD k",
+   "USD million",
+   "million",
+   "thousand",
+   ""
+  ],
+  "number_words": {
+   "max": 20,
+   "dozen": true
+  },
+  "explicit_units": [
+   "GPU-hours",
+   "GPU-hour",
+   "GPU-minutes",
+   "GPU-minute",
+   "hours",
+   "hour",
+   "hrs",
+   "hr",
+   "h",
+   "minutes",
+   "minute",
+   "min",
+   "seconds",
+   "second",
+   "sec",
+   "s",
+   "ms",
+   "days",
+   "day",
+   "weeks",
+   "week",
+   "months",
+   "month",
+   "years",
+   "year",
+   "USD",
+   "EUR",
+   "GBP",
+   "km",
+   "mi",
+   "miles",
+   "mile",
+   "m",
+   "GB",
+   "MB",
+   "TB",
+   "bpm",
+   "mV",
+   "x",
+   "kilometers",
+   "kilometres",
+   "meters",
+   "metres",
+   "dollars",
+   "dollar",
+   "secs",
+   "mins"
+  ],
+  "unit_dimensions": {
+   "time": [
+    "seconds",
+    "second",
+    "sec",
+    "secs",
+    "s",
+    "ms",
+    "minutes",
+    "minute",
+    "min",
+    "mins",
+    "hours",
+    "hour",
+    "hrs",
+    "hr",
+    "h",
+    "days",
+    "day",
+    "weeks",
+    "week",
+    "months",
+    "month",
+    "years",
+    "year"
+   ],
+   "compute": [
+    "GPU-hours",
+    "GPU-hour",
+    "GPU-minutes",
+    "GPU-minute"
+   ],
+   "distance": [
+    "km",
+    "kilometers",
+    "kilometres",
+    "mi",
+    "miles",
+    "mile",
+    "m",
+    "meters",
+    "metres"
+   ],
+   "money": [
+    "USD",
+    "EUR",
+    "GBP",
+    "dollars",
+    "dollar"
+   ],
+   "data": [
+    "GB",
+    "MB",
+    "TB"
+   ]
+  },
+  "absence_phrases": [
+   "does not exist",
+   "do not exist",
+   "doesn't exist",
+   "no such",
+   "not found in"
+  ],
+  "partial_counts_as_correct": false,
+  "judge": {
+   "temperature": 0,
+   "retries": 2,
+   "max_evidence_chars": 6000,
+   "max_context_chars": 24000,
+   "failure_warn_rate": 0.05,
+   "max_claims_per_question": 40
+  },
+  "verification": {
+   "read_draft_from_trace": true
+  },
+  "stats": {
+   "confidence": 0.95,
+   "bootstrap_resamples": 10000,
+   "bootstrap_seed": 20261128
+  },
+  "spotcheck": {
+   "size": 100,
+   "seed": 20261128,
+   "flagged_first": true
+  },
+  "tables": {
+   "core_sets": [
+    "core_easy",
+    "core_hard",
+    "core_public"
+   ],
+   "allformat_sets": [
+    "allformat"
+   ],
+   "allformat_dev_sets": [
+    "dev_formats"
+   ]
+  },
+  "format_text_readable": {
+   "eml": true,
+   "ipynb": true,
+   "gpx": true,
+   "health": true,
+   "ics": true,
+   "vcf": true,
+   "srt": true,
+   "bib": true,
+   "parquet": false,
+   "slack": false,
+   "pptx": false,
+   "epub": false
+  }
+ },
+ "tables": {
+  "table1_core": [],
+  "table2_allformat": [],
+  "table3_ablations": [],
+  "comparisons": [],
+  "verification": [
+   {
+    "system": "omnirag",
+    "group": "all",
+    "results": 10,
+    "n_draft": 9,
+    "accuracy_draft": 0.4444,
+    "draft_ci_lo": 0.1111,
+    "draft_ci_hi": 0.7778,
+    "accuracy_final": 0.4444,
+    "final_ci_lo": 0.1111,
+    "final_ci_hi": 0.7778,
+    "n_questions": 9,
+    "diff_final_minus_draft": 0.0,
+    "ci_lo": -0.3333,
+    "ci_hi": 0.3333,
+    "wrong_to_right": 1,
+    "right_to_wrong": 1,
+    "same": 7,
+    "mcnemar_p": 1.0,
+    "draft_needs_judge": 0
+   },
+   {
+    "system": "omnirag",
+    "group": "set:officeqa_dev",
+    "results": 10,
+    "n_draft": 9,
+    "accuracy_draft": 0.4444,
+    "draft_ci_lo": 0.1111,
+    "draft_ci_hi": 0.7778,
+    "accuracy_final": 0.4444,
+    "final_ci_lo": 0.1111,
+    "final_ci_hi": 0.7778,
+    "n_questions": 9,
+    "diff_final_minus_draft": 0.0,
+    "ci_lo": -0.3333,
+    "ci_hi": 0.3333,
+    "wrong_to_right": 1,
+    "right_to_wrong": 1,
+    "same": 7,
+    "mcnemar_p": 1.0,
+    "draft_needs_judge": 0
+   }
+  ]
+ },
+ "judge_failures": [
+  {
+   "system": "omnirag",
+   "set": "officeqa_dev",
+   "judge_items": 74,
+   "judge_unusable_answers": 0,
+   "judge_unusable_claims": 0,
+   "failure_rate": 0.0
+  }
+ ],
+ "warnings": [],
+ "notes": {
+  "accuracy": "Accuracy: mean over questions of the per-question mean over repeats; CI: percentile bootstrap over questions (resamples and seed in eval/scoring.yaml). n = questions; judge failures are excluded and counted (judge_unusable_*).",
+  "rates": "false_support_*, grounded_unsupported, citation_coverage: ratio of claim counts summed over repeats; CI: cluster bootstrap by question id (claims and repeats of a question are one cluster). Full-read is the reference: no citations, so these are N/A.",
+  "draft": "Draft vs final: the answer before verification and after it, scored by the same scorer, settings and judge, on the same questions and repeats (n_draft). wrong_to_right: verification fixed the answer; right_to_wrong: it broke it. McNemar: exact, on per-repeat pairs. n/a where no verification summary or draft was saved (older runs). The draft text is read from the question's trace.",
+  "paired": "Paired comparison: accuracy difference with a paired bootstrap over questions (per-question mean over repeats); McNemar exact test on per-repeat pairs (same qid and rep) pooled over questions (repeats of one question are not independent, so p is optimistic when repeats > 1)."
+ },
+ "scoring_notes": [],
+ "judge_used": true,
+ "ablation_judge": {}
+}

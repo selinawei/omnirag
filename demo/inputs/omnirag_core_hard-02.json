@@ -1,0 +1,1194 @@
+{
+ "question": "Which conference registrations paid from January through February cost more than the registration cap in force at the time? Give their expense ids.",
+ "evidence": {
+  "page:policies__travel_policy_pdf:1": "policies/travel_policy.pdf, page 1\nTravel and Expense Policy\nHalcyon Applied AI Lab - owned by the Finance team\nEffective date: 2026-01-01\nPurpose\nThis policy is effective from 2026-01-01.\nThe policy sets the limits for travel and conference expenses of everyone at the lab and explains how\nclaims are checked.\nLimits\nPer diem (meals and incidentals): up to USD 75.00 per day.\nConference registration: up to USD 1100.00 per event.\nWhich policy applies\nThe policy that applies to an expense is the one in force on the expense date (the date of the expense\nline), not the date of the event or of the registration: it is the edition with the latest effective date on or\nbefore the expense date.\nCaps are in USD. Amounts in EUR or GBP are converted to USD at the rate for the month of the\nexpense date in finance/fx_monthly_2026.csv before they are compared with a cap.\nEach per-diem line ('Per diem - <city>' in the expense file) covers one day and each registration line\n('Registration - <event>') covers one event; a line above its cap exceeds the policy.\nBooking and claims\nBook travel through the lab's travel desk as early as possible, and choose the most economical option\nthat fits the purpose of the trip.\nAirfare is booked in economy class. Hotels should be close to the venue and booked at a standard\nbusiness rate; receipts are required for every hotel stay.\nLocal transport is reimbursed for public transport and taxis between the hotel, the venue and the airport.\nClaims are filed in the expense system with the date of the expense, the amount in the currency paid\nand a short description; the finance team exports them to the expense file every month.\nHalcyon Applied AI Lab - Travel and Expense Policy\nPage 1\nLimits\nPer diem (meals and incidentals): up to USD 75.00 per day.\nConference registration: up to USD 1100.00 per event.\nExpense type | Limit (USD) | Notes\nPer diem (meals and incidentals) | 75.00 | per day\nConference registration | 1100.00 | per event\nAirfare | - | economy class ...",
+  "page:policies__travel_policy_rev_pdf:1": "policies/travel_policy_rev.pdf, page 1\nTravel and Expense Policy\nHalcyon Applied AI Lab - owned by the Finance team\nEffective date: 2026-06-15\nPurpose\nThis policy is effective from 2026-06-15.\nThe policy sets the limits for travel and conference expenses of everyone at the lab and explains how\nclaims are checked.\nLimits\nPer diem (meals and incidentals): up to USD 60.00 per day.\nConference registration: up to USD 1300.00 per event.\nWhich policy applies\nThe policy that applies to an expense is the one in force on the expense date (the date of the expense\nline), not the date of the event or of the registration: it is the edition with the latest effective date on or\nbefore the expense date.\nCaps are in USD. Amounts in EUR or GBP are converted to USD at the rate for the month of the\nexpense date in finance/fx_monthly_2026.csv before they are compared with a cap.\nEach per-diem line ('Per diem - <city>' in the expense file) covers one day and each registration line\n('Registration - <event>') covers one event; a line above its cap exceeds the policy.\nBooking and claims\nBook travel through the lab's travel desk as early as possible, and choose the most economical option\nthat fits the purpose of the trip.\nAirfare is booked in economy class. Hotels should be close to the venue and booked at a standard\nbusiness rate; receipts are required for every hotel stay.\nLocal transport is reimbursed for public transport and taxis between the hotel, the venue and the airport.\nClaims are filed in the expense system with the date of the expense, the amount in the currency paid\nand a short description; the finance team exports them to the expense file every month.\nHalcyon Applied AI Lab - Travel and Expense Policy\nPage 1\nLimits\nPer diem (meals and incidentals): up to USD 60.00 per day.\nConference registration: up to USD 1300.00 per event.\nExpense type | Limit (USD) | Notes\nPer diem (meals and incidentals) | 60.00 | per day\nConference registration | 1300.00 | per event\nAirfare | - | economy c ...",
+  "sql:f1099200ed7a": "SQL: SELECT expense_id, date, amount, currency, description FROM expenses_2026 WHERE category = 'conference' AND date >= '2026-01-01' AND date <= '2026-02-28' ORDER BY date\nexpense_id | date | amount | currency | description\nEXP-0038 | 2026-02-10 | 857.11 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0042 | 2026-02-12 | 692.37 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0043 | 2026-02-12 | 1216.37 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0047 | 2026-02-18 | 1372.4 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0057 | 2026-02-24 | 1037.25 | EUR | Registration - EuroSpeech Forum 2026\nrow_count: 5\nlineage: expenses_2026=5",
+  "sql:8eb60f604f3c": "SQL: SELECT expense_id, date, category, amount, currency, description FROM expenses_2026 WHERE category = 'conference' AND date >= '2026-01-01' AND date < '2026-03-01' ORDER BY date\nexpense_id | date | category | amount | currency | description\nEXP-0038 | 2026-02-10 | conference | 857.11 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0042 | 2026-02-12 | conference | 692.37 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0043 | 2026-02-12 | conference | 1216.37 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0047 | 2026-02-18 | conference | 1372.4 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0057 | 2026-02-24 | conference | 1037.25 | EUR | Registration - EuroSpeech Forum 2026\nrow_count: 5\nlineage: expenses_2026=5",
+  "sql:fdbf26303489": "SQL: SELECT * FROM fx_monthly_2026 WHERE month = '2026-02'\n_rid | month | currency | usd_per_unit\n3 | 2026-02 | EUR | 1.1163\n4 | 2026-02 | GBP | 1.2841\nrow_count: 2\nlineage: fx_monthly_2026=2",
+  "calc:3bc2cfee963f": "1037.25 * 1.1163 = 1157.882175",
+  "sql:5406022ff666": "SQL: SELECT expense_id, amount, currency, date, description FROM expenses_2026 WHERE date >= '2026-01-01' AND date < '2026-03-01' AND description LIKE '%Registration%'\nexpense_id | amount | currency | date | description\nEXP-0038 | 857.11 | USD | 2026-02-10 | Registration - MLSys Practitioners Meetup 2026\nEXP-0042 | 692.37 | USD | 2026-02-12 | Registration - MLSys Practitioners Meetup 2026\nEXP-0043 | 1216.37 | USD | 2026-02-12 | Registration - MLSys Practitioners Meetup 2026\nEXP-0047 | 1372.4 | USD | 2026-02-18 | Registration - MLSys Practitioners Meetup 2026\nEXP-0057 | 1037.25 | EUR | 2026-02-24 | Registration - EuroSpeech Forum 2026\nrow_count: 5\nlineage: expenses_2026=5"
+ },
+ "steps": [
+  {
+   "agent": "node:n1",
+   "turn": 1,
+   "tool": "read_source",
+   "args": {
+    "source": "policies__travel_policy_pdf"
+   },
+   "evidence_ids": [
+    "page:policies__travel_policy_pdf:1"
+   ],
+   "error": null
+  },
+  {
+   "agent": "node:n1",
+   "turn": 1,
+   "tool": "read_source",
+   "args": {
+    "source": "policies__travel_policy_rev_pdf"
+   },
+   "evidence_ids": [
+    "page:policies__travel_policy_rev_pdf:1"
+   ],
+   "error": null
+  },
+  {
+   "agent": "node:n2",
+   "turn": 1,
+   "tool": "read_source_card",
+   "args": {
+    "source": "finance__expenses_2026_csv"
+   },
+   "evidence_ids": [],
+   "error": null
+  },
+  {
+   "agent": "node:n2",
+   "turn": 2,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT expense_id, date, amount, currency, description FROM expenses_2026 WHERE category = 'conference' AND date >= '2026-01-01' AND date <= '2026-02-28' ORDER BY date"
+   },
+   "evidence_ids": [
+    "sql:f1099200ed7a"
+   ],
+   "error": null
+  },
+  {
+   "agent": "node:n2",
+   "turn": 3,
+   "tool": "read_source_card",
+   "args": {
+    "source": "policies__travel_policy_pdf"
+   },
+   "evidence_ids": [],
+   "error": null
+  },
+  {
+   "agent": "node:n2",
+   "turn": 4,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT * FROM fx_monthly_2026 WHERE month = '2026-02'"
+   },
+   "evidence_ids": [
+    "sql:fdbf26303489"
+   ],
+   "error": null
+  },
+  {
+   "agent": "node:n2",
+   "turn": 5,
+   "tool": "calculate",
+   "args": {
+    "expressions": {
+     "exp_0057_usd": "1037.25 * 1.1163"
+    }
+   },
+   "evidence_ids": [
+    "calc:3bc2cfee963f"
+   ],
+   "error": null
+  },
+  {
+   "agent": "node:n2",
+   "turn": 5,
+   "event": "guard",
+   "reason": "unknown_ids",
+   "ids": [
+    "sql:travel_policy"
+   ]
+  },
+  {
+   "agent": "node:n3",
+   "turn": 0,
+   "event": "guard",
+   "reason": "ungrounded"
+  },
+  {
+   "agent": "node:n3",
+   "turn": 1,
+   "tool": "read_source_card",
+   "args": {
+    "source": "policies__travel_policy_pdf"
+   },
+   "evidence_ids": [],
+   "error": null
+  },
+  {
+   "agent": "node:n3",
+   "turn": 1,
+   "tool": "read_source_card",
+   "args": {
+    "source": "finance__expenses_2026_csv"
+   },
+   "evidence_ids": [],
+   "error": null
+  },
+  {
+   "agent": "node:n3",
+   "turn": 2,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT expense_id, date, category, amount, currency, description FROM finance__expenses_2026_csv WHERE category = 'conference' AND date >= '2026-01-01' AND date < '2026-03-01' ORDER BY date"
+   },
+   "evidence_ids": [],
+   "error": "sqlite error: no such table: finance__expenses_2026_csv\navailable tables: budgets_2026, compute_usage_policy, data_retention_policy, directory, expenses_2026, experiments__eval_results, experiments__people, experiments__runs, experiments__runs_legacy_janfeb, fx_monthly_2026, gpu_pricing_memo_2026_07, gpu_rate_card_2026__from_2026_01_01, gpu_rate_card_2026__from_2026_08_01, language, lng_egret_eval_curve, lng_plover_eval_curve, monthly_gpu_spend_by_team, okr_dashboard_q3, onboarding_guide, platform, plt_osprey_eval_curve, project_index, reports__t_2026_q2_language_report, reports__t_2026_q2_platform_report, reports__t_2026_q2_speech_report, reports__t_2026_q2_vision_report, reports__t_2026_q3_language_report, reports__t_2026_q3_platform_report, reports__t_2026_q3_speech_report, reports__t_2026_q3_vision_report, spc_orca_eval_curve, spc_tern_eval_curve, speech, t_2026_q2_language_report, t_2026_q2_platform_report, t_2026_q2_speech_report, t_2026_q2_vision_report, t_2026_q3_language_report, t_2026_q3_platform_report, t_2026_q3_speech_report, t_2026_q3_vision_report, teams__language, teams__platform, teams__speech, teams__vision, travel_policy, travel_policy_rev, vision"
+  },
+  {
+   "agent": "node:n3",
+   "turn": 2,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT expense_type, limit, notes FROM policies__travel_policy_pdf WHERE expense_type = 'Conference registration'"
+   },
+   "evidence_ids": [],
+   "error": "sqlite error: near \"limit\": syntax error"
+  },
+  {
+   "agent": "node:n3",
+   "turn": 3,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT expense_id, date, category, amount, currency, description FROM expenses_2026 WHERE category = 'conference' AND date >= '2026-01-01' AND date < '2026-03-01' ORDER BY date"
+   },
+   "evidence_ids": [
+    "sql:8eb60f604f3c"
+   ],
+   "error": null
+  },
+  {
+   "agent": "node:n3",
+   "turn": 3,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT expense_type, \"limit\", notes FROM travel_policy WHERE expense_type = 'Conference registration'"
+   },
+   "evidence_ids": [
+    "sql:aa75ba10bd66"
+   ],
+   "error": null
+  },
+  {
+   "agent": "node:n3",
+   "turn": 4,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT month, eur_usd, gbp_usd FROM fx_monthly_2026 WHERE month = '2026-02'"
+   },
+   "evidence_ids": [],
+   "error": "sqlite error: no such column: eur_usd\navailable tables: budgets_2026, compute_usage_policy, data_retention_policy, directory, expenses_2026, experiments__eval_results, experiments__people, experiments__runs, experiments__runs_legacy_janfeb, fx_monthly_2026, gpu_pricing_memo_2026_07, gpu_rate_card_2026__from_2026_01_01, gpu_rate_card_2026__from_2026_08_01, language, lng_egret_eval_curve, lng_plover_eval_curve, monthly_gpu_spend_by_team, okr_dashboard_q3, onboarding_guide, platform, plt_osprey_eval_curve, project_index, reports__t_2026_q2_language_report, reports__t_2026_q2_platform_report, reports__t_2026_q2_speech_report, reports__t_2026_q2_vision_report, reports__t_2026_q3_language_report, reports__t_2026_q3_platform_report, reports__t_2026_q3_speech_report, reports__t_2026_q3_vision_report, spc_orca_eval_curve, spc_tern_eval_curve, speech, t_2026_q2_language_report, t_2026_q2_platform_report, t_2026_q2_speech_report, t_2026_q2_vision_report, t_2026_q3_language_report, t_2026_q3_platform_report, t_2026_q3_speech_report, t_2026_q3_vision_report, teams__language, teams__platform, teams__speech, teams__vision, travel_policy, travel_policy_rev, vision\ncolumns of fx_monthly_2026: _rid INTEGER, month TEXT, currency TEXT, usd_per_unit REAL"
+  },
+  {
+   "agent": "node:n3",
+   "turn": 5,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT month, currency, usd_per_unit FROM fx_monthly_2026 WHERE month = '2026-02' AND currency = 'EUR'"
+   },
+   "evidence_ids": [
+    "sql:f0eb70d1d877"
+   ],
+   "error": null
+  },
+  {
+   "agent": "node:n3",
+   "turn": 6,
+   "tool": "calculate",
+   "args": {
+    "expressions": {
+     "exp_0057_usd": "1037.25 * 1.1163"
+    }
+   },
+   "evidence_ids": [
+    "calc:3bc2cfee963f"
+   ],
+   "error": null
+  },
+  {
+   "agent": "node:n3",
+   "turn": 6,
+   "event": "forced_final",
+   "reason": "budget"
+  },
+  {
+   "agent": "main",
+   "turn": 0,
+   "event": "reflect",
+   "round": 0,
+   "sufficient": true,
+   "reason_code": "none",
+   "missing": [],
+   "rules": [],
+   "decided_by": "llm"
+  },
+  {
+   "agent": "main",
+   "turn": 0,
+   "event": "reflection",
+   "outcome": "sufficient",
+   "rounds": 0
+  },
+  {
+   "agent": "verifier[0]",
+   "turn": 1,
+   "tool": "read_source_card",
+   "args": {
+    "source": "policies__travel_policy_pdf"
+   },
+   "evidence_ids": [],
+   "error": null
+  },
+  {
+   "agent": "verifier[0]",
+   "turn": 2,
+   "tool": "read_source_card",
+   "args": {
+    "source": "policies__travel_policy_rev_pdf"
+   },
+   "evidence_ids": [],
+   "error": null
+  },
+  {
+   "agent": "verifier[0]",
+   "turn": 3,
+   "tool": "read_source",
+   "args": {
+    "source": "policies__travel_policy_pdf"
+   },
+   "evidence_ids": [
+    "page:policies__travel_policy_pdf:1"
+   ],
+   "error": null
+  },
+  {
+   "agent": "verifier[0]",
+   "turn": 4,
+   "tool": "read_source",
+   "args": {
+    "source": "policies__travel_policy_rev_pdf"
+   },
+   "evidence_ids": [
+    "page:policies__travel_policy_rev_pdf:1"
+   ],
+   "error": null
+  },
+  {
+   "agent": "verifier[0]",
+   "turn": 5,
+   "tool": "read_source_card",
+   "args": {
+    "source": "finance__expenses_2026_csv"
+   },
+   "evidence_ids": [],
+   "error": null
+  },
+  {
+   "agent": "verifier[0]",
+   "turn": 6,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT * FROM finance__fx_monthly_2026_csv WHERE month IN ('2026-01', '2026-02')"
+   },
+   "evidence_ids": [],
+   "error": "sqlite error: no such table: finance__fx_monthly_2026_csv\navailable tables: budgets_2026, compute_usage_policy, data_retention_policy, directory, expenses_2026, experiments__eval_results, experiments__people, experiments__runs, experiments__runs_legacy_janfeb, fx_monthly_2026, gpu_pricing_memo_2026_07, gpu_rate_card_2026__from_2026_01_01, gpu_rate_card_2026__from_2026_08_01, language, lng_egret_eval_curve, lng_plover_eval_curve, monthly_gpu_spend_by_team, okr_dashboard_q3, onboarding_guide, platform, plt_osprey_eval_curve, project_index, reports__t_2026_q2_language_report, reports__t_2026_q2_platform_report, reports__t_2026_q2_speech_report, reports__t_2026_q2_vision_report, reports__t_2026_q3_language_report, reports__t_2026_q3_platform_report, reports__t_2026_q3_speech_report, reports__t_2026_q3_vision_report, spc_orca_eval_curve, spc_tern_eval_curve, speech, t_2026_q2_language_report, t_2026_q2_platform_report, t_2026_q2_speech_report, t_2026_q2_vision_report, t_2026_q3_language_report, t_2026_q3_platform_report, t_2026_q3_speech_report, t_2026_q3_vision_report, teams__language, teams__platform, teams__speech, teams__vision, travel_policy, travel_policy_rev, vision"
+  },
+  {
+   "agent": "verifier[0]",
+   "turn": 6,
+   "event": "forced_final",
+   "reason": "budget"
+  },
+  {
+   "agent": "verifier[0]",
+   "turn": 6,
+   "event": "guard",
+   "reason": "unknown_ids",
+   "ids": [
+    "chunk:policies__travel_policy_pdf:1",
+    "chunk:policies__travel_policy_rev_pdf:1"
+   ]
+  },
+  {
+   "agent": "verify",
+   "event": "cited_by_verifier",
+   "claim": 0,
+   "ids": [
+    "page:policies__travel_policy_pdf:1",
+    "page:policies__travel_policy_rev_pdf:1",
+    "sql:f1099200ed7a",
+    "sql:8eb60f604f3c",
+    "sql:fdbf26303489",
+    "calc:3bc2cfee963f"
+   ]
+  },
+  {
+   "agent": "verifier[1]",
+   "turn": 1,
+   "tool": "read_source",
+   "args": {
+    "source": "policies__travel_policy_pdf"
+   },
+   "evidence_ids": [
+    "page:policies__travel_policy_pdf:1"
+   ],
+   "error": null
+  },
+  {
+   "agent": "verifier[1]",
+   "turn": 2,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT expense_id, amount, currency, expense_date, description FROM finance__expenses_2026_csv WHERE expense_date >= '2026-01-01' AND expense_date < '2026-03-01' AND description LIKE '%Registration%'"
+   },
+   "evidence_ids": [],
+   "error": "sqlite error: no such table: finance__expenses_2026_csv\navailable tables: budgets_2026, compute_usage_policy, data_retention_policy, directory, expenses_2026, experiments__eval_results, experiments__people, experiments__runs, experiments__runs_legacy_janfeb, fx_monthly_2026, gpu_pricing_memo_2026_07, gpu_rate_card_2026__from_2026_01_01, gpu_rate_card_2026__from_2026_08_01, language, lng_egret_eval_curve, lng_plover_eval_curve, monthly_gpu_spend_by_team, okr_dashboard_q3, onboarding_guide, platform, plt_osprey_eval_curve, project_index, reports__t_2026_q2_language_report, reports__t_2026_q2_platform_report, reports__t_2026_q2_speech_report, reports__t_2026_q2_vision_report, reports__t_2026_q3_language_report, reports__t_2026_q3_platform_report, reports__t_2026_q3_speech_report, reports__t_2026_q3_vision_report, spc_orca_eval_curve, spc_tern_eval_curve, speech, t_2026_q2_language_report, t_2026_q2_platform_report, t_2026_q2_speech_report, t_2026_q2_vision_report, t_2026_q3_language_report, t_2026_q3_platform_report, t_2026_q3_speech_report, t_2026_q3_vision_report, teams__language, teams__platform, teams__speech, teams__vision, travel_policy, travel_policy_rev, vision"
+  },
+  {
+   "agent": "verifier[1]",
+   "turn": 3,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT expense_id, amount, currency, expense_date, description FROM expenses_2026 WHERE expense_date >= '2026-01-01' AND expense_date < '2026-03-01' AND description LIKE '%Registration%'"
+   },
+   "evidence_ids": [],
+   "error": "sqlite error: no such column: expense_date\navailable tables: budgets_2026, compute_usage_policy, data_retention_policy, directory, expenses_2026, experiments__eval_results, experiments__people, experiments__runs, experiments__runs_legacy_janfeb, fx_monthly_2026, gpu_pricing_memo_2026_07, gpu_rate_card_2026__from_2026_01_01, gpu_rate_card_2026__from_2026_08_01, language, lng_egret_eval_curve, lng_plover_eval_curve, monthly_gpu_spend_by_team, okr_dashboard_q3, onboarding_guide, platform, plt_osprey_eval_curve, project_index, reports__t_2026_q2_language_report, reports__t_2026_q2_platform_report, reports__t_2026_q2_speech_report, reports__t_2026_q2_vision_report, reports__t_2026_q3_language_report, reports__t_2026_q3_platform_report, reports__t_2026_q3_speech_report, reports__t_2026_q3_vision_report, spc_orca_eval_curve, spc_tern_eval_curve, speech, t_2026_q2_language_report, t_2026_q2_platform_report, t_2026_q2_speech_report, t_2026_q2_vision_report, t_2026_q3_language_report, t_2026_q3_platform_report, t_2026_q3_speech_report, t_2026_q3_vision_report, teams__language, teams__platform, teams__speech, teams__vision, travel_policy, travel_policy_rev, vision\ncolumns of expenses_2026: _rid INTEGER, expense_id TEXT, person_id TEXT, date TEXT, category TEXT, amount REAL, currency TEXT, description TEXT"
+  },
+  {
+   "agent": "verifier[1]",
+   "turn": 4,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT expense_id, amount, currency, date, description FROM expenses_2026 WHERE date >= '2026-01-01' AND date < '2026-03-01' AND description LIKE '%Registration%'"
+   },
+   "evidence_ids": [
+    "sql:5406022ff666"
+   ],
+   "error": null
+  },
+  {
+   "agent": "verifier[1]",
+   "turn": 5,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT * FROM fx_monthly_2026 WHERE month = '2026-02'"
+   },
+   "evidence_ids": [
+    "sql:fdbf26303489"
+   ],
+   "error": null
+  },
+  {
+   "agent": "verifier[1]",
+   "turn": 6,
+   "tool": "calculate",
+   "args": {
+    "expressions": {
+     "exp_0057_usd": "1037.25 * 1.1163",
+     "exp_0043_over": "1216.37 > 1100.00",
+     "exp_0047_over": "1372.4 > 1100.00",
+     "exp_0057_over": "1037.25 * 1.1163 > 1100.00"
+    }
+   },
+   "evidence_ids": [
+    "calc:3bc2cfee963f"
+   ],
+   "error": null
+  },
+  {
+   "agent": "verifier[1]",
+   "turn": 6,
+   "event": "forced_final",
+   "reason": "budget"
+  },
+  {
+   "agent": "verify",
+   "event": "cited_by_verifier",
+   "claim": 1,
+   "ids": [
+    "page:policies__travel_policy_pdf:1",
+    "sql:5406022ff666",
+    "sql:fdbf26303489",
+    "calc:3bc2cfee963f"
+   ]
+  },
+  {
+   "agent": "verifier[3]",
+   "turn": 1,
+   "tool": "read_source",
+   "args": {
+    "source": "policies__travel_policy_pdf"
+   },
+   "evidence_ids": [
+    "page:policies__travel_policy_pdf:1"
+   ],
+   "error": null
+  },
+  {
+   "agent": "verifier[3]",
+   "turn": 2,
+   "tool": "read_source_card",
+   "args": {
+    "source": "finance__expenses_2026_csv"
+   },
+   "evidence_ids": [],
+   "error": null
+  },
+  {
+   "agent": "verifier[3]",
+   "turn": 3,
+   "tool": "read_source_card",
+   "args": {
+    "source": "finance__fx_monthly_2026_csv"
+   },
+   "evidence_ids": [],
+   "error": null
+  },
+  {
+   "agent": "verifier[3]",
+   "turn": 4,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT expense_id, date, category, amount, currency, description\nFROM expenses_2026\nWHERE category = 'conference'\nAND date >= '2026-01-01'\nAND date < '2026-03-01'\nORDER BY date"
+   },
+   "evidence_ids": [
+    "sql:39197361f2a7"
+   ],
+   "error": null
+  },
+  {
+   "agent": "verifier[3]",
+   "turn": 5,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT usd_per_unit FROM fx_monthly_2026 WHERE month = '2026-02' AND currency = 'EUR'"
+   },
+   "evidence_ids": [
+    "sql:dadab6aeadfd"
+   ],
+   "error": null
+  },
+  {
+   "agent": "verifier[3]",
+   "turn": 6,
+   "tool": "calculate",
+   "args": {
+    "expressions": {
+     "exp_0057_usd": "1037.25 * 1.1163"
+    }
+   },
+   "evidence_ids": [
+    "calc:3bc2cfee963f"
+   ],
+   "error": null
+  },
+  {
+   "agent": "verifier[3]",
+   "turn": 6,
+   "event": "forced_final",
+   "reason": "budget"
+  },
+  {
+   "agent": "verifier[4]",
+   "turn": 1,
+   "tool": "read_source_card",
+   "args": {
+    "source": "policies__travel_policy_pdf"
+   },
+   "evidence_ids": [],
+   "error": null
+  },
+  {
+   "agent": "verifier[4]",
+   "turn": 2,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT * FROM finance__expenses_2026_csv WHERE expense_id = 'EXP-0057'"
+   },
+   "evidence_ids": [],
+   "error": "sqlite error: no such table: finance__expenses_2026_csv\navailable tables: budgets_2026, compute_usage_policy, data_retention_policy, directory, expenses_2026, experiments__eval_results, experiments__people, experiments__runs, experiments__runs_legacy_janfeb, fx_monthly_2026, gpu_pricing_memo_2026_07, gpu_rate_card_2026__from_2026_01_01, gpu_rate_card_2026__from_2026_08_01, language, lng_egret_eval_curve, lng_plover_eval_curve, monthly_gpu_spend_by_team, okr_dashboard_q3, onboarding_guide, platform, plt_osprey_eval_curve, project_index, reports__t_2026_q2_language_report, reports__t_2026_q2_platform_report, reports__t_2026_q2_speech_report, reports__t_2026_q2_vision_report, reports__t_2026_q3_language_report, reports__t_2026_q3_platform_report, reports__t_2026_q3_speech_report, reports__t_2026_q3_vision_report, spc_orca_eval_curve, spc_tern_eval_curve, speech, t_2026_q2_language_report, t_2026_q2_platform_report, t_2026_q2_speech_report, t_2026_q2_vision_report, t_2026_q3_language_report, t_2026_q3_platform_report, t_2026_q3_speech_report, t_2026_q3_vision_report, teams__language, teams__platform, teams__speech, teams__vision, travel_policy, travel_policy_rev, vision"
+  },
+  {
+   "agent": "verifier[4]",
+   "turn": 3,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT * FROM expenses_2026 WHERE expense_id = 'EXP-0057'"
+   },
+   "evidence_ids": [
+    "sql:10084f4ab4a0"
+   ],
+   "error": null
+  },
+  {
+   "agent": "verifier[4]",
+   "turn": 4,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT * FROM fx_monthly_2026 WHERE month = '2026-02'"
+   },
+   "evidence_ids": [
+    "sql:fdbf26303489"
+   ],
+   "error": null
+  },
+  {
+   "agent": "verifier[4]",
+   "turn": 5,
+   "tool": "calculate",
+   "args": {
+    "expressions": {
+     "N2": "1037.25 * 1.1163"
+    }
+   },
+   "evidence_ids": [
+    "calc:3bc2cfee963f"
+   ],
+   "error": null
+  },
+  {
+   "agent": "verifier[4]",
+   "turn": 6,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT limit FROM travel_policy WHERE expense_type = 'Conference registration'"
+   },
+   "evidence_ids": [],
+   "error": "sqlite error: near \"limit\": syntax error"
+  },
+  {
+   "agent": "verifier[4]",
+   "turn": 6,
+   "event": "forced_final",
+   "reason": "budget"
+  },
+  {
+   "agent": "verifier[5]",
+   "turn": 1,
+   "tool": "read_source_card",
+   "args": {
+    "source": "finance__expenses_2026_csv"
+   },
+   "evidence_ids": [],
+   "error": null
+  },
+  {
+   "agent": "verifier[5]",
+   "turn": 2,
+   "tool": "run_sql",
+   "args": {
+    "query": "SELECT expense_id, date, category, amount, currency, description FROM expenses_2026 WHERE expense_id IN ('EXP-0038', 'EXP-0042')"
+   },
+   "evidence_ids": [
+    "sql:df6645479a7f"
+   ],
+   "error": null
+  },
+  {
+   "agent": "verifier[5]",
+   "turn": 3,
+   "tool": "read_source_card",
+   "args": {
+    "source": "policies__travel_policy_pdf"
+   },
+   "evidence_ids": [],
+   "error": null
+  },
+  {
+   "agent": "verifier[5]",
+   "turn": 4,
+   "tool": "read_source_card",
+   "args": {
+    "source": "policies__travel_policy_rev_pdf"
+   },
+   "evidence_ids": [],
+   "error": null
+  },
+  {
+   "agent": "verifier[5]",
+   "turn": 5,
+   "tool": "read_source",
+   "args": {
+    "source": "policies__travel_policy_pdf"
+   },
+   "evidence_ids": [
+    "page:policies__travel_policy_pdf:1"
+   ],
+   "error": null
+  },
+  {
+   "agent": "verifier[5]",
+   "turn": 6,
+   "tool": "read_source",
+   "args": {
+    "source": "policies__travel_policy_rev_pdf"
+   },
+   "evidence_ids": [
+    "page:policies__travel_policy_rev_pdf:1"
+   ],
+   "error": null
+  },
+  {
+   "agent": "verifier[5]",
+   "turn": 6,
+   "event": "forced_final",
+   "reason": "budget"
+  },
+  {
+   "agent": "verifier[5]",
+   "turn": 6,
+   "event": "guard",
+   "reason": "unknown_ids",
+   "ids": [
+    "chunk:policies__travel_policy_pdf:2"
+   ]
+  },
+  {
+   "agent": "verify",
+   "event": "verification",
+   "verified": 6,
+   "revised": 0,
+   "removed": 0,
+   "unchecked": 0,
+   "failed_kept": 0,
+   "abstained": false,
+   "warning": "answer (local_answer) has the same model family as answer (local_answer): qwen; the text check is not independent"
+  }
+ ],
+ "mode": "fast",
+ "config_fingerprint": "55861bddefa6",
+ "plan": {
+  "route": "complex",
+  "reason": "The question requires identifying a specific policy limit (conference registration cap) from the travel policy documents, filtering expense records by date and category, and then comparing the two values to find violations.",
+  "note": null,
+  "nodes": [
+   {
+    "id": "n1",
+    "goal": "Find the conference registration cap limit defined in the travel policy. Identify if there are different caps for different time periods or if a single cap applies to the period January-February 2026.",
+    "needs_evidence": [
+     "the conference registration cap amount from the travel policy",
+     "the effective dates of the travel policy or any caps mentioned"
+    ],
+    "tool_hint": "read_source",
+    "depends_on": [],
+    "status": "done",
+    "findings": "The travel policy in force for January-February 2026 is the original policy effective 2026-01-01, which sets the conference registration cap at **USD 1100.00 per event** [policies__travel_policy_pdf:1]. The revised policy (effective 2026-06-15) raised the cap to USD 1300.00, but that does not apply to Jan-Feb expenses.\n\nPer the policy: \"The policy that applies to an expense is the one in force on the expense date... it is the edition with the latest effective date on or before the expense date.\" Since the original policy (effective 2026-01-01) is the only one in force during January and February 2026, the **USD 1100.00 cap** applies to all conference registration expenses in that period.\n\nNo other policy versions or cap changes are documented for the Jan-Feb 2026 timeframe.",
+    "evidence_ids": [
+     "page:policies__travel_policy_pdf:1",
+     "page:policies__travel_policy_rev_pdf:1"
+    ],
+    "error": null,
+    "turns": 1
+   },
+   {
+    "id": "n2",
+    "goal": "Identify all expense records in the 2026 expenses file that are for 'conference' registrations and were paid between January 1, 2026, and February 28, 2026 (inclusive). Extract their expense IDs and amounts.",
+    "needs_evidence": [
+     "list of expense IDs for conference registrations paid in Jan-Feb 2026",
+     "amounts for these specific expenses"
+    ],
+    "tool_hint": "read_source",
+    "depends_on": [],
+    "status": "done",
+    "findings": "**Conference registrations paid January–February 2026 exceeding the $1,100 USD registration cap:**\n\n| Expense ID | Date | Amount | Currency | USD Equivalent | Description |\n|---|---|---|---|---|---|\n| EXP-0043 | 2026-02-12 | 1,216.37 | USD | 1,216.37 | Registration - MLSys Practitioners Meetup 2026 |\n| EXP-0047 | 2026-02-18 | 1,372.40 | USD | 1,372.40 | Registration - MLSys Practitioners Meetup 2026 |\n| EXP-0057 | 2026-02-24 | 1,037.25 | EUR | 1,157.88 | Registration - EuroSpeech Forum 2026 |\n\n**Evidence & Calculations:**\n- 5 conference registration expenses found in Jan–Feb 2026: EXP-0038, EXP-0042, EXP-0043, EXP-0047, EXP-0057 [sql:f1099200ed7a]\n- Conference registration cap: $1,100 USD per event (per travel policy).\n- February 2026 EUR→USD exchange rate: 1.1163 [sql:fdbf26303489]\n- EXP-0057 converted to USD: 1,037.25 × 1.1163 = 1,157.88 [calc:3bc2cfee963f]\n\n**Three expense IDs exceed the cap:** EXP-0043, EXP-0047, EXP-0057.\n(Two expenses, EXP-0038 at $857.11 and EXP-0042 at $692.37, fall below the cap.)",
+    "evidence_ids": [
+     "sql:f1099200ed7a",
+     "sql:fdbf26303489",
+     "calc:3bc2cfee963f"
+    ],
+    "error": null,
+    "turns": 5
+   },
+   {
+    "id": "n3",
+    "goal": "Compare the amounts of the conference registrations identified in n2 against the cap found in n1. List the expense IDs where the amount exceeds the cap.",
+    "needs_evidence": [
+     "expense IDs of conference registrations exceeding the cap"
+    ],
+    "tool_hint": "calculate",
+    "depends_on": [
+     "n1",
+     "n2"
+    ],
+    "status": "done",
+    "findings": "The conference registration cap in force for January–February 2026 was **USD 1,100.00** per event [sql:aa75ba10bd66].\n\nThe conference registration expenses paid in January–February 2026 and their amounts are:\n- **EXP-0038**: USD 857.11 [sql:8eb60f604f3c]\n- **EXP-0042**: USD 692.37 [sql:8eb60f604f3c]\n- **EXP-0043**: USD 1,216.37 [sql:8eb60f604f3c]\n- **EXP-0047**: USD 1,372.40 [sql:8eb60f604f3c]\n- **EXP-0057**: EUR 1,037.25 [sql:8eb60f604f3c]\n\nFor EXP-0057, the EUR 1,037.25 amount is converted to USD using the February 2026 exchange rate of 1.1163 [sql:f0eb70d1d877]. The calculated USD equivalent is 1,157.88 [calc:3bc2cfee963f].\n\nComparing these amounts to the USD 1,100.00 cap:\n- EXP-0038 (857.11) is below the cap.\n- EXP-0042 (692.37) is below the cap.\n- **EXP-0043 (1,216.37) exceeds the cap.**\n- **EXP-0047 (1,372.40) exceeds the cap.**\n- **EXP-0057 (1,157.88) exceeds the cap.**\n\nThe expense IDs where the conference registration cost exceeded the cap are **EXP-0043**, **EXP-0047**, and **EXP-0057**.",
+    "evidence_ids": [
+     "sql:8eb60f604f3c",
+     "sql:aa75ba10bd66",
+     "sql:f0eb70d1d877",
+     "calc:3bc2cfee963f"
+    ],
+    "error": null,
+    "turns": 6
+   }
+  ],
+  "dropped": []
+ },
+ "verification_summary": {
+  "draft": {
+   "claims": 6,
+   "cited": 4,
+   "uncited": 2
+  },
+  "final": {
+   "claims": 6,
+   "cited": 6
+  },
+  "statuses": {
+   "verified": 6,
+   "revised": 0,
+   "removed": 0,
+   "unchecked": 0,
+   "failed_kept": 0
+  },
+  "cited_by_verifier": 2,
+  "text_changed": 0,
+  "lead": "verified",
+  "matched_on_recheck": 0,
+  "numbers": {
+   "match": 10,
+   "mismatch": 0,
+   "unconfirmed": 0,
+   "unverifiable": 0,
+   "kept_from_round_0": 0,
+   "matched_on_recheck": 0
+  },
+  "work": {
+   "recomputes": 5,
+   "cached_recomputes": 0,
+   "joint_recomputes": 0,
+   "joint_statements": 0,
+   "confirmed_by_replay": 0,
+   "confirmed_by_agreement": 0,
+   "matched_on_recheck": 0,
+   "unconfirmed_mismatches": 0,
+   "reviser_calls": 0,
+   "revisions_rejected": 0,
+   "other_entry_disputes": 0,
+   "revisions_duplicate": 0
+  },
+  "abstained": false,
+  "text_check_role": "answer",
+  "text_check_independent": false
+ },
+ "draft_answer": "The conference registrations that cost more than the USD 1,100.00 registration cap in force from January through February 2026 are EXP-0043, EXP-0047, and EXP-0057.\n\n- The travel policy effective for that period set the conference registration cap at USD 1,100.00 per event [policies__travel_policy_pdf:1].\n- Five conference registration expenses were recorded in January and February 2026 [sql:f1099200ed7a].\n- EXP-0043 (USD 1,216.37) and EXP-0047 (USD 1,372.40) exceeded the cap in their original currency [sql:8eb60f604f3c].\n- EXP-0057 was EUR 1,037.25, which converted to USD 1,157.88 using the February 2026 exchange rate of 1.1163, also exceeding the cap [sql:fdbf26303489] [calc:3bc2cfee963f].\n- The remaining two expenses (EXP-0038 at USD 857.11 and EXP-0042 at USD 692.37) fell below the limit [sql:8eb60f604f3c].",
+ "memory_proposals": [],
+ "retrieval_feedback": {
+  "k": 5,
+  "verified_ids": 7,
+  "searchable_verified_ids": 0,
+  "verified_by_tool": {
+   "read_source": 2,
+   "run_sql": 3,
+   "calculate": 1,
+   "verify": 1
+  },
+  "search_calls": 0,
+  "measured_search_calls": 0,
+  "sql_calls": 5,
+  "read_calls": 2,
+  "hit_at_k": null,
+  "mrr": null,
+  "ndcg_at_k": null,
+  "any_hit_at_k": null,
+  "missed": 0,
+  "missed_fused_ranks": []
+ },
+ "route": "complex",
+ "plan_summary": {
+  "route": "complex",
+  "reason": "The question requires identifying a specific policy limit (conference registration cap) from the travel policy documents, filtering expense records by date and category, and then comparing the two values to find violations.",
+  "nodes": [
+   {
+    "id": "n1",
+    "status": "done"
+   },
+   {
+    "id": "n2",
+    "status": "done"
+   },
+   {
+    "id": "n3",
+    "status": "done"
+   }
+  ]
+ },
+ "claim_statuses": [
+  {
+   "text": "The conference registrations that cost more than the USD 1,100.00 registration cap in force from January through February 2026 are EXP-0043, EXP-0047, and EXP-0057 [page:policies__travel_policy_pdf:1] [page:policies__travel_policy_rev_pdf:1] [sql:f1099200ed7a] [sql:8eb60f604f3c] [sql:fdbf26303489] [calc:3bc2cfee963f].",
+   "status": "verified"
+  },
+  {
+   "text": "The travel policy effective for that period set the conference registration cap at USD 1,100.00 per event [policies__travel_policy_pdf:1] [page:policies__travel_policy_pdf:1] [sql:5406022ff666] [sql:fdbf26303489] [calc:3bc2cfee963f].",
+   "status": "verified"
+  },
+  {
+   "text": "Five conference registration expenses were recorded in January and February 2026 [sql:f1099200ed7a].",
+   "status": "verified"
+  },
+  {
+   "text": "EXP-0043 (USD 1,216.37) and EXP-0047 (USD 1,372.40) exceeded the cap in their original currency [sql:8eb60f604f3c].",
+   "status": "verified"
+  },
+  {
+   "text": "EXP-0057 was EUR 1,037.25, which converted to USD 1,157.88 using the February 2026 exchange rate of 1.1163, also exceeding the cap [sql:fdbf26303489] [calc:3bc2cfee963f].",
+   "status": "verified"
+  },
+  {
+   "text": "The remaining two expenses (EXP-0038 at USD 857.11 and EXP-0042 at USD 692.37) fell below the limit [sql:8eb60f604f3c].",
+   "status": "verified"
+  }
+ ],
+ "answer": "The conference registrations that cost more than the USD 1,100.00 registration cap in force from January through February 2026 are EXP-0043, EXP-0047, and EXP-0057 [page:policies__travel_policy_pdf:1] [page:policies__travel_policy_rev_pdf:1] [sql:f1099200ed7a] [sql:8eb60f604f3c] [sql:fdbf26303489] [calc:3bc2cfee963f].\n\n- The travel policy effective for that period set the conference registration cap at USD 1,100.00 per event [policies__travel_policy_pdf:1] [page:policies__travel_policy_pdf:1] [sql:5406022ff666] [sql:fdbf26303489] [calc:3bc2cfee963f].\n- Five conference registration expenses were recorded in January and February 2026 [sql:f1099200ed7a].\n- EXP-0043 (USD 1,216.37) and EXP-0047 (USD 1,372.40) exceeded the cap in their original currency [sql:8eb60f604f3c].\n- EXP-0057 was EUR 1,037.25, which converted to USD 1,157.88 using the February 2026 exchange rate of 1.1163, also exceeding the cap [sql:fdbf26303489] [calc:3bc2cfee963f].\n- The remaining two expenses (EXP-0038 at USD 857.11 and EXP-0042 at USD 692.37) fell below the limit [sql:8eb60f604f3c].",
+ "claims": [
+  {
+   "text": "The conference registrations that cost more than the USD 1,100.00 registration cap in force from January through February 2026 are EXP-0043, EXP-0047, and EXP-0057 [page:policies__travel_policy_pdf:1] [page:policies__travel_policy_rev_pdf:1] [sql:f1099200ed7a] [sql:8eb60f604f3c] [sql:fdbf26303489] [calc:3bc2cfee963f].",
+   "evidence_ids": [
+    "page:policies__travel_policy_pdf:1",
+    "page:policies__travel_policy_rev_pdf:1",
+    "sql:f1099200ed7a",
+    "sql:8eb60f604f3c",
+    "sql:fdbf26303489",
+    "calc:3bc2cfee963f"
+   ],
+   "status": "verified",
+   "notes": [
+    "cited_by_verifier"
+   ],
+   "numbers": [
+    {
+     "placeholder": "N1",
+     "draft": "USD 1,100.00",
+     "draft_value": 1100.0,
+     "kind": "money",
+     "unit": "USD",
+     "outcome": "match",
+     "mismatch": null,
+     "recomputed": {
+      "value": 1100.0,
+      "unit": "USD",
+      "period": "2026-01-01..2026-02-28",
+      "entity": "conference registration cap",
+      "evidence_ids": [
+       "page:policies__travel_policy_pdf:1",
+       "page:policies__travel_policy_rev_pdf:1"
+      ]
+     },
+     "reason": ""
+    }
+   ],
+   "verifier_evidence_ids": [
+    "page:policies__travel_policy_pdf:1",
+    "page:policies__travel_policy_rev_pdf:1"
+   ],
+   "text_check": null,
+   "original": "The conference registrations that cost more than the USD 1,100.00 registration cap in force from January through February 2026 are EXP-0043, EXP-0047, and EXP-0057."
+  },
+  {
+   "text": "The travel policy effective for that period set the conference registration cap at USD 1,100.00 per event [policies__travel_policy_pdf:1] [page:policies__travel_policy_pdf:1] [sql:5406022ff666] [sql:fdbf26303489] [calc:3bc2cfee963f].",
+   "evidence_ids": [
+    "page:policies__travel_policy_pdf:1",
+    "sql:5406022ff666",
+    "sql:fdbf26303489",
+    "calc:3bc2cfee963f"
+   ],
+   "status": "verified",
+   "notes": [
+    "cited_by_verifier"
+   ],
+   "numbers": [
+    {
+     "placeholder": "N1",
+     "draft": "USD 1,100.00",
+     "draft_value": 1100.0,
+     "kind": "money",
+     "unit": "USD",
+     "outcome": "match",
+     "mismatch": null,
+     "recomputed": {
+      "value": 1100.0,
+      "unit": "USD",
+      "period": "2026-01-01 .. 2026-02-29",
+      "entity": "conference registration per event",
+      "evidence_ids": [
+       "page:policies__travel_policy_pdf:1",
+       "sql:5406022ff666",
+       "sql:fdbf26303489",
+       "calc:3bc2cfee963f"
+      ]
+     },
+     "reason": ""
+    },
+    {
+     "placeholder": "N2",
+     "draft": "1",
+     "draft_value": 1.0,
+     "kind": "count",
+     "unit": "",
+     "outcome": "match",
+     "mismatch": null,
+     "recomputed": {
+      "value": 1.0,
+      "unit": "page",
+      "period": "",
+      "entity": "policies__travel_policy_pdf",
+      "evidence_ids": [
+       "page:policies__travel_policy_pdf:1",
+       "sql:5406022ff666",
+       "sql:fdbf26303489",
+       "calc:3bc2cfee963f"
+      ]
+     },
+     "reason": ""
+    }
+   ],
+   "verifier_evidence_ids": [
+    "page:policies__travel_policy_pdf:1",
+    "sql:5406022ff666",
+    "sql:fdbf26303489",
+    "calc:3bc2cfee963f"
+   ],
+   "text_check": null,
+   "original": "The travel policy effective for that period set the conference registration cap at USD 1,100.00 per event [policies__travel_policy_pdf:1]."
+  },
+  {
+   "text": "Five conference registration expenses were recorded in January and February 2026 [sql:f1099200ed7a].",
+   "evidence_ids": [
+    "sql:f1099200ed7a"
+   ],
+   "status": "verified",
+   "notes": [],
+   "numbers": [],
+   "verifier_evidence_ids": [],
+   "text_check": {
+    "verdict": "supported",
+    "quote": "rows: 5",
+    "reason": "The evidence explicitly states that there are 5 rows in the query result, which corresponds to the five conference registration expenses recorded in January and February 2026."
+   },
+   "original": null
+  },
+  {
+   "text": "EXP-0043 (USD 1,216.37) and EXP-0047 (USD 1,372.40) exceeded the cap in their original currency [sql:8eb60f604f3c].",
+   "evidence_ids": [
+    "sql:8eb60f604f3c"
+   ],
+   "status": "verified",
+   "notes": [],
+   "numbers": [
+    {
+     "placeholder": "N1",
+     "draft": "USD 1,216.37",
+     "draft_value": 1216.37,
+     "kind": "money",
+     "unit": "USD",
+     "outcome": "match",
+     "mismatch": null,
+     "recomputed": {
+      "value": 1216.37,
+      "unit": "USD",
+      "period": "",
+      "entity": "EXP-0043",
+      "evidence_ids": [
+       "sql:39197361f2a7"
+      ]
+     },
+     "reason": ""
+    },
+    {
+     "placeholder": "N2",
+     "draft": "USD 1,372.40",
+     "draft_value": 1372.4,
+     "kind": "money",
+     "unit": "USD",
+     "outcome": "match",
+     "mismatch": null,
+     "recomputed": {
+      "value": 1372.4,
+      "unit": "USD",
+      "period": "",
+      "entity": "EXP-0047",
+      "evidence_ids": [
+       "sql:39197361f2a7"
+      ]
+     },
+     "reason": ""
+    }
+   ],
+   "verifier_evidence_ids": [
+    "sql:39197361f2a7"
+   ],
+   "text_check": {
+    "verdict": "supported",
+    "quote": "EXP-0043 | 2026-02-12 | conference | 1216.37 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0047 | 2026-02-18 | conference | 1372.4 | USD | Registration - MLSys Practitioners Meetup 2026",
+    "reason": "The evidence confirms that EXP-0043 is 1216.37 USD and EXP-0047 is 1372.4 USD, which matches the statement's claim that they exceeded the cap in their original currency (USD)."
+   },
+   "original": null
+  },
+  {
+   "text": "EXP-0057 was EUR 1,037.25, which converted to USD 1,157.88 using the February 2026 exchange rate of 1.1163, also exceeding the cap [sql:fdbf26303489] [calc:3bc2cfee963f].",
+   "evidence_ids": [
+    "sql:fdbf26303489",
+    "calc:3bc2cfee963f"
+   ],
+   "status": "verified",
+   "notes": [
+    "1.1163: matches the recomputation (the statement writes no unit, the recomputation EUR)"
+   ],
+   "numbers": [
+    {
+     "placeholder": "N1",
+     "draft": "EUR 1,037.25",
+     "draft_value": 1037.25,
+     "kind": "money",
+     "unit": "EUR",
+     "outcome": "match",
+     "mismatch": null,
+     "recomputed": {
+      "value": 1037.25,
+      "unit": "EUR",
+      "period": "2026-02",
+      "entity": "EXP-0057",
+      "evidence_ids": [
+       "sql:10084f4ab4a0"
+      ]
+     },
+     "reason": ""
+    },
+    {
+     "placeholder": "N2",
+     "draft": "USD 1,157.88",
+     "draft_value": 1157.88,
+     "kind": "money",
+     "unit": "USD",
+     "outcome": "match",
+     "mismatch": null,
+     "recomputed": {
+      "value": 1157.882175,
+      "unit": "USD",
+      "period": "2026-02",
+      "entity": "EXP-0057",
+      "evidence_ids": [
+       "calc:3bc2cfee963f"
+      ]
+     },
+     "reason": ""
+    },
+    {
+     "placeholder": "N3",
+     "draft": "1.1163",
+     "draft_value": 1.1163,
+     "kind": "number",
+     "unit": "",
+     "outcome": "match",
+     "mismatch": null,
+     "recomputed": {
+      "value": 1.1163,
+      "unit": "USD/EUR",
+      "period": "2026-02",
+      "entity": "EUR exchange rate",
+      "evidence_ids": [
+       "sql:fdbf26303489"
+      ]
+     },
+     "reason": "the statement writes no unit, the recomputation EUR"
+    }
+   ],
+   "verifier_evidence_ids": [
+    "sql:10084f4ab4a0",
+    "calc:3bc2cfee963f",
+    "sql:fdbf26303489"
+   ],
+   "text_check": {
+    "verdict": "supported",
+    "quote": "1037.25 * 1.1163 = 1157.882175",
+    "reason": "The evidence confirms the exchange rate of 1.1163 for February 2026 and the calculation that 1,037.25 EUR converts to approximately 1,157.88 USD."
+   },
+   "original": null
+  },
+  {
+   "text": "The remaining two expenses (EXP-0038 at USD 857.11 and EXP-0042 at USD 692.37) fell below the limit [sql:8eb60f604f3c].",
+   "evidence_ids": [
+    "sql:8eb60f604f3c"
+   ],
+   "status": "verified",
+   "notes": [],
+   "numbers": [
+    {
+     "placeholder": "N1",
+     "draft": "USD 857.11",
+     "draft_value": 857.11,
+     "kind": "money",
+     "unit": "USD",
+     "outcome": "match",
+     "mismatch": null,
+     "recomputed": {
+      "value": 857.11,
+      "unit": "USD",
+      "period": "2026-02-10",
+      "entity": "EXP-0038",
+      "evidence_ids": [
+       "sql:df6645479a7f"
+      ]
+     },
+     "reason": ""
+    },
+    {
+     "placeholder": "N2",
+     "draft": "USD 692.37",
+     "draft_value": 692.37,
+     "kind": "money",
+     "unit": "USD",
+     "outcome": "match",
+     "mismatch": null,
+     "recomputed": {
+      "value": 692.37,
+      "unit": "USD",
+      "period": "2026-02-12",
+      "entity": "EXP-0042",
+      "evidence_ids": [
+       "sql:df6645479a7f"
+      ]
+     },
+     "reason": ""
+    }
+   ],
+   "verifier_evidence_ids": [
+    "sql:df6645479a7f"
+   ],
+   "text_check": {
+    "verdict": "supported",
+    "quote": "EXP-0038 | 2026-02-10 | conference | 857.11 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0042 | 2026-02-12 | conference | 692.37 | USD | Registration - MLSys Practitioners Meetup 2026",
+    "reason": "The evidence explicitly lists EXP-0038 with an amount of 857.11 USD and EXP-0042 with an amount of 692.37 USD, confirming the values and IDs stated in the sentence."
+   },
+   "original": null
+  }
+ ],
+ "abstained": false,
+ "abstain_reason": null,
+ "evidence_ids": [
+  "page:policies__travel_policy_pdf:1",
+  "page:policies__travel_policy_rev_pdf:1",
+  "sql:f1099200ed7a",
+  "sql:8eb60f604f3c",
+  "sql:fdbf26303489",
+  "calc:3bc2cfee963f",
+  "sql:5406022ff666"
+ ],
+ "usage": {
+  "prompt_tokens": 610403,
+  "completion_tokens": 20165,
+  "cost_usd": 0.0,
+  "gpu_s": 303.07175774808275
+ },
+ "latency_s": 166.912,
+ "trace_path": "~/final_project/runs/F7_core_omnirag/omnirag/2/trace.jsonl",
+ "error": null,
+ "qid": "core_hard-02",
+ "set": "core_hard",
+ "corpus": "core_hard",
+ "system": "omnirag",
+ "rep": 2,
+ "label": "F7_core_omnirag"
+}

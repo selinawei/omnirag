@@ -1,0 +1,65 @@
+# Scoring settings (read by eval/score.py, eval/report.py, eval/spotcheck.py). Nothing here depends on the gold files.
+strict_money_rel_tol: 0.001     # primary accuracy: currency-unit answers must be within 0.1% (ruling 2)
+money_units: ["USD", "USD k", "USD million"]   # gold units counted as currency; the secondary accuracy uses gold rel_tol
+# a money gold read off an image (a chart whose label shows whole dollars: its rel_tol is a reading tolerance) keeps
+# its own rel_tol on the primary score, on the deterministic path and in the judge's reference alike (scorer fix R1)
+# Both must hold: an image among the gold's evidence AND the gold's own rel_tol >= reading_tolerance_min_rel_tol (the
+# generator's CHART_REL_TOL; ordinary money golds carry 0.005). Today: the 9 A7 golds (chart minus report figure; the
+# report docx holds only the preliminary figure, the exact chart value is in no file a system sees).
+reading_tolerance_evidence: [".png", ".jpg", ".jpeg", ".gif", ".webp", ".bmp", ".tif", ".tiff"]
+reading_tolerance_min_rel_tol: 0.02
+unit_scales:                    # gold unit -> multiplier to the base unit (a stated "million" etc. is converted)
+  "USD k": 1000
+  "USD million": 1000000
+  "million": 1000000
+  "thousand": 1000
+percent_units: ["percent", "%", "accuracy", "WER"]   # gold units where a bare fraction (0.1752 for 17.52, no % sign, <= 1) is accepted and flagged
+text_match_max_tokens: 12       # a text answer longer than this goes to the judge even when it contains the gold
+short_scale_units: ["USD", "USD k", "USD million", "million", "thousand", ""]  # k/m/b/t suffixes read as scales only here
+number_words:                   # spelled-out counts ("Two recorded runs"): count golds only, never money; read only at the
+  max: 20                       # start of the answer sentence or right before the counted noun (zero..max)
+  dozen: true                   # "a dozen" = 12
+explicit_units: ["GPU-hours", "GPU-hour", "GPU-minutes", "GPU-minute", "hours", "hour", "hrs", "hr", "h", "minutes", "minute", "min", "seconds", "second", "sec", "s", "ms", "days", "day", "weeks", "week", "months", "month", "years", "year", "USD", "EUR", "GBP", "km", "mi", "miles", "mile", "m", "GB", "MB", "TB", "bpm", "mV", "x", "kilometers", "kilometres", "meters", "metres", "dollars", "dollar", "secs", "mins"]  # a number followed by one of these is not a competing count (count golds' counted-noun signal)
+unit_dimensions:                # a competing value of the gold unit's dimension competes ("10 days" vs gold "2 weeks")
+  time: ["seconds", "second", "sec", "secs", "s", "ms", "minutes", "minute", "min", "mins", "hours", "hour", "hrs", "hr", "h", "days", "day", "weeks", "week", "months", "month", "years", "year"]
+  compute: ["GPU-hours", "GPU-hour", "GPU-minutes", "GPU-minute"]
+  distance: ["km", "kilometers", "kilometres", "mi", "miles", "mile", "m", "meters", "metres"]
+  money: ["USD", "EUR", "GBP", "dollars", "dollar"]
+  data: ["GB", "MB", "TB"]
+absence_phrases: ["does not exist", "do not exist", "doesn't exist", "no such", "not found in"]  # report note: the lead asserts non-existence but the system did not abstain
+partial_counts_as_correct: false   # a judge grade of 0.5 is not correct (text, list, ambiguous numbers)
+judge:
+  temperature: 0
+  retries: 2                    # extra attempts after a malformed reply
+  max_evidence_chars: 6000
+  max_context_chars: 24000      # whole saved context for the context-grounded rate
+  failure_warn_rate: 0.05       # warn loudly when more than this share of a system's judge items failed
+  max_claims_per_question: 40
+verification:
+  read_draft_from_trace: true   # the draft answer is saved only in the trace (verify span input); false: draft accuracy is n/a
+stats:
+  confidence: 0.95
+  bootstrap_resamples: 10000
+  bootstrap_seed: 20261128
+spotcheck:
+  size: 100
+  seed: 20261128
+  flagged_first: true           # all judge-flagged (not_supported) claims, then random supported ones
+tables:
+  core_sets: [core_easy, core_hard, core_public]
+  allformat_sets: [allformat]          # held out: Table 2's overall, summary, format and difficulty rows
+  allformat_dev_sets: [dev_formats]    # dev formats (seen while building): their own group in Table 2
+# Table 2 (ruling from the Task 18 review): can the plain-text ablation read the format without a parser?
+format_text_readable:
+  eml: true
+  ipynb: true
+  gpx: true
+  health: true
+  ics: true
+  vcf: true
+  srt: true
+  bib: true
+  parquet: false
+  slack: false
+  pptx: false
+  epub: false

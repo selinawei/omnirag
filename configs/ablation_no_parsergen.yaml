@@ -1,0 +1,4 @@
+# Ablation: no parser generation for unseen formats (plain-text fallback or skipped).
+# Overlay on default.yaml; flips this one switch only.
+components:
+  parsergen: false

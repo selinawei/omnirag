@@ -1,0 +1,5 @@
+region,product,units,price_usd
+East,Widget,12,3.50
+West,Widget,7,3.50
+East,Gadget,4,10.00
+West,Gadget,9,10.00

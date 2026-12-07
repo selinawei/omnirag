@@ -1,0 +1,1522 @@
+{
+ "label": "E1_dev_localverify",
+ "records": [
+  {
+   "qid": "dev-01",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "latency_ms",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The run selected as the release checkpoint for the Osprey Feature Store project reached a serve-bench-p95 latency of **105.6 ms** [sec:meetings__2026_09_18_model_review_docx:3][sql:3ddcaede59fd].\n\n- The Q3 2026 model review minutes identified run **R-01218** as the chosen checkpoint for the project (documented under the alias \"the shared embeddings cache\") [sec:meetings__2026_09_18_model_review_docx:3] [chunk:wiki__project_index_md:c1].\n- A query of the experiments database confirms that run R-01218 recorded a serve-bench-p95 latency of 105.6 ms [sql:3ddcaede59fd].",
+   "needs_judge": false,
+   "money": false,
+   "candidates": [
+    105.6
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "route": "complex",
+   "tool_calls": 26,
+   "steps": 31,
+   "tokens": 361665,
+   "cost_usd": 0.0,
+   "gpu_s": 82.64663108205423,
+   "latency_s": 74.671,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 2,
+    "revised": 1,
+    "removed": 0,
+    "unchecked": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-01",
+     "text": "The run selected as the release checkpoint for the Osprey Feature Store project reached a serve-bench-p95 latency of **105.6 ms** [sec:meetings__2026_09_18_model_review_docx:3][sql:3ddcaede59fd].",
+     "status": "revised",
+     "evidence_ids": [
+      "sec:meetings__2026_09_18_model_review_docx:3",
+      "sql:3ddcaede59fd"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sec:meetings__2026_09_18_model_review_docx:3]\nmeetings/2026-09-18_model_review.docx, section Decisions\nRelease checkpoint for the shared embeddings cache: the group selected run R-01218, evaluated on serve-bench-p95 (latency_ms). The release is due by 2026-10-11.\nRelease checkpoint for the video segmentation project: the group selected run R-01105, evaluated on coco-val2017 (mAP). The release is due by 2026-10-04.\nRelease checkpoint for real-time ASR: the group selected run R-01080, evaluated on callcenter-v2 (WER). The release is due by 2026-10-08.\nRelease checkpoint for the cluster scheduler: the group selected run R-00960, evaluated on serve-bench-p50 (latency_ms). The release is due by 2026-10-05.\nRelease checkpoint for the text-to-speech project: the group selected run R-01155, evaluated on librispeech-test-clean (WER). The release is due by 2026-10-02.\n\n[sql:3ddcaede59fd]\nSQL: SELECT run_id, benchmark, metric, value FROM experiments__eval_results WHERE run_id = 'R-01218' AND benchmark = 'serve-bench-p95'\nrun_id | benchmark | metric | value\nR-01218 | serve-bench-p95 | latency_ms | 105.6\nrow_count: 1\nlineage: experiments__eval_results=1",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-01",
+     "text": "The Q3 2026 model review minutes identified run **R-01218** as the chosen checkpoint for the project (documented under the alias \"the shared embeddings cache\") [sec:meetings__2026_09_18_model_review_docx:3] [chunk:wiki__project_index_md:c1].",
+     "status": "verified",
+     "evidence_ids": [
+      "sec:meetings__2026_09_18_model_review_docx:3",
+      "chunk:wiki__project_index_md:c1"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sec:meetings__2026_09_18_model_review_docx:3]\nmeetings/2026-09-18_model_review.docx, section Decisions\nRelease checkpoint for the shared embeddings cache: the group selected run R-01218, evaluated on serve-bench-p95 (latency_ms). The release is due by 2026-10-11.\nRelease checkpoint for the video segmentation project: the group selected run R-01105, evaluated on coco-val2017 (mAP). The release is due by 2026-10-04.\nRelease checkpoint for real-time ASR: the group selected run R-01080, evaluated on callcenter-v2 (WER). The release is due by 2026-10-08.\nRelease checkpoint for the cluster scheduler: the group selected run R-00960, evaluated on serve-bench-p50 (latency_ms). The release is due by 2026-10-05.\nRelease checkpoint for the text-to-speech project: the group selected run R-01155, evaluated on librispeech-test-clean (WER). The release is due by 2026-10-02.\n\n[chunk:wiki__project_index_md:c1]\nwiki/project_index.md, section Project index\nCode | Official name | Aliases | Team | Lead\nSPC-WREN | Wren Speaker Diarization | the diarization work; the who-spoke-when project | Speech | Camille Okafor\nSPC-LARK | Lark Multilingual TTS | the text-to-speech project; the voice synthesis effort | Speech | Bastian Lindqvist\nSPC-ORCA | Orca Streaming ASR | the streaming speech project; real-time ASR; the live captioning model | Speech | Farah Jaramillo\nVIS-KITE | Kite Video Segmentation | the video segmentation project; the frame segmenter | Vision | Quentin Valdez\nVIS-FINCH | Finch Defect Inspection | the factory inspection model; the defect detector | Vision | Emeka Jensen\nVIS-MOTH | Moth Document OCR | the OCR project; the document reading model | Vision | Umar Hollis\nLNG-IBIS | Ibis Contract Summarizer | the legal summarization project; the contract summaries work | Language | Amara Carvalho\nLNG-PLOVER | Plover Code Review Bot | the code review assistant; the PR bot | Language | Wesley Haddad\nPLT-FALCON | Falcon Training Scheduler | the job scheduler; the cluster scheduler | Platform | Elena Kowalski\nPLT-OSPREY | Osprey Feature Store | the feature store; the shared embeddings cache | Platform | Dmitri Engel\nVIS-FALCONLS | Falcon Label Studio | the labelling tool; the annotation studio | Vision | Goran Eriksen\nLNG-ORCAPL | Orca Prompt Library | the prompt library; the shared prompt repo | Language | Hana Farrow",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-01",
+     "text": "A query of the experiments database confirms that run R-01218 recorded a serve-bench-p95 latency of 105.6 ms [sql:3ddcaede59fd].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:3ddcaede59fd"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:3ddcaede59fd]\nSQL: SELECT run_id, benchmark, metric, value FROM experiments__eval_results WHERE run_id = 'R-01218' AND benchmark = 'serve-bench-p95'\nrun_id | benchmark | metric | value\nR-01218 | serve-bench-p95 | latency_ms | 105.6\nrow_count: 1\nlineage: experiments__eval_results=1",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 3,
+   "n_cited_factual": 3,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-02",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "abstain",
+   "unit": null,
+   "format": null,
+   "difficulty": "hard",
+   "abstained": true,
+   "abstain_reason": "conflict",
+   "error": null,
+   "answer": "Cannot determine: sources conflict — the sources disagree on: A resolution to the conflict between the two sources regarding the approved headcount for the Language team in 2027 (one source says 9, the other says 8).",
+   "needs_judge": false,
+   "gold_reason": "conflict",
+   "reason_match": true,
+   "method": "abstain",
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "route": "simple",
+   "tool_calls": 30,
+   "steps": 34,
+   "tokens": 169296,
+   "cost_usd": 0.0,
+   "gpu_s": 39.30473454273306,
+   "latency_s": 37.974,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 1
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": false,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-03",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "runs",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "21 runs owned by Vision team members had a 'failed' status among those that started in Q2 2026 (April–June) [sql:9b1e82e0f181]. The Moth Document OCR project (VIS-MOTH) is owned by the Vision team, which comprises 7 employees in the HR directory [sql:a575e4dd4213].",
+   "needs_judge": false,
+   "money": false,
+   "candidates": [
+    21.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "route": "complex",
+   "tool_calls": 14,
+   "steps": 17,
+   "tokens": 221501,
+   "cost_usd": 0.0,
+   "gpu_s": 41.82522466802038,
+   "latency_s": 35.971,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 2,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-03",
+     "text": "21 runs owned by Vision team members had a 'failed' status among those that started in Q2 2026 (April–June) [sql:9b1e82e0f181].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:9b1e82e0f181"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:9b1e82e0f181]\nSQL: SELECT COUNT(*) AS failed_runs_q2_vision\nFROM experiments__runs\nWHERE owner_id IN ('P007', 'P012', 'P014', 'P016', 'P021', 'P022', 'P024')\n  AND status = 'failed'\n  AND start_ts >= '2026-04-01T00:00:00Z'\n  AND start_ts < '2026-07-01T00:00:00Z'\nfailed_runs_q2_vision\n21\nrow_count: 1\nlineage: experiments__runs=21",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-03",
+     "text": "The Moth Document OCR project (VIS-MOTH) is owned by the Vision team, which comprises 7 employees in the HR directory [sql:a575e4dd4213].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:a575e4dd4213"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:a575e4dd4213]\nSQL: SELECT person_id, name, email, team, office FROM directory WHERE team = 'Vision'\nperson_id | name | email | team | office\nP007 | Umar Hollis | umar.hollis@halcyon.example | Vision | Boston\nP012 | Quentin Valdez | quentin.valdez@halcyon.example | Vision | Boston\nP014 | Emeka Jensen | emeka.jensen@halcyon.example | Vision | Boston\nP016 | Vera Whitfield | vera.whitfield@halcyon.example | Vision | Boston\nP021 | Zara Garrison | zara.garrison@halcyon.example | Vision | Boston\nP022 | Goran Eriksen | goran.eriksen@halcyon.example | Vision | Boston\nP024 | Idris Yamamoto | idris.yamamoto@halcyon.example | Vision | Boston\nrow_count: 7\nlineage: directory=7",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 2,
+   "n_cited_factual": 2,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-04",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "runs",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "There were **23** [sql:b17e0a8feab7] completed runs owned by the lead [sql:76cd13930cdc] of the Kite Video Segmentation [sec:wiki__project_index_md:0] project in Q2 2026.\n\n- The lead of the Kite Video Segmentation project (VIS-KITE) is Quentin Valdez [sec:wiki__project_index_md:0] [sec:wiki__teams__vision_md:3].\n- A query of the experiment database for runs with status 'completed' owned by Quentin Valdez between April 1 and June 30, 2026, returned 23 results [sql:b17e0a8feab7].",
+   "needs_judge": false,
+   "money": false,
+   "candidates": [
+    23.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "route": "complex",
+   "tool_calls": 22,
+   "steps": 26,
+   "tokens": 331202,
+   "cost_usd": 0.0,
+   "gpu_s": 74.80040791910142,
+   "latency_s": 60.388,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 2,
+    "revised": 1,
+    "removed": 0,
+    "unchecked": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-04",
+     "text": "There were **23** [sql:b17e0a8feab7] completed runs owned by the lead [sql:76cd13930cdc] of the Kite Video Segmentation [sec:wiki__project_index_md:0] project in Q2 2026.",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:b17e0a8feab7",
+      "sql:76cd13930cdc",
+      "sec:wiki__project_index_md:0"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:b17e0a8feab7]\nSQL: SELECT COUNT(*) AS completed_runs_q2\nFROM experiments__runs\nWHERE owner_id = 'P012'\n  AND status = 'completed'\n  AND start_ts >= '2026-04-01T00:00:00Z'\n  AND start_ts < '2026-07-01T00:00:00Z'\ncompleted_runs_q2\n23\nrow_count: 1\nlineage: experiments__runs=23\n\n[sql:76cd13930cdc]\nSQL: SELECT lead FROM project_index WHERE official_name = 'Kite Video Segmentation';\nlead\nQuentin Valdez\nrow_count: 1\nlineage: project_index=1\n\n[sec:wiki__project_index_md:0]\nwiki/project_index.md, section Project index\nOne row per project of the lab. Aliases are the names people use for a project in meetings and notes.\nCode | Official name | Aliases | Team | Lead\nSPC-WREN | Wren Speaker Diarization | the diarization work; the who-spoke-when project | Speech | Camille Okafor\nSPC-LARK | Lark Multilingual TTS | the text-to-speech project; the voice synthesis effort | Speech | Bastian Lindqvist\nSPC-ORCA | Orca Streaming ASR | the streaming speech project; real-time ASR; the live captioning model | Speech | Farah Jaramillo\nVIS-KITE | Kite Video Segmentation | the video segmentation project; the frame segmenter | Vision | Quentin Valdez\nVIS-FINCH | Finch Defect Inspection | the factory inspection model; the defect detector | Vision | Emeka Jensen\nVIS-MOTH | Moth Document OCR | the OCR project; the document reading model | Vision | Umar Hollis\nLNG-IBIS | Ibis Contract Summarizer | the legal summarization project; the contract summaries work | Language | Amara Carvalho\nLNG-PLOVER | Plover Code Review Bot | the code review assistant; the PR bot | Language | Wesley Haddad\nPLT-FALCON | Falcon Training Scheduler | the job scheduler; the cluster scheduler | Platform | Elena Kowalski\nPLT-OSPREY | Osprey Feature Store | the feature store; the shared embeddings cache | Platform | Dmitri Engel\nVIS-FALCONLS | Falcon Label Studio | the labelling tool; the annotation studio | Vision | Goran Eriksen\nLNG-ORCAPL | Orca Prompt Library | the prompt library; the shared prompt repo | Language | Hana Farrow",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-04",
+     "text": "The lead of the Kite Video Segmentation project (VIS-KITE) is Quentin Valdez [sec:wiki__project_index_md:0] [sec:wiki__teams__vision_md:3].",
+     "status": "verified",
+     "evidence_ids": [
+      "sec:wiki__project_index_md:0",
+      "sec:wiki__teams__vision_md:3"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sec:wiki__project_index_md:0]\nwiki/project_index.md, section Project index\nOne row per project of the lab. Aliases are the names people use for a project in meetings and notes.\nCode | Official name | Aliases | Team | Lead\nSPC-WREN | Wren Speaker Diarization | the diarization work; the who-spoke-when project | Speech | Camille Okafor\nSPC-LARK | Lark Multilingual TTS | the text-to-speech project; the voice synthesis effort | Speech | Bastian Lindqvist\nSPC-ORCA | Orca Streaming ASR | the streaming speech project; real-time ASR; the live captioning model | Speech | Farah Jaramillo\nVIS-KITE | Kite Video Segmentation | the video segmentation project; the frame segmenter | Vision | Quentin Valdez\nVIS-FINCH | Finch Defect Inspection | the factory inspection model; the defect detector | Vision | Emeka Jensen\nVIS-MOTH | Moth Document OCR | the OCR project; the document reading model | Vision | Umar Hollis\nLNG-IBIS | Ibis Contract Summarizer | the legal summarization project; the contract summaries work | Language | Amara Carvalho\nLNG-PLOVER | Plover Code Review Bot | the code review assistant; the PR bot | Language | Wesley Haddad\nPLT-FALCON | Falcon Training Scheduler | the job scheduler; the cluster scheduler | Platform | Elena Kowalski\nPLT-OSPREY | Osprey Feature Store | the feature store; the shared embeddings cache | Platform | Dmitri Engel\nVIS-FALCONLS | Falcon Label Studio | the labelling tool; the annotation studio | Vision | Goran Eriksen\nLNG-ORCAPL | Orca Prompt Library | the prompt library; the shared prompt repo | Language | Hana Farrow\n\n[sec:wiki__teams__vision_md:3]\nwiki/teams/vision.md, section Vision team > Projects\nCode | Project | Status | Lead | Start date\nVIS-KITE | Kite Video Segmentation | on hold | Quentin Valdez | 2025-05-20\nVIS-FINCH | Finch Defect Inspection | active | Emeka Jensen | 2025-03-19\nVIS-MOTH | Moth Document OCR | active | Umar Hollis | 2025-10-01\nVIS-FALCONLS | Falcon Label Studio | active | Goran Eriksen | 2026-02-05",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-04",
+     "text": "A query of the experiment database for runs with status 'completed' owned by Quentin Valdez between April 1 and June 30, 2026, returned 23 results [sql:b17e0a8feab7].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:b17e0a8feab7"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:b17e0a8feab7]\nSQL: SELECT COUNT(*) AS completed_runs_q2\nFROM experiments__runs\nWHERE owner_id = 'P012'\n  AND status = 'completed'\n  AND start_ts >= '2026-04-01T00:00:00Z'\n  AND start_ts < '2026-07-01T00:00:00Z'\ncompleted_runs_q2\n23\nrow_count: 1\nlineage: experiments__runs=23",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 3,
+   "n_cited_factual": 3,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-05",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "WER",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The run selected as the release checkpoint for the Lark Multilingual TTS project (SPC-LARK) at the Q2 2026 model review was R-00754, which reached a Word Error Rate (WER) of 4.55 % on the librispeech-test-clean dataset [sql:8e14b00afe9c] [sec:meetings__2026_06_18_model_review_docx:3] [sql:d715333fd199].",
+   "needs_judge": false,
+   "money": false,
+   "candidates": [
+    4.55
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "route": "complex",
+   "tool_calls": 21,
+   "steps": 27,
+   "tokens": 320631,
+   "cost_usd": 0.0,
+   "gpu_s": 84.15350279142149,
+   "latency_s": 79.795,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 1,
+    "removed": 0,
+    "unchecked": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-05",
+     "text": "The run selected as the release checkpoint for the Lark Multilingual TTS project (SPC-LARK) at the Q2 2026 model review was R-00754, which reached a Word Error Rate (WER) of 4.55 % on the librispeech-test-clean dataset [sql:8e14b00afe9c] [sec:meetings__2026_06_18_model_review_docx:3] [sql:d715333fd199].",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:8e14b00afe9c",
+      "sec:meetings__2026_06_18_model_review_docx:3",
+      "sql:d715333fd199"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:8e14b00afe9c]\nSQL: SELECT value FROM experiments__eval_results WHERE run_id = 'R-00754' AND benchmark = 'librispeech-test-clean' AND metric = 'WER'\nvalue\n4.55\nrow_count: 1\nlineage: experiments__eval_results=1\n\n[sec:meetings__2026_06_18_model_review_docx:3]\nmeetings/2026-06-18_model_review.docx, section Decisions\nRelease checkpoint for the text-to-speech project: the group selected run R-00754, evaluated on librispeech-test-clean (WER). The release is due by 2026-07-10.\nRelease checkpoint for the OCR project: the group selected run R-00745, evaluated on shelf-v3 (mAP). The release is due by 2026-07-13.\nRelease checkpoint for the diarization work: the group selected run R-00807, evaluated on callcenter-v2 (WER). The release is due by 2026-06-29.\nRelease checkpoint for the frame segmenter: the group selected run R-00439, evaluated on coco-val2017 (mAP). The release is due by 2026-07-17.\n\n[sql:d715333fd199]\nSQL: SELECT run_id, project_code FROM experiments__runs WHERE run_id = 'R-00754' UNION ALL SELECT run_id, project_code FROM experiments__runs_legacy_janfeb WHERE run_id = 'R-00754'\nrun_id | project_code\nR-00754 | SPC-LARK\nrow_count: 1\nlineage note: set operations (UNION/INTERSECT/EXCEPT) are not traced",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 1,
+   "n_cited_factual": 1,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-06",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "abstain",
+   "unit": null,
+   "format": null,
+   "difficulty": "hard",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: the EUR-to-USD exchange rate for December 2025 is not in the data. The only exchange rate source (`finance__fx_monthly_2026_csv`) covers January through October 2026 and contains no 2025 records.",
+   "needs_judge": false,
+   "gold_reason": "out_of_range",
+   "reason_match": false,
+   "method": "abstain",
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "route": "simple",
+   "tool_calls": 8,
+   "steps": 9,
+   "tokens": 60661,
+   "cost_usd": 0.0,
+   "gpu_s": 8.32069729291834,
+   "latency_s": 8.05,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 2
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": false,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-07",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "USD",
+   "format": null,
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The Speech team spent **$5,878.95** on conference registrations from January through March 2026 [sql:9d3988c466b6][sql:10748dba11f2][sql:ec4b10e4726c][calc:25fca7f792c1].\n\nBreakdown:\n- **Bastian Lindqvist** (Feb 4): $1,149.43 USD — MLSys Practitioners Meetup 2026 [sql:4855b7eadc4c]\n- **Yusuf Ivanova** (Feb 24): €1,040.01 → $1,112.60 USD — EuroSpeech Forum 2026 [sql:4855b7eadc4c] [calc:acee43e22884]\n- **Keiko Sandoval** (Mar 17): €1,430.70 → $1,495.22 USD — EuroSpeech Forum 2026 [sql:4855b7eadc4c] [calc:bac9f3a91449]\n- **Farah Jaramillo** (Mar 21): €1,428.74 → $1,493.18 USD — EuroSpeech Forum 2026 [sql:4855b7eadc4c] [calc:cddddbba5caa]\n- **Tessa Takahashi** (Mar 25): €601.39 → $628.51 USD — EuroSpeech Forum 2026 [sql:4855b7eadc4c] [calc:1f679cf88d8d]",
+   "needs_judge": true,
+   "money": true,
+   "candidates": [
+    5878.95
+   ],
+   "matched_in": "lead",
+   "ambiguous": true,
+   "method": "number_ambiguous_nojudge",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "route": "simple",
+   "tool_calls": 58,
+   "steps": 63,
+   "tokens": 713304,
+   "cost_usd": 0.0,
+   "gpu_s": 203.2665855018422,
+   "latency_s": 116.495,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 5,
+    "revised": 1,
+    "removed": 1,
+    "unchecked": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-07",
+     "text": "The Speech team spent **$5,878.95** on conference registrations from January through March 2026 [sql:9d3988c466b6][sql:10748dba11f2][sql:ec4b10e4726c][calc:25fca7f792c1].",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:9d3988c466b6",
+      "sql:10748dba11f2",
+      "sql:ec4b10e4726c",
+      "calc:25fca7f792c1"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:9d3988c466b6]\nSQL: SELECT person_id, name, team FROM directory WHERE team = 'Speech'\nperson_id | name | team\nP002 | Bastian Lindqvist | Speech\nP003 | Tessa Takahashi | Speech\nP009 | Farah Jaramillo | Speech\nP010 | Keiko Sandoval | Speech\nP017 | Yusuf Ivanova | Speech\nP025 | Gideon Underwood | Speech\nP026 | Camille Okafor | Speech\nrow_count: 7\nlineage: directory=7\n\n[sql:10748dba11f2]\nSQL: SELECT person_id, date, category, amount, currency, description FROM expenses_2026 WHERE person_id IN ('P002', 'P003', 'P009', 'P010', 'P017', 'P025', 'P026') AND category = 'conference' AND date >= '2026-01-01' AND date <= '2026-03-31'\nperson_id | date | category | amount | currency | description\nP002 | 2026-02-04 | conference | 1149.43 | USD | Registration - MLSys Practitioners Meetup 2026\nP017 | 2026-02-24 | conference | 1040.01 | EUR | Registration - EuroSpeech Forum 2026\nP010 | 2026-03-17 | conference | 1430.7 | EUR | Registration - EuroSpeech Forum 2026\nP009 | 2026-03-21 | conference | 1428.74 | EUR | Registration - EuroSpeech Forum 2026\nP003 | 2026-03-25 | conference | 601.39 | EUR | Registration - EuroSpeech Forum 2026\nrow_count: 5\nlineage: expenses_2026=5\n\n[sql:ec4b10e4726c]\nSQL: SELECT month, currency, usd_per_unit FROM fx_monthly_2026 WHERE month IN ('2026-02', '2026-03') AND currency = 'EUR'\nmonth | currency | usd_per_unit\n2026-02 | EUR | 1.0698\n2026-03 | EUR | 1.0451\nrow_count: 2\nlineage: fx_monthly_2026=2\n\n[calc:25fca7f792c1]\n1149.43 + 1040.01 * 1.0698 + 1430.7 * 1.0451 + 1428.74 * 1.0451 + 601.39 * 1.0451 = 5878.946131",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-07",
+     "text": "**Bastian Lindqvist** (Feb 4): $1,149.43 USD — MLSys Practitioners Meetup 2026 [sql:4855b7eadc4c]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:4855b7eadc4c"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:4855b7eadc4c]\nSQL: SELECT d.person_id, d.name, e.date, e.category, e.amount, e.currency, e.description\nFROM directory d\nJOIN expenses_2026 e ON d.person_id = e.person_id\nWHERE d.team = 'Speech'\n  AND e.category = 'conference'\n  AND e.date >= '2026-01-01'\n  AND e.date <= '2026-03-31'\nORDER BY e.date\nperson_id | name | date | category | amount | currency | description\nP002 | Bastian Lindqvist | 2026-02-04 | conference | 1149.43 | USD | Registration - MLSys Practitioners Meetup 2026\nP017 | Yusuf Ivanova | 2026-02-24 | conference | 1040.01 | EUR | Registration - EuroSpeech Forum 2026\nP010 | Keiko Sandoval | 2026-03-17 | conference | 1430.7 | EUR | Registration - EuroSpeech Forum 2026\nP009 | Farah Jaramillo | 2026-03-21 | conference | 1428.74 | EUR | Registration - EuroSpeech Forum 2026\nP003 | Tessa Takahashi | 2026-03-25 | conference | 601.39 | EUR | Registration - EuroSpeech Forum 2026\nrow_count: 5\nlineage: directory=5, expenses_2026=5",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-07",
+     "text": "**Yusuf Ivanova** (Feb 24): €1,040.01 → $1,112.60 USD — EuroSpeech Forum 2026 [sql:4855b7eadc4c] [calc:acee43e22884]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:4855b7eadc4c",
+      "calc:acee43e22884"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:4855b7eadc4c]\nSQL: SELECT d.person_id, d.name, e.date, e.category, e.amount, e.currency, e.description\nFROM directory d\nJOIN expenses_2026 e ON d.person_id = e.person_id\nWHERE d.team = 'Speech'\n  AND e.category = 'conference'\n  AND e.date >= '2026-01-01'\n  AND e.date <= '2026-03-31'\nORDER BY e.date\nperson_id | name | date | category | amount | currency | description\nP002 | Bastian Lindqvist | 2026-02-04 | conference | 1149.43 | USD | Registration - MLSys Practitioners Meetup 2026\nP017 | Yusuf Ivanova | 2026-02-24 | conference | 1040.01 | EUR | Registration - EuroSpeech Forum 2026\nP010 | Keiko Sandoval | 2026-03-17 | conference | 1430.7 | EUR | Registration - EuroSpeech Forum 2026\nP009 | Farah Jaramillo | 2026-03-21 | conference | 1428.74 | EUR | Registration - EuroSpeech Forum 2026\nP003 | Tessa Takahashi | 2026-03-25 | conference | 601.39 | EUR | Registration - EuroSpeech Forum 2026\nrow_count: 5\nlineage: directory=5, expenses_2026=5\n\n[calc:acee43e22884]\n1040.01 * 1.0698 = 1112.602698",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-07",
+     "text": "**Keiko Sandoval** (Mar 17): €1,430.70 → $1,495.22 USD — EuroSpeech Forum 2026 [sql:4855b7eadc4c] [calc:bac9f3a91449]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:4855b7eadc4c",
+      "calc:bac9f3a91449"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:4855b7eadc4c]\nSQL: SELECT d.person_id, d.name, e.date, e.category, e.amount, e.currency, e.description\nFROM directory d\nJOIN expenses_2026 e ON d.person_id = e.person_id\nWHERE d.team = 'Speech'\n  AND e.category = 'conference'\n  AND e.date >= '2026-01-01'\n  AND e.date <= '2026-03-31'\nORDER BY e.date\nperson_id | name | date | category | amount | currency | description\nP002 | Bastian Lindqvist | 2026-02-04 | conference | 1149.43 | USD | Registration - MLSys Practitioners Meetup 2026\nP017 | Yusuf Ivanova | 2026-02-24 | conference | 1040.01 | EUR | Registration - EuroSpeech Forum 2026\nP010 | Keiko Sandoval | 2026-03-17 | conference | 1430.7 | EUR | Registration - EuroSpeech Forum 2026\nP009 | Farah Jaramillo | 2026-03-21 | conference | 1428.74 | EUR | Registration - EuroSpeech Forum 2026\nP003 | Tessa Takahashi | 2026-03-25 | conference | 601.39 | EUR | Registration - EuroSpeech Forum 2026\nrow_count: 5\nlineage: directory=5, expenses_2026=5\n\n[calc:bac9f3a91449]\n1430.7 * 1.0451 = 1495.22457",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-07",
+     "text": "**Farah Jaramillo** (Mar 21): €1,428.74 → $1,493.18 USD — EuroSpeech Forum 2026 [sql:4855b7eadc4c] [calc:cddddbba5caa]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:4855b7eadc4c",
+      "calc:cddddbba5caa"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:4855b7eadc4c]\nSQL: SELECT d.person_id, d.name, e.date, e.category, e.amount, e.currency, e.description\nFROM directory d\nJOIN expenses_2026 e ON d.person_id = e.person_id\nWHERE d.team = 'Speech'\n  AND e.category = 'conference'\n  AND e.date >= '2026-01-01'\n  AND e.date <= '2026-03-31'\nORDER BY e.date\nperson_id | name | date | category | amount | currency | description\nP002 | Bastian Lindqvist | 2026-02-04 | conference | 1149.43 | USD | Registration - MLSys Practitioners Meetup 2026\nP017 | Yusuf Ivanova | 2026-02-24 | conference | 1040.01 | EUR | Registration - EuroSpeech Forum 2026\nP010 | Keiko Sandoval | 2026-03-17 | conference | 1430.7 | EUR | Registration - EuroSpeech Forum 2026\nP009 | Farah Jaramillo | 2026-03-21 | conference | 1428.74 | EUR | Registration - EuroSpeech Forum 2026\nP003 | Tessa Takahashi | 2026-03-25 | conference | 601.39 | EUR | Registration - EuroSpeech Forum 2026\nrow_count: 5\nlineage: directory=5, expenses_2026=5\n\n[calc:cddddbba5caa]\n1428.74 * 1.0451 = 1493.176174",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-07",
+     "text": "**Tessa Takahashi** (Mar 25): €601.39 → $628.51 USD — EuroSpeech Forum 2026 [sql:4855b7eadc4c] [calc:1f679cf88d8d]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:4855b7eadc4c",
+      "calc:1f679cf88d8d"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:4855b7eadc4c]\nSQL: SELECT d.person_id, d.name, e.date, e.category, e.amount, e.currency, e.description\nFROM directory d\nJOIN expenses_2026 e ON d.person_id = e.person_id\nWHERE d.team = 'Speech'\n  AND e.category = 'conference'\n  AND e.date >= '2026-01-01'\n  AND e.date <= '2026-03-31'\nORDER BY e.date\nperson_id | name | date | category | amount | currency | description\nP002 | Bastian Lindqvist | 2026-02-04 | conference | 1149.43 | USD | Registration - MLSys Practitioners Meetup 2026\nP017 | Yusuf Ivanova | 2026-02-24 | conference | 1040.01 | EUR | Registration - EuroSpeech Forum 2026\nP010 | Keiko Sandoval | 2026-03-17 | conference | 1430.7 | EUR | Registration - EuroSpeech Forum 2026\nP009 | Farah Jaramillo | 2026-03-21 | conference | 1428.74 | EUR | Registration - EuroSpeech Forum 2026\nP003 | Tessa Takahashi | 2026-03-25 | conference | 601.39 | EUR | Registration - EuroSpeech Forum 2026\nrow_count: 5\nlineage: directory=5, expenses_2026=5\n\n[calc:1f679cf88d8d]\n601.39 * 1.0451 = 628.512689",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 6,
+   "n_cited_factual": 6,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-08",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "list",
+   "unit": null,
+   "format": null,
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The conference registrations that exceeded the USD 1,000.00 registration cap in force during February and March 2026 are **EXP-0027, EXP-0052, EXP-0056, EXP-0084, and EXP-0106** [sql:184c2de39845][sql:5d673c68a2bf][calc:acee43e22884][calc:560c68754463][calc:bac9f3a91449][calc:cddddbba5caa][page:policies__travel_policy_pdf:1].\n\n**Supporting details:**\n* The travel policy establishes a strict USD 1,000.00 cap for conference registrations [page:policies__travel_policy_pdf:1].\n* Five expenses surpassed this limit during the two-month period:\n  * **EXP-0027**: $1,149.43 USD [sql:22e62dcda8a0]\n  * **EXP-0052**: 1,040.01 EUR (~$1,112.60 USD) [sql:22e62dcda8a0] [calc:acee43e22884]\n  * **EXP-0056**: 1,003.10 EUR (~$1,073.12 USD) [sql:22e62dcda8a0] [calc:560c68754463]\n  * **EXP-0084**: 1,430.70 EUR (~$1,495.22 USD) [sql:22e62dcda8a0] [calc:bac9f3a91449]\n  * **EXP-0106**: 1,428.74 EUR (~$1,493.18 USD) [sql:22e62dcda8a0] [calc:cddddbba5caa]\n* Three conference expenses (EXP-0042, EXP-0050, and EXP-0109) had amounts of 747.85 USD, 737.54 USD, and 601.39 EUR, respectively. [sql:22e62dcda8a0] [calc:1f679cf88d8d]",
+   "needs_judge": false,
+   "recall": 1.0,
+   "precision": 0.625,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "list_set",
+   "route": "complex",
+   "tool_calls": 83,
+   "steps": 91,
+   "tokens": 971883,
+   "cost_usd": 0.0,
+   "gpu_s": 699.456621754216,
+   "latency_s": 548.932,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 6,
+    "revised": 2,
+    "removed": 0,
+    "unchecked": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-08",
+     "text": "The conference registrations that exceeded the USD 1,000.00 registration cap in force during February and March 2026 are **EXP-0027, EXP-0052, EXP-0056, EXP-0084, and EXP-0106** [sql:184c2de39845][sql:5d673c68a2bf][calc:acee43e22884][calc:560c68754463][calc:bac9f3a91449][calc:cddddbba5caa][page:policies__travel_policy_pdf:1].",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:184c2de39845",
+      "sql:5d673c68a2bf",
+      "calc:acee43e22884",
+      "calc:560c68754463",
+      "calc:bac9f3a91449",
+      "calc:cddddbba5caa",
+      "page:policies__travel_policy_pdf:1"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:184c2de39845]\nSQL: SELECT expense_id, date, category, amount, currency, description\nFROM expenses_2026\nWHERE category = 'conference'\n  AND date >= '2026-02-01'\n  AND date <= '2026-03-31'\nORDER BY expense_id\nexpense_id | date | category | amount | currency | description\nEXP-0027 | 2026-02-04 | conference | 1149.43 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0042 | 2026-02-21 | conference | 747.85 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0050 | 2026-02-23 | conference | 737.54 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0052 | 2026-02-24 | conference | 1040.01 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0056 | 2026-02-27 | conference | 1003.1 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0084 | 2026-03-17 | conference | 1430.7 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0106 | 2026-03-21 | conference | 1428.74 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0109 | 2026-03-25 | conference | 601.39 | EUR | Registration - EuroSpeech Forum 2026\nrow_count: 8\nlineage: expenses_2026=8\n\n[sql:5d673c68a2bf]\nSQL: SELECT month, currency, usd_per_unit FROM fx_monthly_2026 WHERE month IN ('2026-02', '2026-03') AND currency IN ('EUR', 'GBP')\nmonth | currency | usd_per_unit\n2026-02 | EUR | 1.0698\n2026-02 | GBP | 1.2377\n2026-03 | EUR | 1.0451\n2026-03 | GBP | 1.2525\nrow_count: 4\nlineage: fx_monthly_2026=4\n\n[calc:acee43e22884]\n1040.01 * 1.0698 = 1112.602698\n\n[calc:560c68754463]\n1003.1 * 1.0698 = 1073.11638\n\n[calc:bac9f3a91449]\n1430.7 * 1.0451 = 1495.22457\n\n[calc:cddddbba5caa]\n1428.74 * 1.0451 = 1493.176174\n\n[page:policies__travel_policy_pdf:1]\npolicies/travel_policy.pdf, page 1\nTravel and Expense Policy\nHalcyon Applied AI Lab - owned by the Finance team\nEffective date: 2026-01-01\nPurpose\nThis policy is effective from 2026-01-01.\nThe policy sets the limits for travel and conference expenses of everyone at the lab and explains how\nclaims are checked.\nLimits\nPer diem (meals and incidentals): up to USD 85.00 per day.\nConference registration: up to USD 1000.00 per event.\nWhich policy applies\nThe policy that applies to an expense is the one in force on the expense date (the date of the expense\nline), not the date of the event or of the registration: it is the edition with the latest effective date on or\nbefore the expense date.\nCaps are in USD. Amounts in EUR or GBP are converted to USD at the rate for the month of the\nexpense date in finance/fx_monthly_2026.csv before they are compared with a cap.\nEach per-diem line ('Per diem - <city>' in the expense file) covers one day and each registration line\n('Registration - <event>') covers one event; a line above its cap exceeds the policy.\nBooking and claims\nBook travel through the lab's travel desk as early as possible, and choose the most economical option\nthat fits the purpose of the trip.\nAirfare is booked in economy class. Hotels should be close to the venue and booked at a standard\nbusiness rate; receipts are required for every hotel stay.\nLocal transport is reimbursed for public transport and taxis between the hotel, the venue and the airport.\nClaims are filed in the expense system with the date of the expense, the amount in the currency paid\nand a short description; the finance team exports them to the expense file every month.\nHalcyon Applied AI Lab - Travel and Expense Policy\nPage 1\nExpense type | Limit (USD) | Notes\nPer diem (meals and incidentals) | 85.00 | per day\nConference registration | 1000.00 | per event\nAirfare | - | economy class\nHotel | - | standard business rate, receipts required\nLocal transport | - | public transport or taxi",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-08",
+     "text": "The travel policy establishes a strict USD 1,000.00 cap for conference registrations [page:policies__travel_policy_pdf:1].",
+     "status": "verified",
+     "evidence_ids": [
+      "page:policies__travel_policy_pdf:1"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[page:policies__travel_policy_pdf:1]\npolicies/travel_policy.pdf, page 1\nTravel and Expense Policy\nHalcyon Applied AI Lab - owned by the Finance team\nEffective date: 2026-01-01\nPurpose\nThis policy is effective from 2026-01-01.\nThe policy sets the limits for travel and conference expenses of everyone at the lab and explains how\nclaims are checked.\nLimits\nPer diem (meals and incidentals): up to USD 85.00 per day.\nConference registration: up to USD 1000.00 per event.\nWhich policy applies\nThe policy that applies to an expense is the one in force on the expense date (the date of the expense\nline), not the date of the event or of the registration: it is the edition with the latest effective date on or\nbefore the expense date.\nCaps are in USD. Amounts in EUR or GBP are converted to USD at the rate for the month of the\nexpense date in finance/fx_monthly_2026.csv before they are compared with a cap.\nEach per-diem line ('Per diem - <city>' in the expense file) covers one day and each registration line\n('Registration - <event>') covers one event; a line above its cap exceeds the policy.\nBooking and claims\nBook travel through the lab's travel desk as early as possible, and choose the most economical option\nthat fits the purpose of the trip.\nAirfare is booked in economy class. Hotels should be close to the venue and booked at a standard\nbusiness rate; receipts are required for every hotel stay.\nLocal transport is reimbursed for public transport and taxis between the hotel, the venue and the airport.\nClaims are filed in the expense system with the date of the expense, the amount in the currency paid\nand a short description; the finance team exports them to the expense file every month.\nHalcyon Applied AI Lab - Travel and Expense Policy\nPage 1\nExpense type | Limit (USD) | Notes\nPer diem (meals and incidentals) | 85.00 | per day\nConference registration | 1000.00 | per event\nAirfare | - | economy class\nHotel | - | standard business rate, receipts required\nLocal transport | - | public transport or taxi",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-08",
+     "text": "**EXP-0027**: $1,149.43 USD [sql:22e62dcda8a0]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:22e62dcda8a0"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:22e62dcda8a0]\nSQL: SELECT expense_id, person_id, date, category, amount, currency, description FROM expenses_2026 WHERE category = 'conference' AND date >= '2026-02-01' AND date <= '2026-03-31' ORDER BY date\nexpense_id | person_id | date | category | amount | currency | description\nEXP-0027 | P002 | 2026-02-04 | conference | 1149.43 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0042 | P014 | 2026-02-21 | conference | 747.85 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0050 | P018 | 2026-02-23 | conference | 737.54 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0052 | P017 | 2026-02-24 | conference | 1040.01 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0056 | P011 | 2026-02-27 | conference | 1003.1 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0084 | P010 | 2026-03-17 | conference | 1430.7 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0106 | P009 | 2026-03-21 | conference | 1428.74 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0109 | P003 | 2026-03-25 | conference | 601.39 | EUR | Registration - EuroSpeech Forum 2026\nrow_count: 8\nlineage: expenses_2026=8",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-08",
+     "text": "**EXP-0052**: 1,040.01 EUR (~$1,112.60 USD) [sql:22e62dcda8a0] [calc:acee43e22884]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:22e62dcda8a0",
+      "calc:acee43e22884"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:22e62dcda8a0]\nSQL: SELECT expense_id, person_id, date, category, amount, currency, description FROM expenses_2026 WHERE category = 'conference' AND date >= '2026-02-01' AND date <= '2026-03-31' ORDER BY date\nexpense_id | person_id | date | category | amount | currency | description\nEXP-0027 | P002 | 2026-02-04 | conference | 1149.43 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0042 | P014 | 2026-02-21 | conference | 747.85 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0050 | P018 | 2026-02-23 | conference | 737.54 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0052 | P017 | 2026-02-24 | conference | 1040.01 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0056 | P011 | 2026-02-27 | conference | 1003.1 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0084 | P010 | 2026-03-17 | conference | 1430.7 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0106 | P009 | 2026-03-21 | conference | 1428.74 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0109 | P003 | 2026-03-25 | conference | 601.39 | EUR | Registration - EuroSpeech Forum 2026\nrow_count: 8\nlineage: expenses_2026=8\n\n[calc:acee43e22884]\n1040.01 * 1.0698 = 1112.602698",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-08",
+     "text": "**EXP-0056**: 1,003.10 EUR (~$1,073.12 USD) [sql:22e62dcda8a0] [calc:560c68754463]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:22e62dcda8a0",
+      "calc:560c68754463"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:22e62dcda8a0]\nSQL: SELECT expense_id, person_id, date, category, amount, currency, description FROM expenses_2026 WHERE category = 'conference' AND date >= '2026-02-01' AND date <= '2026-03-31' ORDER BY date\nexpense_id | person_id | date | category | amount | currency | description\nEXP-0027 | P002 | 2026-02-04 | conference | 1149.43 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0042 | P014 | 2026-02-21 | conference | 747.85 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0050 | P018 | 2026-02-23 | conference | 737.54 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0052 | P017 | 2026-02-24 | conference | 1040.01 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0056 | P011 | 2026-02-27 | conference | 1003.1 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0084 | P010 | 2026-03-17 | conference | 1430.7 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0106 | P009 | 2026-03-21 | conference | 1428.74 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0109 | P003 | 2026-03-25 | conference | 601.39 | EUR | Registration - EuroSpeech Forum 2026\nrow_count: 8\nlineage: expenses_2026=8\n\n[calc:560c68754463]\n1003.1 * 1.0698 = 1073.11638",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-08",
+     "text": "**EXP-0084**: 1,430.70 EUR (~$1,495.22 USD) [sql:22e62dcda8a0] [calc:bac9f3a91449]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:22e62dcda8a0",
+      "calc:bac9f3a91449"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:22e62dcda8a0]\nSQL: SELECT expense_id, person_id, date, category, amount, currency, description FROM expenses_2026 WHERE category = 'conference' AND date >= '2026-02-01' AND date <= '2026-03-31' ORDER BY date\nexpense_id | person_id | date | category | amount | currency | description\nEXP-0027 | P002 | 2026-02-04 | conference | 1149.43 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0042 | P014 | 2026-02-21 | conference | 747.85 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0050 | P018 | 2026-02-23 | conference | 737.54 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0052 | P017 | 2026-02-24 | conference | 1040.01 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0056 | P011 | 2026-02-27 | conference | 1003.1 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0084 | P010 | 2026-03-17 | conference | 1430.7 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0106 | P009 | 2026-03-21 | conference | 1428.74 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0109 | P003 | 2026-03-25 | conference | 601.39 | EUR | Registration - EuroSpeech Forum 2026\nrow_count: 8\nlineage: expenses_2026=8\n\n[calc:bac9f3a91449]\n1430.7 * 1.0451 = 1495.22457",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-08",
+     "text": "**EXP-0106**: 1,428.74 EUR (~$1,493.18 USD) [sql:22e62dcda8a0] [calc:cddddbba5caa]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:22e62dcda8a0",
+      "calc:cddddbba5caa"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:22e62dcda8a0]\nSQL: SELECT expense_id, person_id, date, category, amount, currency, description FROM expenses_2026 WHERE category = 'conference' AND date >= '2026-02-01' AND date <= '2026-03-31' ORDER BY date\nexpense_id | person_id | date | category | amount | currency | description\nEXP-0027 | P002 | 2026-02-04 | conference | 1149.43 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0042 | P014 | 2026-02-21 | conference | 747.85 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0050 | P018 | 2026-02-23 | conference | 737.54 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0052 | P017 | 2026-02-24 | conference | 1040.01 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0056 | P011 | 2026-02-27 | conference | 1003.1 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0084 | P010 | 2026-03-17 | conference | 1430.7 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0106 | P009 | 2026-03-21 | conference | 1428.74 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0109 | P003 | 2026-03-25 | conference | 601.39 | EUR | Registration - EuroSpeech Forum 2026\nrow_count: 8\nlineage: expenses_2026=8\n\n[calc:cddddbba5caa]\n1428.74 * 1.0451 = 1493.176174",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-08",
+     "text": "Three conference expenses (EXP-0042, EXP-0050, and EXP-0109) had amounts of 747.85 USD, 737.54 USD, and 601.39 EUR, respectively. [sql:22e62dcda8a0] [calc:1f679cf88d8d]",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:22e62dcda8a0",
+      "calc:1f679cf88d8d"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:22e62dcda8a0]\nSQL: SELECT expense_id, person_id, date, category, amount, currency, description FROM expenses_2026 WHERE category = 'conference' AND date >= '2026-02-01' AND date <= '2026-03-31' ORDER BY date\nexpense_id | person_id | date | category | amount | currency | description\nEXP-0027 | P002 | 2026-02-04 | conference | 1149.43 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0042 | P014 | 2026-02-21 | conference | 747.85 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0050 | P018 | 2026-02-23 | conference | 737.54 | USD | Registration - MLSys Practitioners Meetup 2026\nEXP-0052 | P017 | 2026-02-24 | conference | 1040.01 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0056 | P011 | 2026-02-27 | conference | 1003.1 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0084 | P010 | 2026-03-17 | conference | 1430.7 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0106 | P009 | 2026-03-21 | conference | 1428.74 | EUR | Registration - EuroSpeech Forum 2026\nEXP-0109 | P003 | 2026-03-25 | conference | 601.39 | EUR | Registration - EuroSpeech Forum 2026\nrow_count: 8\nlineage: expenses_2026=8\n\n[calc:1f679cf88d8d]\n601.39 * 1.0451 = 628.512689",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 8,
+   "n_cited_factual": 8,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-09",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "USD",
+   "format": null,
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The Vision team's June GPU spend in the chart ($7,242) exceeds the figure in its Q2 report ($6,900) by **$342** [sql:7d893b912f56] [sql:27b419aa7554] [calc:ddf89d4e76a1].",
+   "needs_judge": true,
+   "money": true,
+   "candidates": [
+    -7242.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": true,
+   "method": "number_ambiguous_nojudge",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "route": "simple",
+   "tool_calls": 11,
+   "steps": 14,
+   "tokens": 100993,
+   "cost_usd": 0.0,
+   "gpu_s": 14.93639937415719,
+   "latency_s": 15.008,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 1,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-09",
+     "text": "The Vision team's June GPU spend in the chart ($7,242) exceeds the figure in its Q2 report ($6,900) by **$342** [sql:7d893b912f56] [sql:27b419aa7554] [calc:ddf89d4e76a1].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:7d893b912f56",
+      "sql:27b419aa7554",
+      "calc:ddf89d4e76a1"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:7d893b912f56]\nSQL: SELECT vision FROM monthly_gpu_spend_by_team WHERE month = 'June'\nvision\n7242\nrow_count: 1\nlineage: monthly_gpu_spend_by_team=1\n\n[sql:27b419aa7554]\nSQL: SELECT gpu_spend FROM reports__t_2026_q2_vision_report WHERE month = 'June 2026'\ngpu_spend\n6900\nrow_count: 1\nlineage: reports__t_2026_q2_vision_report=1\n\n[calc:ddf89d4e76a1]\n7242 - 6900 = 342",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 1,
+   "n_cited_factual": 1,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-10",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "abstain",
+   "unit": null,
+   "format": null,
+   "difficulty": "hard",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data. The last recorded experiment run for the Vision team occurred on October 30, 2026 [sql:5c9ced308da0], making the two-month period in question November and December 2026. However, the available data sources—including the monthly GPU spend table [sql:d601382dba72] and the 2026 expense records [source:finance__expenses_2026_csv]—only cover data up to October 31, 2026.",
+   "needs_judge": false,
+   "gold_reason": "out_of_range",
+   "reason_match": false,
+   "method": "abstain",
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "route": "complex",
+   "tool_calls": 7,
+   "steps": 9,
+   "tokens": 131260,
+   "cost_usd": 0.0,
+   "gpu_s": 29.828736959258094,
+   "latency_s": 29.901,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 3
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-11",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "runs",
+   "format": null,
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "In Q2 2026, **2** recorded runs exceeded the 512 GPU-hour sign-off threshold under the compute policy but proceeded without an approval id [sql:932826a00bf6].",
+   "needs_judge": true,
+   "money": false,
+   "candidates": [
+    2026.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": true,
+   "method": "number_ambiguous_nojudge",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "route": "complex",
+   "tool_calls": 14,
+   "steps": 22,
+   "tokens": 479543,
+   "cost_usd": 0.0,
+   "gpu_s": 1324.1531960386783,
+   "latency_s": 1318.627,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 1,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-11",
+     "text": "In Q2 2026, **2** recorded runs exceeded the 512 GPU-hour sign-off threshold under the compute policy but proceeded without an approval id [sql:932826a00bf6].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:932826a00bf6"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:932826a00bf6]\nSQL: SELECT COUNT(*) AS count\nFROM experiments__runs\nWHERE start_ts >= '2026-04-01T00:00:00Z'\n  AND start_ts < '2026-07-01T00:00:00Z'\n  AND gpu_hours > 512\n  AND approval_id IS NULL\n  AND retracted = 0\ncount\n2\nrow_count: 1\nlineage: experiments__runs=2",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 1,
+   "n_cited_factual": 1,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-12",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "abstain",
+   "unit": null,
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "Based on the provided findings, there is no project explicitly named \"Orca Data Pipeline\" in the authoritative project index [chunk:wiki__project_index_md:c1]. However, calculating the cost for the two projects containing \"Orca\" (**SPC-ORCA** and **LNG-ORCAPL**) that started in Q2 2026 yields a total GPU cost of **$6,290.17 USD** [chunk:wiki__project_index_md:c1] [calc:ffc62d50d33b].\n\n**Cost Breakdown (Q2 2026 Completed Runs):**\n- **Total Runs:** 46 runs totaling 2,677.70 GPU hours [sql:59c11aceade1]\n- **H100:** 1,516.2 hrs × $2.69/hr = $4,078.58 [sql:0ec2e1ac29ab] [sql:bebe032f6de3]\n- **H200:** 72.40 hrs × $3.59/hr = $260.02 [sql:0ec2e1ac29ab] [sql:bebe032f6de3]\n- **L40S:** 35.6 hrs × $1.09/hr = $38.80 [sql:0ec2e1ac29ab] [sql:bebe032f6de3]\n\n**Notes:**\n- The hourly rates used are the January 2026 rates, which remained constant through Q2 2026 (April–June) with no changes until August 1, 2026 [sql:bebe032f6de3] [sql:9ec2203d665e].\n- If \"Orca Data Pipeline\" refers to a different, undocumented alias, its specific cost cannot be determined from the available sources.",
+   "needs_judge": false,
+   "gold_reason": "not_in_data",
+   "reason_match": null,
+   "method": "abstain",
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "route": "complex",
+   "tool_calls": 115,
+   "steps": 135,
+   "tokens": 1760196,
+   "cost_usd": 0.0,
+   "gpu_s": 540.3938952530734,
+   "latency_s": 327.161,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 3,
+    "revised": 4,
+    "removed": 1,
+    "unchecked": 1
+   },
+   "cited": [
+    {
+     "qid": "dev-12",
+     "text": "Based on the provided findings, there is no project explicitly named \"Orca Data Pipeline\" in the authoritative project index [chunk:wiki__project_index_md:c1].",
+     "status": "revised",
+     "evidence_ids": [
+      "chunk:wiki__project_index_md:c1"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:wiki__project_index_md:c1]\nwiki/project_index.md, section Project index\nCode | Official name | Aliases | Team | Lead\nSPC-WREN | Wren Speaker Diarization | the diarization work; the who-spoke-when project | Speech | Camille Okafor\nSPC-LARK | Lark Multilingual TTS | the text-to-speech project; the voice synthesis effort | Speech | Bastian Lindqvist\nSPC-ORCA | Orca Streaming ASR | the streaming speech project; real-time ASR; the live captioning model | Speech | Farah Jaramillo\nVIS-KITE | Kite Video Segmentation | the video segmentation project; the frame segmenter | Vision | Quentin Valdez\nVIS-FINCH | Finch Defect Inspection | the factory inspection model; the defect detector | Vision | Emeka Jensen\nVIS-MOTH | Moth Document OCR | the OCR project; the document reading model | Vision | Umar Hollis\nLNG-IBIS | Ibis Contract Summarizer | the legal summarization project; the contract summaries work | Language | Amara Carvalho\nLNG-PLOVER | Plover Code Review Bot | the code review assistant; the PR bot | Language | Wesley Haddad\nPLT-FALCON | Falcon Training Scheduler | the job scheduler; the cluster scheduler | Platform | Elena Kowalski\nPLT-OSPREY | Osprey Feature Store | the feature store; the shared embeddings cache | Platform | Dmitri Engel\nVIS-FALCONLS | Falcon Label Studio | the labelling tool; the annotation studio | Vision | Goran Eriksen\nLNG-ORCAPL | Orca Prompt Library | the prompt library; the shared prompt repo | Language | Hana Farrow",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-12",
+     "text": "However, calculating the cost for the two projects containing \"Orca\" (**SPC-ORCA** and **LNG-ORCAPL**) that started in Q2 2026 yields a total GPU cost of **$6,290.17 USD** [chunk:wiki__project_index_md:c1] [calc:ffc62d50d33b].",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:wiki__project_index_md:c1",
+      "calc:ffc62d50d33b"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:wiki__project_index_md:c1]\nwiki/project_index.md, section Project index\nCode | Official name | Aliases | Team | Lead\nSPC-WREN | Wren Speaker Diarization | the diarization work; the who-spoke-when project | Speech | Camille Okafor\nSPC-LARK | Lark Multilingual TTS | the text-to-speech project; the voice synthesis effort | Speech | Bastian Lindqvist\nSPC-ORCA | Orca Streaming ASR | the streaming speech project; real-time ASR; the live captioning model | Speech | Farah Jaramillo\nVIS-KITE | Kite Video Segmentation | the video segmentation project; the frame segmenter | Vision | Quentin Valdez\nVIS-FINCH | Finch Defect Inspection | the factory inspection model; the defect detector | Vision | Emeka Jensen\nVIS-MOTH | Moth Document OCR | the OCR project; the document reading model | Vision | Umar Hollis\nLNG-IBIS | Ibis Contract Summarizer | the legal summarization project; the contract summaries work | Language | Amara Carvalho\nLNG-PLOVER | Plover Code Review Bot | the code review assistant; the PR bot | Language | Wesley Haddad\nPLT-FALCON | Falcon Training Scheduler | the job scheduler; the cluster scheduler | Platform | Elena Kowalski\nPLT-OSPREY | Osprey Feature Store | the feature store; the shared embeddings cache | Platform | Dmitri Engel\nVIS-FALCONLS | Falcon Label Studio | the labelling tool; the annotation studio | Vision | Goran Eriksen\nLNG-ORCAPL | Orca Prompt Library | the prompt library; the shared prompt repo | Language | Hana Farrow\n\n[calc:ffc62d50d33b]\n(354.75 * 1.99) + (1535.75 * 2.69) + (238.00 * 3.59) + (549.20 * 1.09) = 6290.1680",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-12",
+     "text": "**Total Runs:** 46 runs totaling 2,677.70 GPU hours [sql:59c11aceade1]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:59c11aceade1"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:59c11aceade1]\nSQL: SELECT project_code, COUNT(*) AS run_count, SUM(gpu_hours) AS total_gpu_hours\nFROM experiments__runs\nWHERE project_code LIKE '%ORCA%'\n  AND status = 'completed'\n  AND start_ts >= '2026-04-01T00:00:00Z'\n  AND start_ts < '2026-07-01T00:00:00Z'\nGROUP BY project_code\nproject_code | run_count | total_gpu_hours\nLNG-ORCAPL | 10 | 264.75\nSPC-ORCA | 36 | 2412.95\nrow_count: 2\nlineage: experiments__runs=46",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-12",
+     "text": "**H100:** 1,516.2 hrs × $2.69/hr = $4,078.58 [sql:0ec2e1ac29ab] [sql:bebe032f6de3]",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:0ec2e1ac29ab",
+      "sql:bebe032f6de3"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:0ec2e1ac29ab]\nSQL: SELECT project_code, gpu_type, COUNT(*) AS run_count, SUM(gpu_hours) AS total_gpu_hours\nFROM experiments__runs\nWHERE project_code LIKE '%ORCA%'\n  AND status = 'completed'\n  AND start_ts >= '2026-04-01T00:00:00Z'\n  AND start_ts < '2026-07-01T00:00:00Z'\nGROUP BY project_code, gpu_type\nORDER BY project_code, gpu_type\nproject_code | gpu_type | run_count | total_gpu_hours\nLNG-ORCAPL | A100-80G | 3 | 137.2\nLNG-ORCAPL | H100 | 4 | 19.55\nLNG-ORCAPL | H200 | 2 | 72.4\nLNG-ORCAPL | L40S | 1 | 35.6\nSPC-ORCA | A100-80G | 6 | 217.54999999999998\nSPC-ORCA | H100 | 16 | 1516.2\nSPC-ORCA | H200 | 5 | 165.6\nSPC-ORCA | L40S | 9 | 513.6\nrow_count: 8\nlineage: experiments__runs=46\n\n[sql:bebe032f6de3]\nSQL: SELECT gpu_type, usd_per_gpu_hour FROM gpu_rate_card_2026__from_2026_01_01\ngpu_type | usd_per_gpu_hour\nA100-80G | 1.99\nH100 | 2.69\nH200 | 3.59\nL40S | 1.09\nrow_count: 4\nlineage: gpu_rate_card_2026__from_2026_01_01=4",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-12",
+     "text": "**H200:** 72.40 hrs × $3.59/hr = $260.02 [sql:0ec2e1ac29ab] [sql:bebe032f6de3]",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:0ec2e1ac29ab",
+      "sql:bebe032f6de3"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:0ec2e1ac29ab]\nSQL: SELECT project_code, gpu_type, COUNT(*) AS run_count, SUM(gpu_hours) AS total_gpu_hours\nFROM experiments__runs\nWHERE project_code LIKE '%ORCA%'\n  AND status = 'completed'\n  AND start_ts >= '2026-04-01T00:00:00Z'\n  AND start_ts < '2026-07-01T00:00:00Z'\nGROUP BY project_code, gpu_type\nORDER BY project_code, gpu_type\nproject_code | gpu_type | run_count | total_gpu_hours\nLNG-ORCAPL | A100-80G | 3 | 137.2\nLNG-ORCAPL | H100 | 4 | 19.55\nLNG-ORCAPL | H200 | 2 | 72.4\nLNG-ORCAPL | L40S | 1 | 35.6\nSPC-ORCA | A100-80G | 6 | 217.54999999999998\nSPC-ORCA | H100 | 16 | 1516.2\nSPC-ORCA | H200 | 5 | 165.6\nSPC-ORCA | L40S | 9 | 513.6\nrow_count: 8\nlineage: experiments__runs=46\n\n[sql:bebe032f6de3]\nSQL: SELECT gpu_type, usd_per_gpu_hour FROM gpu_rate_card_2026__from_2026_01_01\ngpu_type | usd_per_gpu_hour\nA100-80G | 1.99\nH100 | 2.69\nH200 | 3.59\nL40S | 1.09\nrow_count: 4\nlineage: gpu_rate_card_2026__from_2026_01_01=4",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-12",
+     "text": "**L40S:** 35.6 hrs × $1.09/hr = $38.80 [sql:0ec2e1ac29ab] [sql:bebe032f6de3]",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:0ec2e1ac29ab",
+      "sql:bebe032f6de3"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:0ec2e1ac29ab]\nSQL: SELECT project_code, gpu_type, COUNT(*) AS run_count, SUM(gpu_hours) AS total_gpu_hours\nFROM experiments__runs\nWHERE project_code LIKE '%ORCA%'\n  AND status = 'completed'\n  AND start_ts >= '2026-04-01T00:00:00Z'\n  AND start_ts < '2026-07-01T00:00:00Z'\nGROUP BY project_code, gpu_type\nORDER BY project_code, gpu_type\nproject_code | gpu_type | run_count | total_gpu_hours\nLNG-ORCAPL | A100-80G | 3 | 137.2\nLNG-ORCAPL | H100 | 4 | 19.55\nLNG-ORCAPL | H200 | 2 | 72.4\nLNG-ORCAPL | L40S | 1 | 35.6\nSPC-ORCA | A100-80G | 6 | 217.54999999999998\nSPC-ORCA | H100 | 16 | 1516.2\nSPC-ORCA | H200 | 5 | 165.6\nSPC-ORCA | L40S | 9 | 513.6\nrow_count: 8\nlineage: experiments__runs=46\n\n[sql:bebe032f6de3]\nSQL: SELECT gpu_type, usd_per_gpu_hour FROM gpu_rate_card_2026__from_2026_01_01\ngpu_type | usd_per_gpu_hour\nA100-80G | 1.99\nH100 | 2.69\nH200 | 3.59\nL40S | 1.09\nrow_count: 4\nlineage: gpu_rate_card_2026__from_2026_01_01=4",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-12",
+     "text": "The hourly rates used are the January 2026 rates, which remained constant through Q2 2026 (April–June) with no changes until August 1, 2026 [sql:bebe032f6de3] [sql:9ec2203d665e].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:bebe032f6de3",
+      "sql:9ec2203d665e"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:bebe032f6de3]\nSQL: SELECT gpu_type, usd_per_gpu_hour FROM gpu_rate_card_2026__from_2026_01_01\ngpu_type | usd_per_gpu_hour\nA100-80G | 1.99\nH100 | 2.69\nH200 | 3.59\nL40S | 1.09\nrow_count: 4\nlineage: gpu_rate_card_2026__from_2026_01_01=4\n\n[sql:9ec2203d665e]\nSQL: SELECT gpu_type, usd_per_gpu_hour_until_2026_07_31 FROM gpu_pricing_memo_2026_07\ngpu_type | usd_per_gpu_hour_until_2026_07_31\nA100-80G | 1.99\nH100 | 2.69\nL40S | 1.09\nrow_count: 3\nlineage: gpu_pricing_memo_2026_07=3",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 8,
+   "n_cited_factual": 7,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-13",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "USD",
+   "format": null,
+   "difficulty": "hard",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data — the sources do not contain: The total Q3 2026 GPU cost incurred by the code review assistant project (the evidence only provides a partial calculation or a specific subset of costs, not the total sum required to verify the remaining budget against the total budget).",
+   "needs_judge": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "route": "complex",
+   "tool_calls": 38,
+   "steps": 44,
+   "tokens": 604285,
+   "cost_usd": 0.0,
+   "gpu_s": 725.4130516671576,
+   "latency_s": 719.233,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 1
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": false,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-14",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "runs",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "There were **21** completed runs owned by Bastian Lindqvist [sql:7caa33d37ad8], the lead of project Lark Multilingual TTS [sec:wiki__project_index_md:0], that started in Q3 2026 [sql:e983cf65e044].\n\n* The project index identifies Bastian Lindqvist as the lead for SPC-LARK (Lark Multilingual TTS) [sec:wiki__project_index_md:0].\n* A query of the experiments database for his completed runs with start dates between July 1 and September 30, 2026, returned a total of 21 [sql:e983cf65e044].",
+   "needs_judge": false,
+   "money": false,
+   "candidates": [
+    21.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "route": "complex",
+   "tool_calls": 15,
+   "steps": 19,
+   "tokens": 250181,
+   "cost_usd": 0.0,
+   "gpu_s": 66.98783828970045,
+   "latency_s": 54.596,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 2,
+    "revised": 1,
+    "removed": 0,
+    "unchecked": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-14",
+     "text": "There were **21** completed runs owned by Bastian Lindqvist [sql:7caa33d37ad8], the lead of project Lark Multilingual TTS [sec:wiki__project_index_md:0], that started in Q3 2026 [sql:e983cf65e044].",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:7caa33d37ad8",
+      "sec:wiki__project_index_md:0",
+      "sql:e983cf65e044"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:7caa33d37ad8]\nSQL: SELECT person_id, name FROM experiments__people WHERE name = 'Bastian Lindqvist'\nperson_id | name\nP002 | Bastian Lindqvist\nrow_count: 1\nlineage: experiments__people=1\n\n[sec:wiki__project_index_md:0]\nwiki/project_index.md, section Project index\nOne row per project of the lab. Aliases are the names people use for a project in meetings and notes.\nCode | Official name | Aliases | Team | Lead\nSPC-WREN | Wren Speaker Diarization | the diarization work; the who-spoke-when project | Speech | Camille Okafor\nSPC-LARK | Lark Multilingual TTS | the text-to-speech project; the voice synthesis effort | Speech | Bastian Lindqvist\nSPC-ORCA | Orca Streaming ASR | the streaming speech project; real-time ASR; the live captioning model | Speech | Farah Jaramillo\nVIS-KITE | Kite Video Segmentation | the video segmentation project; the frame segmenter | Vision | Quentin Valdez\nVIS-FINCH | Finch Defect Inspection | the factory inspection model; the defect detector | Vision | Emeka Jensen\nVIS-MOTH | Moth Document OCR | the OCR project; the document reading model | Vision | Umar Hollis\nLNG-IBIS | Ibis Contract Summarizer | the legal summarization project; the contract summaries work | Language | Amara Carvalho\nLNG-PLOVER | Plover Code Review Bot | the code review assistant; the PR bot | Language | Wesley Haddad\nPLT-FALCON | Falcon Training Scheduler | the job scheduler; the cluster scheduler | Platform | Elena Kowalski\nPLT-OSPREY | Osprey Feature Store | the feature store; the shared embeddings cache | Platform | Dmitri Engel\nVIS-FALCONLS | Falcon Label Studio | the labelling tool; the annotation studio | Vision | Goran Eriksen\nLNG-ORCAPL | Orca Prompt Library | the prompt library; the shared prompt repo | Language | Hana Farrow\n\n[sql:e983cf65e044]\nSQL: SELECT COUNT(*) AS completed_runs_q3_2026\nFROM experiments__runs\nWHERE owner_id = 'P002'\n  AND status = 'completed'\n  AND start_ts >= '2026-07-01T00:00:00Z'\n  AND start_ts < '2026-10-01T00:00:00Z'\ncompleted_runs_q3_2026\n21\nrow_count: 1\nlineage: experiments__runs=21",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-14",
+     "text": "The project index identifies Bastian Lindqvist as the lead for SPC-LARK (Lark Multilingual TTS) [sec:wiki__project_index_md:0].",
+     "status": "verified",
+     "evidence_ids": [
+      "sec:wiki__project_index_md:0"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sec:wiki__project_index_md:0]\nwiki/project_index.md, section Project index\nOne row per project of the lab. Aliases are the names people use for a project in meetings and notes.\nCode | Official name | Aliases | Team | Lead\nSPC-WREN | Wren Speaker Diarization | the diarization work; the who-spoke-when project | Speech | Camille Okafor\nSPC-LARK | Lark Multilingual TTS | the text-to-speech project; the voice synthesis effort | Speech | Bastian Lindqvist\nSPC-ORCA | Orca Streaming ASR | the streaming speech project; real-time ASR; the live captioning model | Speech | Farah Jaramillo\nVIS-KITE | Kite Video Segmentation | the video segmentation project; the frame segmenter | Vision | Quentin Valdez\nVIS-FINCH | Finch Defect Inspection | the factory inspection model; the defect detector | Vision | Emeka Jensen\nVIS-MOTH | Moth Document OCR | the OCR project; the document reading model | Vision | Umar Hollis\nLNG-IBIS | Ibis Contract Summarizer | the legal summarization project; the contract summaries work | Language | Amara Carvalho\nLNG-PLOVER | Plover Code Review Bot | the code review assistant; the PR bot | Language | Wesley Haddad\nPLT-FALCON | Falcon Training Scheduler | the job scheduler; the cluster scheduler | Platform | Elena Kowalski\nPLT-OSPREY | Osprey Feature Store | the feature store; the shared embeddings cache | Platform | Dmitri Engel\nVIS-FALCONLS | Falcon Label Studio | the labelling tool; the annotation studio | Vision | Goran Eriksen\nLNG-ORCAPL | Orca Prompt Library | the prompt library; the shared prompt repo | Language | Hana Farrow",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-14",
+     "text": "A query of the experiments database for his completed runs with start dates between July 1 and September 30, 2026, returned a total of 21 [sql:e983cf65e044].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:e983cf65e044"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:e983cf65e044]\nSQL: SELECT COUNT(*) AS completed_runs_q3_2026\nFROM experiments__runs\nWHERE owner_id = 'P002'\n  AND status = 'completed'\n  AND start_ts >= '2026-07-01T00:00:00Z'\n  AND start_ts < '2026-10-01T00:00:00Z'\ncompleted_runs_q3_2026\n21\nrow_count: 1\nlineage: experiments__runs=21",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 3,
+   "n_cited_factual": 3,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-15",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "USD",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The remaining Q1 2026 GPU budget for Ibis Contract Summarizer (LNG-IBIS) is **$515.0955** [sql:7add81dd4098] [sql:879c15c5d38a] [calc:78cd532c5feb] [calc:a3410c2bda9a].",
+   "needs_judge": false,
+   "money": true,
+   "candidates": [
+    515.0955
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "route": "complex",
+   "tool_calls": 105,
+   "steps": 119,
+   "tokens": 1310394,
+   "cost_usd": 0.0,
+   "gpu_s": 754.2210360427853,
+   "latency_s": 471.072,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 1,
+    "removed": 2,
+    "unchecked": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-15",
+     "text": "The remaining Q1 2026 GPU budget for Ibis Contract Summarizer (LNG-IBIS) is **$515.0955** [sql:7add81dd4098] [sql:879c15c5d38a] [calc:78cd532c5feb] [calc:a3410c2bda9a].",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:7add81dd4098",
+      "sql:879c15c5d38a",
+      "calc:78cd532c5feb",
+      "calc:a3410c2bda9a"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:7add81dd4098]\nSQL: SELECT gpu_type, SUM(gpu_minutes) as total_minutes, COUNT(*) as run_count\nFROM experiments__runs_legacy_janfeb\nWHERE project_code = 'LNG-IBIS' AND status IN ('completed', 'failed', 'cancelled')\nGROUP BY gpu_type\ngpu_type | total_minutes | run_count\nA100-80G | 22449 | 6\nH100 | 32433 | 10\nH200 | 3840 | 3\nL40S | 119328 | 6\nrow_count: 4\nlineage: experiments__runs_legacy_janfeb=25\n\n[sql:879c15c5d38a]\nSQL: SELECT gpu_type, SUM(gpu_hours) as total_hours, COUNT(*) as run_count\nFROM experiments__runs\nWHERE project_code = 'LNG-IBIS' AND status IN ('completed', 'failed', 'cancelled') AND start_ts >= '2026-03-01T00:00:00Z' AND start_ts < '2026-04-01T00:00:00Z'\nGROUP BY gpu_type\ngpu_type | total_hours | run_count\nA100-80G | 126.0 | 1\nH100 | 555.3 | 7\nH200 | 171.25 | 4\nL40S | 27.0 | 3\nrow_count: 4\nlineage: experiments__runs=15\n\n[calc:78cd532c5feb]\n22449 / 60 * 1.99 + 32433 / 60 * 2.69 + 3840 / 60 * 3.59 + 119328 / 60 * 1.09 + 126.0 * 1.99 + 555.3 * 2.69 + 171.25 * 3.59 + 27.0 * 1.09 = 6984.9045\n\n[calc:a3410c2bda9a]\n7500 - 6984.9045 = 515.0955",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 1,
+   "n_cited_factual": 1,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-16",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "expense lines",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "7 per-diem expense lines dated in March 2026 exceed the per-diem cap [sql:e27133d4a238][sql:807a905a2046].\n\nApplying the `policies__travel_policy_pdf` (effective 2026-01-01), the applicable per-diem cap is USD 85.00 per day [page:policies__travel_policy_pdf:1]. Using the March 2026 FX rates (EUR 1.0451, GBP 1.2525) [sql:cb79064a5b22], 7 per-diem expense lines in March 2026 exceed the USD 85.00 threshold [sql:807a905a2046].",
+   "needs_judge": false,
+   "money": false,
+   "candidates": [
+    7.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "route": "complex",
+   "tool_calls": 72,
+   "steps": 79,
+   "tokens": 802151,
+   "cost_usd": 0.0,
+   "gpu_s": 592.5929051234853,
+   "latency_s": 484.148,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 1,
+    "revised": 2,
+    "removed": 0,
+    "unchecked": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-16",
+     "text": "7 per-diem expense lines dated in March 2026 exceed the per-diem cap [sql:e27133d4a238][sql:807a905a2046].",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:e27133d4a238",
+      "sql:807a905a2046"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:e27133d4a238]\nSQL: SELECT COUNT(*) as cnt\nFROM expenses_2026\nWHERE date >= '2026-03-01' AND date <= '2026-03-31'\n  AND description LIKE 'Per diem%'\n  AND amount > 85.00\ncnt\n7\nrow_count: 1\nlineage: expenses_2026=7\n\n[sql:807a905a2046]\nSQL: SELECT COUNT(*) FROM expenses_2026 WHERE date >= '2026-03-01' AND date <= '2026-03-31' AND category = 'travel' AND description LIKE 'Per diem%' AND amount > 85.00\nCOUNT(*)\n7\nrow_count: 1\nlineage: expenses_2026=7",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-16",
+     "text": "Applying the `policies__travel_policy_pdf` (effective 2026-01-01), the applicable per-diem cap is USD 85.00 per day [page:policies__travel_policy_pdf:1].",
+     "status": "verified",
+     "evidence_ids": [
+      "page:policies__travel_policy_pdf:1"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[page:policies__travel_policy_pdf:1]\npolicies/travel_policy.pdf, page 1\nTravel and Expense Policy\nHalcyon Applied AI Lab - owned by the Finance team\nEffective date: 2026-01-01\nPurpose\nThis policy is effective from 2026-01-01.\nThe policy sets the limits for travel and conference expenses of everyone at the lab and explains how\nclaims are checked.\nLimits\nPer diem (meals and incidentals): up to USD 85.00 per day.\nConference registration: up to USD 1000.00 per event.\nWhich policy applies\nThe policy that applies to an expense is the one in force on the expense date (the date of the expense\nline), not the date of the event or of the registration: it is the edition with the latest effective date on or\nbefore the expense date.\nCaps are in USD. Amounts in EUR or GBP are converted to USD at the rate for the month of the\nexpense date in finance/fx_monthly_2026.csv before they are compared with a cap.\nEach per-diem line ('Per diem - <city>' in the expense file) covers one day and each registration line\n('Registration - <event>') covers one event; a line above its cap exceeds the policy.\nBooking and claims\nBook travel through the lab's travel desk as early as possible, and choose the most economical option\nthat fits the purpose of the trip.\nAirfare is booked in economy class. Hotels should be close to the venue and booked at a standard\nbusiness rate; receipts are required for every hotel stay.\nLocal transport is reimbursed for public transport and taxis between the hotel, the venue and the airport.\nClaims are filed in the expense system with the date of the expense, the amount in the currency paid\nand a short description; the finance team exports them to the expense file every month.\nHalcyon Applied AI Lab - Travel and Expense Policy\nPage 1\nExpense type | Limit (USD) | Notes\nPer diem (meals and incidentals) | 85.00 | per day\nConference registration | 1000.00 | per event\nAirfare | - | economy class\nHotel | - | standard business rate, receipts required\nLocal transport | - | public transport or taxi",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "dev-16",
+     "text": "Using the March 2026 FX rates (EUR 1.0451, GBP 1.2525) [sql:cb79064a5b22], 7 per-diem expense lines in March 2026 exceed the USD 85.00 threshold [sql:807a905a2046].",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:cb79064a5b22",
+      "sql:807a905a2046"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:cb79064a5b22]\nSQL: SELECT month, currency, usd_per_unit FROM fx_monthly_2026 WHERE month = '2026-03'\nmonth | currency | usd_per_unit\n2026-03 | EUR | 1.0451\n2026-03 | GBP | 1.2525\nrow_count: 2\nlineage: fx_monthly_2026=2\n\n[sql:807a905a2046]\nSQL: SELECT COUNT(*) FROM expenses_2026 WHERE date >= '2026-03-01' AND date <= '2026-03-31' AND category = 'travel' AND description LIKE 'Per diem%' AND amount > 85.00\nCOUNT(*)\n7\nrow_count: 1\nlineage: expenses_2026=7",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 3,
+   "n_cited_factual": 3,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  }
+ ],
+ "unscored_qids": [],
+ "manifest": {
+  "label": "E1_dev_localverify",
+  "commit": "207cc661e2f52dc723ebd7b35c92e6f09f168f3c",
+  "dirty_tree": false,
+  "config_fingerprint": "b6383ecd4706",
+  "profiles": [],
+  "profile": "default",
+  "mixed": false,
+  "mode": "local",
+  "models": {
+   "answer": "omni-answer",
+   "embed": "Qwen/Qwen3-Embedding-0.6B",
+   "fullread": "openai/gpt-6-luna",
+   "judge": "anthropic/claude-haiku-5.5",
+   "planner": "omni-answer",
+   "reflect": "omni-answer",
+   "router": "omni-answer",
+   "verifier_num": "omni-answer",
+   "verifier_text": "omni-answer",
+   "vision": "omni-answer"
+  },
+  "hardware": "answer: RTX PRO 4500 32GB (vLLM 0.34.0, Qwen3.6-35B-A3B NVFP4); embed: M1 Pro CPU; harness: MacBook Air M5",
+  "budget_cap_usd": 2.0,
+  "started_at": "2026-11-28T01:57:02+00:00",
+  "ended_at": null,
+  "status": "running",
+  "stop_reason": null,
+  "spent_usd": 0.0,
+  "questions": 20,
+  "question_ids": [
+   "dev-01",
+   "dev-02",
+   "dev-03",
+   "dev-04",
+   "dev-05",
+   "dev-06",
+   "dev-07",
+   "dev-08",
+   "dev-09",
+   "dev-10",
+   "dev-11",
+   "dev-12",
+   "dev-13",
+   "dev-14",
+   "dev-15",
+   "dev-16",
+   "dev-17",
+   "dev-18",
+   "dev-19",
+   "dev-20"
+  ],
+  "systems_info": {},
+  "invocations": [
+   {
+    "sets": "dev",
+    "systems": [
+     "omnirag"
+    ],
+    "profiles": [],
+    "profile": "default",
+    "repeats": 1,
+    "concurrency": 1,
+    "config_fingerprint": "b6383ecd4706",
+    "commit": "207cc661e2f52dc723ebd7b35c92e6f09f168f3c",
+    "started_at": "2026-11-28T01:57:02+00:00",
+    "ended_at": null,
+    "status": "running",
+    "stop_reason": null
+   }
+  ]
+ },
+ "context_uncaptured": {
+  "omnirag": {
+   "answers": 0,
+   "of": 16,
+   "factual_claims_not_grounded": 0
+  }
+ },
+ "gold_sha256": {
+  "allformat.jsonl": "d63cd40f54e51e67a737352a073f160a67c406b1b10a4f30d195f8919e6682a5",
+  "core_easy.jsonl": "1107cf24addf124bb01101243def67e9e0825da3a36df3b94597f3258cc4eef0",
+  "core_hard.jsonl": "033f80ad60f68a4b796716e12523cec976c9f063eabacc1eddf80a6033c5f831",
+  "core_public.jsonl": "4ef3331eacaf92d96e20aa7e878b8ed887917f639c4ca60b2ab8f9186a4a74d5",
+  "dev.jsonl": "a121832e2c27b6d1dfc2f783d7cd8f7ac5cb3b07ebaaf864dd523fbe2f51928e",
+  "dev_formats.jsonl": "866d478935a7e435f631933ccc22cb54ec00804cecfaaa867ab46ecc3012b8d0",
+  "dev_public.jsonl": "fc4cb26dbf16d283fba27928c280aebc3fbd8577811ae5f5e1b5dc9072289b26"
+ },
+ "judge": null,
+ "settings": {
+  "strict_money_rel_tol": 0.001,
+  "money_units": [
+   "USD",
+   "USD k",
+   "USD million"
+  ],
+  "unit_scales": {
+   "USD k": 1000,
+   "USD million": 1000000,
+   "million": 1000000,
+   "thousand": 1000
+  },
+  "percent_units": [
+   "percent",
+   "%",
+   "accuracy",
+   "WER"
+  ],
+  "text_match_max_tokens": 12,
+  "short_scale_units": [
+   "USD",
+   "USD k",
+   "USD million",
+   "million",
+   "thousand",
+   ""
+  ],
+  "partial_counts_as_correct": false,
+  "judge": {
+   "temperature": 0,
+   "retries": 2,
+   "max_evidence_chars": 6000,
+   "max_context_chars": 24000,
+   "failure_warn_rate": 0.05,
+   "max_claims_per_question": 40
+  },
+  "stats": {
+   "confidence": 0.95,
+   "bootstrap_resamples": 10000,
+   "bootstrap_seed": 20261128
+  },
+  "spotcheck": {
+   "size": 100,
+   "seed": 20261128,
+   "flagged_first": true
+  },
+  "tables": {
+   "core_sets": [
+    "core_easy",
+    "core_hard",
+    "core_public"
+   ],
+   "allformat_sets": [
+    "allformat"
+   ],
+   "allformat_dev_sets": [
+    "dev_formats"
+   ]
+  },
+  "format_text_readable": {
+   "eml": true,
+   "ipynb": true,
+   "gpx": true,
+   "health": true,
+   "ics": true,
+   "vcf": true,
+   "srt": true,
+   "bib": true,
+   "parquet": false,
+   "slack": false,
+   "pptx": false,
+   "epub": false
+  }
+ },
+ "tables": {
+  "table1_core": [],
+  "table2_allformat": [],
+  "table3_ablations": [],
+  "comparisons": []
+ },
+ "judge_failures": [
+  {
+   "system": "omnirag",
+   "set": "dev",
+   "judge_items": 0,
+   "judge_unusable_answers": 0,
+   "judge_unusable_claims": 0,
+   "failure_rate": null
+  }
+ ],
+ "warnings": [],
+ "notes": {
+  "accuracy": "Accuracy: mean over questions of the per-question mean over repeats; CI: percentile bootstrap over questions (resamples and seed in eval/scoring.yaml). n = questions; judge failures are excluded and counted (judge_unusable_*).",
+  "rates": "false_support_*, grounded_unsupported, citation_coverage: ratio of claim counts summed over repeats; CI: cluster bootstrap by question id (claims and repeats of a question are one cluster). Full-read is the reference: no citations, so these are N/A.",
+  "paired": "Paired comparison: accuracy difference with a paired bootstrap over questions (per-question mean over repeats); McNemar exact test on per-repeat pairs (same qid and rep) pooled over questions (repeats of one question are not independent, so p is optimistic when repeats > 1)."
+ },
+ "judge_used": false,
+ "ablation_judge": {}
+}

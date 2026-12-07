@@ -1,0 +1,3 @@
+system,group,results,n_draft,accuracy_draft,accuracy_final,diff_final_minus_draft,ci_lo,ci_hi,wrong_to_right,right_to_wrong,same,mcnemar_p,draft_needs_judge
+ragflow_agentic,all,99,0,,,,,,0,0,0,,0
+ragflow_agentic,set:bench_databench,99,0,,,,,,0,0,0,,0

@@ -1,0 +1,32 @@
+# OmniRAG overlay on RAGFlow v1.0.0's official docker/docker-compose.yml (ops/m1_ragflow.sh copies it next to that
+# file and passes both with -f). The official stack is unchanged except:
+#   - every published port is bound to 127.0.0.1 only, and the data services (ES, MySQL, MinIO, Kvrocks, NATS) are
+#     not published at all: the adapter only needs the HTTP API (9380); the web UI is on 127.0.0.1:${RAGFLOW_WEB_PORT}
+#   - Elasticsearch gets MEM_LIMIT from the environment (m1_ragflow.sh sets 4 GiB; the official default is 8 GiB)
+#   - conf/agentic_rag.yaml is the image's own file with the smart-reasoning template's pinned sampling temperature
+#     changed from 0.5 to 0.0 (decoding parity with OmniRAG: temperature 0). m1_ragflow.sh extracts and patches it into
+#     ~/fp/ragflow/agentic_rag.yaml (../../ from this directory); nothing else in the template changes.
+#   - ingestion parallelism: 4 ingestor workers and 4 concurrent PDF pages (official default 1 and 2; one CPU-bound
+#     DeepDoc worker on the M1 Pro took minutes per PDF). Throughput only: parsing and chunking are unchanged.
+# The chat model (our Qwen on host.docker.internal:30000) and the embedding model (our Qwen3-Embedding-0.6B server on
+# host.docker.internal:30010) are registered through the API by ops/ragflow/bootstrap.py, not here.
+services:
+  ragflow-cpu:
+    ports: !override
+      - "127.0.0.1:${SVR_HTTP_PORT}:9380"
+      - "127.0.0.1:${RAGFLOW_WEB_PORT:-8090}:80"
+    volumes:
+      - ../../agentic_rag.yaml:/ragflow/conf/agentic_rag.yaml:ro
+    environment:
+      - RAGFLOW_INGESTOR_CONCURRENT_WORKERS=${RAGFLOW_INGESTORS:-4}
+      - RAGFLOW_INGESTOR_PAGE_CONCURRENCY=${RAGFLOW_PAGES:-4}
+  es01:
+    ports: !reset []
+  mysql:
+    ports: !reset []
+  minio:
+    ports: !reset []
+  kvrocks:
+    ports: !reset []
+  nats:
+    ports: !reset []

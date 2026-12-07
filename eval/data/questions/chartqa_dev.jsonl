@@ -1,0 +1,15 @@
+{"id": "chartqa_dev-001", "set": "chartqa_dev", "corpus": "public_chartqa_multi_col_892", "question": "Chart multi_col_892.png: What is the difference between minimum percentage of male and maximum percentage of female sports fans?"}
+{"id": "chartqa_dev-002", "set": "chartqa_dev", "corpus": "public_chartqa_two_col_20522", "question": "Chart two_col_20522.png: What is the difference between the highest and lowest people infection?"}
+{"id": "chartqa_dev-003", "set": "chartqa_dev", "corpus": "public_chartqa_two_col_20990", "question": "Chart two_col_20990.png: What is the average of 2017, 2018, 2019?"}
+{"id": "chartqa_dev-004", "set": "chartqa_dev", "corpus": "public_chartqa_two_col_5618", "question": "Chart two_col_5618.png: What is the unemployment rate for individuals aged 15 to 24 years in Singapore in the year 2016?"}
+{"id": "chartqa_dev-005", "set": "chartqa_dev", "corpus": "public_chartqa_two_col_24375", "question": "Chart two_col_24375.png: What is the maximum of the income range represented by the biggest segment?"}
+{"id": "chartqa_dev-006", "set": "chartqa_dev", "corpus": "public_chartqa_multi_col_830", "question": "Chart multi_col_830.png: what is the sum of the highest and smallest number of the single in all the year"}
+{"id": "chartqa_dev-007", "set": "chartqa_dev", "corpus": "public_chartqa_multi_col_953", "question": "Chart multi_col_953.png: What is the average growth in Aviation between 2012 and 2013?"}
+{"id": "chartqa_dev-008", "set": "chartqa_dev", "corpus": "public_chartqa_two_col_3507", "question": "Chart two_col_3507.png: What was the combined percentage of the business and professional and not specified purposes?"}
+{"id": "chartqa_dev-009", "set": "chartqa_dev", "corpus": "public_chartqa_5975", "question": "Chart 5975.png: What is the total percentage of Afghan applicants and Iraqi applicants?"}
+{"id": "chartqa_dev-010", "set": "chartqa_dev", "corpus": "public_chartqa_two_col_3830", "question": "Chart two_col_3830.png: What percentage did both wholesale and direct to consumer distribution channels account for?"}
+{"id": "chartqa_dev-011", "set": "chartqa_dev", "corpus": "public_chartqa_multi_col_60987", "question": "Chart multi_col_60987.png: What is the difference between the rating and viewers in 2013?"}
+{"id": "chartqa_dev-012", "set": "chartqa_dev", "corpus": "public_chartqa_1379", "question": "Chart 1379.png: What's the value of the green bar for 65+ age group?"}
+{"id": "chartqa_dev-013", "set": "chartqa_dev", "corpus": "public_chartqa_multi_col_40524", "question": "Chart multi_col_40524.png: What is the difference between the highest and the lowest respondents who were satisfied with their sex life in the United Kingdom (UK) in 2017 for male?"}
+{"id": "chartqa_dev-014", "set": "chartqa_dev", "corpus": "public_chartqa_50801995006084", "question": "Chart 50801995006084.png: What is the % of people who are undernourished in Southern Asia as of 2000?"}
+{"id": "chartqa_dev-015", "set": "chartqa_dev", "corpus": "public_chartqa_16723", "question": "Chart 16723.png: What's the total sum of peak points of all three lines?"}

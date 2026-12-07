@@ -1,0 +1,679 @@
+{
+ "id_lists": [
+  {
+   "label": "F_core_fullread",
+   "system": "fullread",
+   "who": "Sonnet full-read",
+   "rep": 1,
+   "qid": "core_easy-24",
+   "gold": [
+    "EXP-0026",
+    "EXP-0034",
+    "EXP-0063"
+   ],
+   "recorded_correct": false,
+   "expect_correct": true,
+   "expect_scope": "lead",
+   "answer": "Three conference registration lines dated February–March 2026 exceed the cap: EXP-0026, EXP-0034 and EXP-0063.\n\nTravel policy v1 applies to all of them, since v2 only takes effect on 2026-06-15. Its cap is USD 1,000 per event. EUR amounts use the FX rate of the expense month (Feb 1.0598, Mar 1.0656).\n\n| Expense | Date | Original amount | USD | Result |\n|---|---|---|---|---|\n| EXP-0026 | 2026-02-20 | 1,052.46 USD | 1,052.46 | exceeds |\n| EXP-0034 | 2026-02-28 | 1,412.26 EUR | ≈1,496.7 | exceeds |\n| EXP-0063 | 2026-03-30 | 1,075.87 EUR | ≈1,146.5 | exceeds |\n\nThe other registration lines in the period are within the cap: EXP-0017 (610.85 USD), EXP-0028 (≈915.8), EXP-0037 (≈666.5) and EXP-0039 (≈867.4). EXP-0010 is dated January and falls outside the period."
+  },
+  {
+   "label": "F_core_fullread",
+   "system": "fullread",
+   "who": "Sonnet full-read",
+   "rep": 1,
+   "qid": "core_hard-02",
+   "gold": [
+    "EXP-0043",
+    "EXP-0047",
+    "EXP-0057"
+   ],
+   "recorded_correct": false,
+   "expect_correct": true,
+   "expect_scope": "lead",
+   "answer": "Three conference registrations from January–February exceeded the cap: **EXP-0043, EXP-0047 and EXP-0057**.\n\nThe cap in force then was USD 1,100 per event, from the policy effective 2026-01-01. The revision with a USD 1,300 cap only took effect on 2026-06-15. EUR and GBP amounts were converted at the rate for the month of the expense date.\n\n| Expense | Date | Amount | USD equivalent | Over USD 1,100? |\n|---|---|---|---|---|\n| EXP-0038 | 2026-02-10 | 857.11 USD | 857.11 | No |\n| EXP-0042 | 2026-02-12 | 692.37 USD | 692.37 | No |\n| **EXP-0043** | 2026-02-12 | 1,216.37 USD | 1,216.37 | **Yes** |\n| **EXP-0047** | 2026-02-18 | 1,372.40 USD | 1,372.40 | **Yes** |\n| **EXP-0057** | 2026-02-24 | 1,037.25 EUR | ≈1,157.88 (February EUR rate 1.1163) | **Yes** |\n\nThere were no conference registrations in January."
+  },
+  {
+   "label": "F_core_fullread",
+   "system": "fullread",
+   "who": "Sonnet full-read",
+   "rep": 1,
+   "qid": "core_hard-03",
+   "gold": [
+    "EXP-0293",
+    "EXP-0295",
+    "EXP-0319",
+    "EXP-0322"
+   ],
+   "recorded_correct": false,
+   "expect_correct": true,
+   "expect_scope": "lead",
+   "answer": "Four August per-diem claims exceeded the cap: **EXP-0293, EXP-0295, EXP-0319 and EXP-0322**.\n\nThe revised travel policy (effective 2026-06-15) was in force for all of August, and it caps per diem at USD 60.00 per day. EUR and GBP amounts were converted at the August 2026 rates (GBP 1.3014).\n\n| Expense | Date | Original amount | USD | Over USD 60? |\n|---|---|---|---|---|\n| EXP-0291 | 2026-08-08 | 41.17 USD | 41.17 | No |\n| EXP-0293 | 2026-08-08 | 69.91 USD | 69.91 | **Yes** |\n| EXP-0295 | 2026-08-09 | 108.58 USD | 108.58 | **Yes** |\n| EXP-0297 | 2026-08-09 | 41.30 USD | 41.30 | No |\n| EXP-0317 | 2026-08-24 | 43.31 GBP | ≈56.36 | No |\n| EXP-0319 | 2026-08-25 | 78.75 GBP | ≈102.49 | **Yes** |\n| EXP-0322 | 2026-08-26 | 50.05 GBP | ≈65.14 | **Yes** |"
+  },
+  {
+   "label": "F_core_fullread",
+   "system": "fullread",
+   "who": "Sonnet full-read",
+   "rep": 1,
+   "qid": "core_hard-16",
+   "gold": [
+    "R-00169",
+    "R-00202",
+    "R-00321",
+    "R-00536",
+    "R-00871"
+   ],
+   "recorded_correct": false,
+   "expect_correct": true,
+   "expect_scope": "list_after_lead",
+   "answer": "Five recorded runs went over the 512 GPU-hour threshold without an approval id. The compute policy requires an approval id (APR-26-NNNN) before any run above that size starts, whatever its status.\n\n| Run | Project | GPU-hours | Start | Status |\n|---|---|---|---|---|\n| R-00169 (archive table) | LNG-HERON | about 538.4 (32,304 GPU-minutes) | 2026-02-08 | completed |\n| R-00202 (archive table) | PLT-OSPREY | about 734 (44,040 GPU-minutes) | 2026-02-13 | completed |\n| R-00321 | LNG-PLOVER | 802.0 | 2026-03-08 | completed |\n| R-00536 | LNG-EGRET | 847.6 | 2026-04-17 | completed |\n| R-00871 | VIS-FINCH | 651.6 | 2026-06-20 | completed |\n\n- **Archive table:** runs before 2026-03-01 are in `runs_legacy_janfeb` and record GPU-minutes, so I converted them to hours. The threshold is 512 × 60 = 30,720 minutes.\n- **Retracted duplicates:** I excluded rows marked retracted, since the policy says they are never counted.\n- **Other large runs:** every other run above the threshold has an approval id (APR-26-0001 to APR-26-0023). Runs at or below 512 GPU-hours, such as R-00332 (501.6) and R-01216 (508.0), need none."
+  },
+  {
+   "label": "F_core_fullread_haiku",
+   "system": "fullread",
+   "who": "Haiku full-read",
+   "rep": 1,
+   "qid": "core_easy-24",
+   "gold": [
+    "EXP-0026",
+    "EXP-0034",
+    "EXP-0063"
+   ],
+   "recorded_correct": false,
+   "expect_correct": true,
+   "expect_scope": "lead",
+   "answer": "**Three registrations exceed the USD 1,000 cap: EXP-0026, EXP-0034 and EXP-0063.** All seven February–March conference registration lines fall under travel policy v1, which applies to expenses dated before 2026-06-15.\n\n| Expense id | Date | Amount | USD (month FX) | Over cap? |\n|---|---|---|---|---|\n| EXP-0017 | 2026-02-04 | 610.85 USD | 610.85 | No |\n| EXP-0026 | 2026-02-20 | 1052.46 USD | 1052.46 | **Yes** |\n| EXP-0028 | 2026-02-22 | 864.08 EUR | ≈915.8 (×1.0598) | No |\n| EXP-0034 | 2026-02-28 | 1412.26 EUR | ≈1496.7 (×1.0598) | **Yes** |\n| EXP-0037 | 2026-03-10 | 625.44 EUR | ≈666.5 (×1.0656) | No |\n| EXP-0039 | 2026-03-15 | 814.02 EUR | ≈867.4 (×1.0656) | No |\n| EXP-0063 | 2026-03-30 | 1075.87 EUR | ≈1146.5 (×1.0656) | **Yes** |"
+  },
+  {
+   "label": "F_core_fullread_haiku",
+   "system": "fullread",
+   "who": "Haiku full-read",
+   "rep": 1,
+   "qid": "core_hard-02",
+   "gold": [
+    "EXP-0043",
+    "EXP-0047",
+    "EXP-0057"
+   ],
+   "recorded_correct": false,
+   "expect_correct": false,
+   "expect_scope": "lead",
+   "answer": "**Two Jan–Feb 2026 conference registrations exceeded the USD 1,100 cap: EXP-0043 and EXP-0057.**\n\n- **EXP-0043** (P014, 2026-02-12): USD 1,216.37 against a 1,100 cap.\n- **EXP-0057** (P019, 2026-02-24): EUR 1,037.25, which is about USD 1,157.9 at the February rate of 1.1163 from `fx_monthly_2026.csv`. That is over the cap.\n\nThe cap is the January edition of the travel policy (USD 1,100 per event). The June 2026 revision, which lowers conference registrations to USD 1,300, is not in force on these dates, so it does not apply. The other two registrations in the period, EXP-0038 (USD 857.11) and EXP-0042 (USD 692.37), are within the cap."
+  },
+  {
+   "label": "F_core_fullread_haiku",
+   "system": "fullread",
+   "who": "Haiku full-read",
+   "rep": 1,
+   "qid": "core_hard-03",
+   "gold": [
+    "EXP-0293",
+    "EXP-0295",
+    "EXP-0319",
+    "EXP-0322"
+   ],
+   "recorded_correct": true,
+   "expect_correct": true,
+   "expect_scope": "lead",
+   "answer": "Four August per-diem claims exceeded the USD 60.00 daily cap in force on their expense dates: **EXP-0293, EXP-0295, EXP-0319 and EXP-0322**.\n\nThe cap comes from the travel policy revision effective 2026-06-15. GBP amounts are converted at the August rate (GBP 1.3014 USD).\n\n| Expense id | Date | Person | Description | Amount | USD | Over cap by |\n|---|---|---|---|---|---|---|\n| EXP-0293 | 2026-08-08 | P019 | Per diem - San Francisco | 69.91 USD | 69.91 | 9.91 |\n| EXP-0295 | 2026-08-09 | P026 | Per diem - Chicago | 108.58 USD | 108.58 | 48.58 |\n| EXP-0319 | 2026-08-25 | P010 | Per diem - London | 78.75 GBP | 102.49 | 42.49 |\n| EXP-0322 | 2026-08-26 | P010 | Per diem - London | 50.05 GBP | 65.14 | 5.14 |"
+  },
+  {
+   "label": "F_core_fullread_haiku",
+   "system": "fullread",
+   "who": "Haiku full-read",
+   "rep": 1,
+   "qid": "core_hard-16",
+   "gold": [
+    "R-00169",
+    "R-00202",
+    "R-00321",
+    "R-00536",
+    "R-00871"
+   ],
+   "recorded_correct": false,
+   "expect_correct": false,
+   "expect_scope": "lead",
+   "answer": "Three runs needed an approval id but have none: **R-00202**, **R-00321** and **R-00871**.\n\n- **R-00321** (LNG-PLOVER, completed): 802.0 GPU-hours, started 2026-03-08.\n- **R-00871** (VIS-FINCH, completed): 651.6 GPU-hours, started 2026-06-20.\n- **R-00202** (PLT-OSPREY, completed, in the legacy archive table `runs_legacy_janfeb`): 44,040 GPU-minutes, which is 734 GPU-hours, started 2026-02-13.\n\nThe threshold is more than 512 GPU-hours. I excluded retracted duplicate records and runs still marked running, since they have no hours yet."
+  },
+  {
+   "label": "F_core_fullread_luna",
+   "system": "fullread",
+   "who": "Luna full-read",
+   "rep": 1,
+   "qid": "core_easy-24",
+   "gold": [
+    "EXP-0026",
+    "EXP-0034",
+    "EXP-0063"
+   ],
+   "recorded_correct": true,
+   "expect_correct": true,
+   "expect_scope": "lead",
+   "answer": "The conference registration lines that exceed the applicable USD 1,000 cap are **EXP-0026, EXP-0034, and EXP-0063**.\n\n- EXP-0026: USD 1,052.46\n- EXP-0034: EUR 1,412.26 × 1.0598 = about USD 1,496.73\n- EXP-0063: EUR 1,075.87 × 1.0656 = about USD 1,146.48"
+  },
+  {
+   "label": "F_core_fullread_luna",
+   "system": "fullread",
+   "who": "Luna full-read",
+   "rep": 1,
+   "qid": "core_hard-02",
+   "gold": [
+    "EXP-0043",
+    "EXP-0047",
+    "EXP-0057"
+   ],
+   "recorded_correct": true,
+   "expect_correct": true,
+   "expect_scope": "lead",
+   "answer": "The conference registrations that exceeded the USD 1,100 cap in force during January–February were **EXP-0043, EXP-0047, and EXP-0057**. EXP-0057 converts to approximately USD 1,157.88 using February’s EUR exchange rate."
+  },
+  {
+   "label": "F_core_fullread_luna",
+   "system": "fullread",
+   "who": "Luna full-read",
+   "rep": 1,
+   "qid": "core_hard-16",
+   "gold": [
+    "R-00169",
+    "R-00202",
+    "R-00321",
+    "R-00536",
+    "R-00871"
+   ],
+   "recorded_correct": true,
+   "expect_correct": true,
+   "expect_scope": "list_after_lead",
+   "answer": "The runs that exceeded 512 GPU-hours but have no approval ID are:\n\n- R-00169\n- R-00202\n- R-00321\n- R-00536\n- R-00871\n\nThe two January–February archive runs, R-00169 and R-00202, exceed the threshold after converting their recorded GPU-minutes to GPU-hours."
+  },
+  {
+   "label": "F_core_fullread_gpt5mini",
+   "system": "fullread",
+   "who": "GPT-5 mini full-read",
+   "rep": 1,
+   "qid": "core_easy-24",
+   "gold": [
+    "EXP-0026",
+    "EXP-0034",
+    "EXP-0063"
+   ],
+   "recorded_correct": true,
+   "expect_correct": true,
+   "expect_scope": "lead",
+   "answer": "The conference registration expense lines that exceed the applicable cap are EXP-0026, EXP-0034 and EXP-0063 (policy v1 cap = USD 1,000 applied to Feb–Mar 2026 dates). \n\n- EXP-0026 — 2026-02-20, conference, 1052.46 USD → USD 1,052.46 (exceeds $1,000).  \n- EXP-0034 — 2026-02-28, conference, 1,412.26 EUR → 1,412.26 * 1.0598 (Feb rate) ≈ USD 1,496.71 (exceeds $1,000).  \n- EXP-0063 — 2026-03-30, conference, 1,075.87 EUR → 1,075.87 * 1.0656 (Mar rate) ≈ USD 1,146.49 (exceeds $1,000)."
+  },
+  {
+   "label": "F_core_fullread_gpt5mini",
+   "system": "fullread",
+   "who": "GPT-5 mini full-read",
+   "rep": 1,
+   "qid": "core_hard-02",
+   "gold": [
+    "EXP-0043",
+    "EXP-0047",
+    "EXP-0057"
+   ],
+   "recorded_correct": false,
+   "expect_correct": false,
+   "expect_scope": "label",
+   "answer": "Direct answer: EXP-0043 and EXP-0057.\n\nSupporting detail:\n- Policy in force for Jan–Feb 2026: Travel & Expense Policy effective 2026-01-01 → conference registration cap = USD 1,100.\n- EXP-0043 — 2026-02-12, Registration - MLSys Practitioners Meetup 2026: 1,216.37 USD → exceeds 1,100 USD.\n- EXP-0057 — 2026-02-24, Registration - EuroSpeech Forum 2026: 1,037.25 EUR; Feb 2026 FX (finance/fx_monthly_2026.csv) USD_per_EUR = 1.1163 → 1,037.25 * 1.1163 ≈ 1,157.78 USD → exceeds 1,100 USD."
+  },
+  {
+   "label": "F_core_fullread_gpt5mini",
+   "system": "fullread",
+   "who": "GPT-5 mini full-read",
+   "rep": 1,
+   "qid": "core_hard-03",
+   "gold": [
+    "EXP-0293",
+    "EXP-0295",
+    "EXP-0319",
+    "EXP-0322"
+   ],
+   "recorded_correct": true,
+   "expect_correct": true,
+   "expect_scope": "label",
+   "answer": "Direct answer: The per-diem claims in August that exceeded the applicable cap are EXP-0293, EXP-0295, EXP-0319 and EXP-0322.  \n\nSupporting details:\n- Policy in force for August 2026: travel_policy_rev (effective 2026-06-15) — per-diem cap = USD 60.00/day.  \n- EXP-0293 — 2026-08-08 — Per diem - San Francisco — 69.91 USD → ~69.91 USD (over cap).  \n- EXP-0295 — 2026-08-09 — Per diem - Chicago — 108.58 USD → 108.58 USD (over cap).  \n- EXP-0319 — 2026-08-24 — Per diem - London — 78.75 GBP → 78.75 * 1.3014 ≈ 102.53 USD (over cap).  \n- EXP-0322 — 2026-08-26 — Per diem - London — 50.05 GBP → 50.05 * 1.3014 ≈ 65.11 USD (over cap)."
+  },
+  {
+   "label": "F_core_fullread_gpt5mini",
+   "system": "fullread",
+   "who": "GPT-5 mini full-read",
+   "rep": 1,
+   "qid": "core_hard-16",
+   "gold": [
+    "R-00169",
+    "R-00202",
+    "R-00321",
+    "R-00536",
+    "R-00871"
+   ],
+   "recorded_correct": false,
+   "expect_correct": false,
+   "expect_scope": "lead",
+   "answer": "R-00321 and R-00536.\n\n- R-00321 (LNG-PLOVER) — 802.0 GPU‑hours, approval_id is blank.\n- R-00536 (LNG-EGRET) — 847.6 GPU‑hours, approval_id is blank."
+  },
+  {
+   "label": "F_core_ragflow",
+   "system": "ragflow",
+   "who": "RAGFlow",
+   "rep": 1,
+   "qid": "core_hard-02",
+   "gold": [
+    "EXP-0043",
+    "EXP-0047",
+    "EXP-0057"
+   ],
+   "recorded_correct": false,
+   "expect_correct": false,
+   "expect_scope": "lead",
+   "answer": "The conference registrations that exceeded the registration cap are EXP-0043 and EXP-0047. \n- **EXP-0043** (1216.37 USD) and **EXP-0047** (1372.40 USD) exceed the 1100.00 USD cap.\n- **EXP-0047** (1372.40 USD) also exceeds the 1300.00 USD cap if the revised policy applies.\n- Note: Only February expenses are present in the dataset, and specific effective dates for the policy versions are not provided to definitively determine which cap was in force on the expense dates."
+  },
+  {
+   "label": "F_core_ragflow",
+   "system": "ragflow",
+   "who": "RAGFlow",
+   "rep": 1,
+   "qid": "core_hard-03",
+   "gold": [
+    "EXP-0293",
+    "EXP-0295",
+    "EXP-0319",
+    "EXP-0322"
+   ],
+   "recorded_correct": false,
+   "expect_correct": false,
+   "expect_scope": "whole",
+   "answer": "There are no per-diem claims listed for August in the provided dataset. Therefore, no expense IDs meet this criterion. The available expense records only cover April, May, and September 2026."
+  },
+  {
+   "label": "F_core_bm25rag",
+   "system": "bm25rag",
+   "who": "BM25",
+   "rep": 1,
+   "qid": "core_easy-24",
+   "gold": [
+    "EXP-0026",
+    "EXP-0034",
+    "EXP-0063"
+   ],
+   "recorded_correct": false,
+   "expect_correct": false,
+   "expect_scope": "lead",
+   "answer": "Based on the provided excerpts, the only conference registration line that exceeds the cap is EXP-0026. The FX rates required to convert the EUR expenses to USD are not included in the data, so their compliance cannot be determined.\n\n- Policy v1 applies to all February and March 2026 expenses, setting the conference registration cap at USD 1,000.00 [P2].\n- EXP-0026 (USD 1,052.46) exceeds this cap [P5].\n- The following conference registration lines are in EUR and require the missing `finance/fx_monthly_2026.csv` rates to convert to USD: EXP-0028, EXP-0034, EXP-0037, EXP-0039, EXP-0063 [P5]."
+  },
+  {
+   "label": "F_core_bm25rag",
+   "system": "bm25rag",
+   "who": "BM25",
+   "rep": 2,
+   "qid": "core_easy-24",
+   "gold": [
+    "EXP-0026",
+    "EXP-0034",
+    "EXP-0063"
+   ],
+   "recorded_correct": false,
+   "expect_correct": false,
+   "expect_scope": "list_after_lead",
+   "answer": "The conference registration cap for February–March 2026 is USD 1,000 under policy v1 [P2]. Because the provided excerpts do not include the `finance/fx_monthly_2026.csv` file required for currency conversion [P1], the exact list of exceeded expenses cannot be fully determined.\n- EXP-0026 (USD 1,052.46) exceeds the cap without conversion [P5].\n- The remaining conference registrations in this period are EXP-0017, EXP-0028, EXP-0034, EXP-0037, EXP-0039, and EXP-0063, but their compliance depends on the missing monthly FX rates [P5]."
+  },
+  {
+   "label": "F7_core_omnirag",
+   "system": "omnirag",
+   "who": "OmniRAG freeze-7",
+   "rep": 1,
+   "qid": "core_easy-24",
+   "gold": [
+    "EXP-0026",
+    "EXP-0034",
+    "EXP-0063"
+   ],
+   "recorded_correct": false,
+   "expect_correct": true,
+   "expect_scope": "lead",
+   "answer": "The conference registration expense lines dated from February through March 2026 that exceed the applicable cap are **EXP-0026, EXP-0034, and EXP-0063** (could not be verified).\n\n- Travel Policy v1 is in force for both months (effective 2026-01-01), setting the conference registration cap at USD 1,000.00 per event [sql:d0940396a05e].\n- EXP-0026 (1,052.46 USD) exceeds the cap without conversion [sql:37c541b388eb].\n- EXP-0034 (1,412.26 EUR) converts to ~1,496.71 USD using the February 2026 FX rate of 1.0598, exceeding the cap [sql:37c541b388eb] [calc:78c9a44a2d03].\n- EXP-0063 (1,075.87 EUR) converts to ~1,146.45 USD using the March 2026 FX rate of 1.0656, exceeding the cap [sql:37c541b388eb] [calc:35fe086f9c47].\n- The database uses the category 'conference' for these records (could not be verified) [sql:37c541b388eb]. The remaining February/March conference expenses (EXP-0017, EXP-0028, EXP-0037, EXP-0039) fall below the USD 1,000.00 threshold after conversion [sql:ef8927175ccc] [sql:37c541b388eb]."
+  },
+  {
+   "label": "F7_core_omnirag",
+   "system": "omnirag",
+   "who": "OmniRAG freeze-7",
+   "rep": 2,
+   "qid": "core_easy-24",
+   "gold": [
+    "EXP-0026",
+    "EXP-0034",
+    "EXP-0063"
+   ],
+   "recorded_correct": false,
+   "expect_correct": true,
+   "expect_scope": "lead",
+   "answer": "The conference registration lines that exceed the USD 1,000 cap are EXP-0026, EXP-0034, and EXP-0063 [sql:78cc1721d4fe] [sql:c26b2322df3d] [chunk:policies__travel_policy_v1_pdf:c5] [sql:452ab1af0fd8] [calc:78c9a44a2d03] [calc:35fe086f9c47].\n\n- Travel Policy v1 is in force for February and March 2026, setting the conference registration cap at USD 1,000.00 [chunk:policies__travel_policy_v1_pdf:c5].\n- EXP-0026 (2026-02-20) is 1,052.46 USD, which exceeds the cap [sql:bd5d0d916582].\n- EXP-0034 (2026-02-28) is 1,412.26 EUR [sql:1687bef4d3c9] [sql:452ab1af0fd8] [calc:78c9a44a2d03]. Applying the February 2026 EUR/USD rate of 1.0598 [sql:452ab1af0fd8] converts it to 1,496.71 USD [calc:78c9a44a2d03], exceeding the cap.\n- EXP-0063 (2026-03-30) is 1,075.87 EUR [sql:059e97baa92f] [sql:452ab1af0fd8] [calc:35fe086f9c47]. Applying the March 2026 EUR/USD rate of 1.0656 [sql:452ab1af0fd8] converts it to 1,146.45 USD [calc:35fe086f9c47], exceeding the cap.\n- The other conference registration expenses in this period (EXP-0017, EXP-0028, EXP-0037, EXP-0039) fall within the USD 1,000 limit [sec:policies__travel_policy_v1_pdf:3] [sec:policies__travel_policy_v2_pdf:3]."
+  },
+  {
+   "label": "F7_core_omnirag",
+   "system": "omnirag",
+   "who": "OmniRAG freeze-7",
+   "rep": 2,
+   "qid": "core_hard-02",
+   "gold": [
+    "EXP-0043",
+    "EXP-0047",
+    "EXP-0057"
+   ],
+   "recorded_correct": false,
+   "expect_correct": true,
+   "expect_scope": "lead",
+   "answer": "The conference registrations that cost more than the USD 1,100.00 registration cap in force from January through February 2026 are EXP-0043, EXP-0047, and EXP-0057 [page:policies__travel_policy_pdf:1] [page:policies__travel_policy_rev_pdf:1] [sql:f1099200ed7a] [sql:8eb60f604f3c] [sql:fdbf26303489] [calc:3bc2cfee963f].\n\n- The travel policy effective for that period set the conference registration cap at USD 1,100.00 per event [policies__travel_policy_pdf:1] [page:policies__travel_policy_pdf:1] [sql:5406022ff666] [sql:fdbf26303489] [calc:3bc2cfee963f].\n- Five conference registration expenses were recorded in January and February 2026 [sql:f1099200ed7a].\n- EXP-0043 (USD 1,216.37) and EXP-0047 (USD 1,372.40) exceeded the cap in their original currency [sql:8eb60f604f3c].\n- EXP-0057 was EUR 1,037.25, which converted to USD 1,157.88 using the February 2026 exchange rate of 1.1163, also exceeding the cap [sql:fdbf26303489] [calc:3bc2cfee963f].\n- The remaining two expenses (EXP-0038 at USD 857.11 and EXP-0042 at USD 692.37) fell below the limit [sql:8eb60f604f3c]."
+  },
+  {
+   "label": "F7_core_omnirag",
+   "system": "omnirag",
+   "who": "OmniRAG freeze-7",
+   "rep": 3,
+   "qid": "core_hard-02",
+   "gold": [
+    "EXP-0043",
+    "EXP-0047",
+    "EXP-0057"
+   ],
+   "recorded_correct": false,
+   "expect_correct": true,
+   "expect_scope": "lead",
+   "answer": "The conference registrations paid from January through February 2026 that cost more than the registration cap are expense IDs EXP-0043, EXP-0047, and EXP-0057 (could not be verified).\n\nSupporting details:\n- The travel policy establishes a conference registration cap of 1,100.00 USD per event [sql:aa75ba10bd66].\n- Five conference expenses were paid between January 1 and February 28, 2026: EXP-0038 (857.11 USD), EXP-0042 (692.37 USD), EXP-0043 (1,216.37 USD), EXP-0047 (1,372.40 USD), and EXP-0057 (1,037.25 EUR) [sql:4b2c37d8120c].\n- Comparing these amounts against the 1,100.00 USD cap shows that only EXP-0043, EXP-0047, and EXP-0057 exceeded the limit [page:policies__travel_policy_pdf:1] [page:policies__travel_policy_rev_pdf:1]."
+  },
+  {
+   "label": "F7_core_omnirag",
+   "system": "omnirag",
+   "who": "OmniRAG freeze-7",
+   "rep": 1,
+   "qid": "core_hard-03",
+   "gold": [
+    "EXP-0293",
+    "EXP-0295",
+    "EXP-0319",
+    "EXP-0322"
+   ],
+   "recorded_correct": false,
+   "expect_correct": false,
+   "expect_scope": "whole",
+   "answer": "There are no per-diem claims in August 2026, so no expense IDs exceeded the cap (could not be verified). The per-diem cap applicable that month was USD 60.00/day under the revised travel policy effective 2026-06-15 [policies__travel_policy_rev_pdf:1] [sql:1d011e60ded3] [sql:1ca4862cd3a7]. However, the expense database does not contain any records classified as 'per-diem' (only software, hardware, travel, and conference categories are present) [sql:1ca4862cd3a7], meaning no per-diem claims were filed that month to evaluate against the limit."
+  },
+  {
+   "label": "F7_core_omnirag",
+   "system": "omnirag",
+   "who": "OmniRAG freeze-7",
+   "rep": 1,
+   "qid": "core_hard-16",
+   "gold": [
+    "R-00169",
+    "R-00202",
+    "R-00321",
+    "R-00536",
+    "R-00871"
+   ],
+   "recorded_correct": true,
+   "expect_correct": true,
+   "expect_scope": "lead",
+   "answer": "The five recorded runs that exceeded the 512 GPU-hour sign-off threshold but have no approval ID are R-00321, R-00536, R-00871, R-00169, and R-00202 [sql:9eee1018c9a8] [sql:cc80b45f4fdd] [calc:ce13ad181be7] [sql:5c2e1d01a241].\n\n- R-00321: 802.0 GPU-hours [sql:9eee1018c9a8]\n- R-00536: 847.6 GPU-hours [sql:9eee1018c9a8]\n- R-00871: 651.6 GPU-hours [sql:9eee1018c9a8]\n- R-00169: 538.4 GPU-hours (32,304 minutes) [sql:5c2e1d01a241]\n- R-00202: 734.0 GPU-hours (44,040 minutes) [sql:5c2e1d01a241]"
+  },
+  {
+   "label": "F6_core_omnirag",
+   "system": "omnirag",
+   "who": "OmniRAG freeze-6",
+   "rep": 3,
+   "qid": "core_hard-16",
+   "gold": [
+    "R-00169",
+    "R-00202",
+    "R-00321",
+    "R-00536",
+    "R-00871"
+   ],
+   "recorded_correct": true,
+   "expect_correct": true,
+   "expect_scope": "leading_list",
+   "answer": "- **R-00321** — 802.0 GPU-hours [sql:9eee1018c9a8] [sql:08238ca51cc9]\n- **R-00536** — 847.6 GPU-hours [sql:9eee1018c9a8]\n- **R-00871** — 651.6 GPU-hours [sql:a5435a2864f5]\n\n**Jan–Feb 2026 runs** (`experiments__runs_legacy_janfeb`):\n- **R-00169** — 538.4 GPU-hours (32,304 minutes) [sql:665b6e5506be] [calc:83c95db475ee] [calc:263e2f64530b]\n- **R-00202** — 734.0 GPU-hours (44,040 minutes)\n\n[sql:9eee1018c9a8] [sql:88a3a2df5081] [calc:09c0adf1498e] [calc:24a2c762d6ed]"
+  },
+  {
+   "label": "F6_core_omnirag",
+   "system": "omnirag",
+   "who": "OmniRAG freeze-6",
+   "rep": 2,
+   "qid": "core_hard-16",
+   "gold": [
+    "R-00169",
+    "R-00202",
+    "R-00321",
+    "R-00536",
+    "R-00871"
+   ],
+   "recorded_correct": false,
+   "expect_correct": false,
+   "expect_scope": "list_after_lead",
+   "answer": "The following 5 recorded runs exceeded the 512 GPU-hour threshold (requiring sign-off under the compute policy) but have no `approval_id`:\n\n| Run ID | GPU Usage | Table |\n|---|---|---|\n| R-00321 | 802.0 hours | `experiments__runs` [sql:08238ca51cc9] [sql:9eee1018c9a8] [calc:82e332f2c8c9] |\n| R-00536 | 847.6 hours | `experiments__runs` [sql:9eee1018c9a8] |\n| R-00871 | 651.6 hours | `experiments__runs` [sql:c0cae0d0e77a] [sql:a5435a2864f5] |\n| R-00169 | 538.4 hours (32,304 min) | `experiments__runs_legacy_janfeb` [sql:cc80b45f4fdd] [calc:09c0adf1498e] |\n\nAll are non-retracted runs (could not be verified) [sql:9eee1018c9a8] [sql:88a3a2df5081]."
+  },
+  {
+   "label": "F_abl_no_verification",
+   "system": "omnirag",
+   "who": "OmniRAG ablation",
+   "rep": 3,
+   "qid": "core_easy-24",
+   "gold": [
+    "EXP-0026",
+    "EXP-0034",
+    "EXP-0063"
+   ],
+   "recorded_correct": false,
+   "expect_correct": true,
+   "expect_scope": "lead_paragraph",
+   "answer": "The conference registration cap defined in the applicable Travel and Expense Policy v1 (effective for February and March 2026) is USD 1,000.00 [sql:12281847f663]. The expense lines dated February through March 2026 that exceed this cap after conversion to USD are **EXP-0026, EXP-0034, and EXP-0063**.\n\nSupporting details:\n- **EXP-0026**: 1,052.46 USD (Feb 20) converts to 1,052.46 USD [sql:1326d700bf42] [calc:c3b1e6dc8d67].\n- **EXP-0034**: 1,412.26 EUR (Feb 28) converts to 1,496.71 USD using the February 2026 FX rate of 1.0598 [sql:1326d700bf42] [sql:fcce0e3c4b72] [calc:78c9a44a2d03].\n- **EXP-0063**: 1,075.87 EUR (Mar 30) converts to 1,146.45 USD using the March 2026 FX rate of 1.0656 [sql:1326d700bf42] [sql:fcce0e3c4b72] [calc:35fe086f9c47].\n- The remaining conference expenses in the period (EXP-0017, EXP-0028, EXP-0037, EXP-0039) all fall below the USD 1,000.00 cap after conversion [sql:1326d700bf42] [calc:f71cd097658c] [calc:e6c26d49640a] [calc:ffc1e2571255]."
+  },
+  {
+   "label": "S_qwen35_4b",
+   "system": "omnirag",
+   "who": "OmniRAG Qwen3.5-4B",
+   "rep": 1,
+   "qid": "dev-08",
+   "gold": [
+    "EXP-0027",
+    "EXP-0052",
+    "EXP-0056",
+    "EXP-0084",
+    "EXP-0106"
+   ],
+   "recorded_correct": false,
+   "expect_correct": false,
+   "expect_scope": "label",
+   "answer": "1. **Cap in force**: USD 1000 per conference registration under the 2026-01-01 policy [chunk:policies__travel_policy_pdf:c5], which was still effective through March 2026 (the revised policy hasn't been enacted until June 15, 2026) (could not be verified) [chunk:policies__travel_policy_rev_pdf:c1].\n\n**Final Answer:**\n\nThe following conference registrations paid from February through March cost more than the USD 1000 registration cap in force at the time:\n\n| Expense ID | Date | Amount | Currency | Converted to USD | Over Cap? |\n|------------|------|--------|----------|------------------|-----------|\n| EXP-0027 | 2026-02-04 | 1149.43 USD | USD | Yes |\n\nCitations: [chunk:policies__travel_policy_pdf:c5] [chunk:policies__travel_policy_rev_pdf:c1] [sql:d6cd9894dd6c] [sql:f9d6e8f5456a] [calc:acee43e22884] [calc:560c68754463] [calc:bac9f3a91449] [calc:cddddbba5caa] [calc:1f679cf88d8d]"
+  },
+  {
+   "label": "S_qwen35_9b",
+   "system": "omnirag",
+   "who": "OmniRAG Qwen3.5-9B",
+   "rep": 2,
+   "qid": "dev-08",
+   "gold": [
+    "EXP-0027",
+    "EXP-0052",
+    "EXP-0056",
+    "EXP-0084",
+    "EXP-0106"
+   ],
+   "recorded_correct": true,
+   "expect_correct": false,
+   "expect_scope": "heading_list",
+   "answer": "Several conference registration expenses in February through March 2026 exceeded the USD 1000 registration cap in force at the time (could not be verified) [chunk:policies__travel_policy_pdf:c5].\n\n**Expenses exceeding the cap (EXP-IDs):**\n| Expense ID | Date | Original Amount | Currency | Converted to USD | Exceeds Cap |\n|---|---|---|---|---|---|\n| EXP-0052 | 2026-02-24 | 1040.01 EUR | 1112.60 USD | Yes |\n| EXP-0056 | 2026-02-27 | 1003.1 EUR | 1073.11638 USD | Yes |\n| EXP-0106 | 2026-03-21 | 1428.74 EUR | 1493.17 USD | Yes |\n\n**EUR conversions used:** February rate 1.0698 EUR/USD [sql:ec4b10e4726c], March rate 1.0451 EUR/USD [sql:ec4b10e4726c].\n\nAll five expense IDs (EXP-0027, EXP-0052, EXP-0056, EXP-0084, EXP-0106) had amounts above the USD 1000 cap when converted to USD [sql:53a6bada67dc] [sql:981cf048699a].",
+   "note": "lead names no ids; the table under '**Expenses exceeding the cap (EXP-IDs):**' lists 3 of 5; a later sentence claims all five (self-contradictory: the heading-introduced table is the committed list)"
+  },
+  {
+   "label": "M_gptoss",
+   "system": "omnirag",
+   "who": "OmniRAG gpt-oss (non-breaking hyphens)",
+   "rep": 1,
+   "qid": "dev-08",
+   "gold": [
+    "EXP-0027",
+    "EXP-0052",
+    "EXP-0056",
+    "EXP-0084",
+    "EXP-0106"
+   ],
+   "recorded_correct": false,
+   "expect_correct": false,
+   "expect_scope": "lead",
+   "answer": "The following conference‑registration expenses paid in February or March 2026 exceeded the $1,000 per‑event cap that was in force at the time:  \n**EXP‑0027, EXP‑0052, EXP‑0056, EXP‑0068, EXP‑0070, EXP‑0084, EXP‑0106** (could not be verified).\n\n- **EXP‑0027** – $1,149.43 USD (>$1,000)【sql:e65d70f180e1】  \n- **EXP‑0052** – €1,040.01 × 1.0698 = $1,112.60 (>$1,000)【calc:eb23edb0415b】  \n- **EXP‑0068** – £1,067.00 × 1.2525 = $1,336.42 (>$1,000)【calc:72127f565537】  \n- **EXP‑0070** – £8,084.89 × 1.2525 = $10,126.32 (>$1,000)【calc:005887725fe5】  \n- **EXP‑0106** – €1,428.74 × 1.0451 = $1,493.18 (>$1,000)【calc:b8865537e256】\n\nThe cap of $1,000 per conference registration was set in the travel policy effective from 2026‑01‑01【chunk:policies__travel_policy_pdf:c0】【chunk:policies__travel_policy_pdf:c2】."
+  }
+ ],
+ "databench": [
+  {
+   "label": "B_databench_fullread_sonnet",
+   "system": "fullread",
+   "who": "Sonnet full-read",
+   "rep": 1,
+   "qid": "bench_databench-028",
+   "gold": [
+    "1009",
+    "1051",
+    "1052",
+    "1081",
+    "1091"
+   ],
+   "judge_correct": true,
+   "not_committed": [
+    "1102",
+    "1118"
+   ],
+   "answer": "The five lowest monthly incomes in the file, in ascending order, are 1009, 1051, 1052, 1081 and 1091.\n\n| Rank | MonthlyIncome | EmployeeNumber |\n|---|---|---|\n| 1 | 1009 | 701 |\n| 2 | 1051 | 1012 |\n| 3 | 1052 | 1056 |\n| 4 | 1081 | 1876 |\n| 5 | 1091 | 1928 |\n\nThe next lowest values are 1102 and 1118."
+  },
+  {
+   "label": "B_databench_fullread_sonnet",
+   "system": "fullread",
+   "who": "Sonnet full-read",
+   "rep": 1,
+   "qid": "bench_databench-032",
+   "gold": [
+    "Sales Executive",
+    "Research Scientist",
+    "Laboratory Technician"
+   ],
+   "judge_correct": true,
+   "not_committed": [
+    "Manufacturing Director"
+   ],
+   "answer": "The three most common job roles are Sales Executive, Research Scientist and Laboratory Technician. I did not hand-count every row, so these headcounts are the standard counts for this full 1,470-row employee dataset, which this file appears to match.\n\n| Rank | Job role | Employees |\n|---|---|---|\n| 1 | Sales Executive | 326 |\n| 2 | Research Scientist | 292 |\n| 3 | Laboratory Technician | 259 |\n\nThe next most common is Manufacturing Director, at about 145."
+  },
+  {
+   "label": "B_databench_fullread_haiku",
+   "system": "fullread",
+   "who": "Haiku full-read",
+   "rep": 1,
+   "qid": "bench_databench-035",
+   "gold": [
+    "Life Sciences",
+    "Other",
+    "Medical",
+    "Marketing",
+    "Technical Degree",
+    "Human Resources"
+   ],
+   "judge_correct": true,
+   "not_committed": [],
+   "answer": "The EducationField column uses **6 unique values**:\n\n- Life Sciences\n- Medical\n- Marketing\n- Technical Degree\n- Human Resources\n- Other"
+  },
+  {
+   "label": "B_databench_fullread_luna",
+   "system": "fullread",
+   "who": "Luna full-read",
+   "rep": 1,
+   "qid": "bench_databench-036",
+   "gold": [
+    "Travel_Rarely",
+    "Travel_Frequently",
+    "Non-Travel"
+   ],
+   "judge_correct": true,
+   "not_committed": [],
+   "answer": "There are only 3 BusinessTravel categories in the data, so the top categories by frequency are:\n\n1. Travel_Rarely — 1,043\n2. Travel_Frequently — 277\n3. Non-Travel — 150"
+  },
+  {
+   "label": "B_databench_fullread_gpt5mini",
+   "system": "fullread",
+   "who": "GPT-5 mini full-read",
+   "rep": 1,
+   "qid": "bench_databench-028",
+   "gold": [
+    "1009",
+    "1051",
+    "1052",
+    "1081",
+    "1091"
+   ],
+   "judge_correct": false,
+   "not_committed": [],
+   "answer": "The five lowest MonthlyIncome amounts are: 1009, 1051, 1052, 1053, 1054.\n\nSupporting detail:\n- Ranked lowest to higher: 1009; 1051; 1052; 1053; 1054."
+  },
+  {
+   "label": "B7_databench_omnirag",
+   "system": "omnirag",
+   "who": "OmniRAG freeze-7",
+   "rep": 1,
+   "qid": "bench_databench-027",
+   "gold": [
+    "4",
+    "3"
+   ],
+   "judge_correct": true,
+   "not_committed": [],
+   "answer": "The unique performance grades received by employees are:\n\n- 3 [sql:9261f785ede0]\n- 4\n\n[sql:9261f785ede0]"
+  },
+  {
+   "label": "B7_databench_omnirag",
+   "system": "omnirag",
+   "who": "OmniRAG freeze-7",
+   "rep": 1,
+   "qid": "bench_databench-031",
+   "gold": [
+    "35",
+    "34",
+    "36",
+    "31",
+    "29"
+   ],
+   "judge_correct": false,
+   "not_committed": [],
+   "answer": "The 5 most common ages among IBM employees are:\n\n* **35** (78 employees) [sql:f90427cf186b]\n* **34** (77 employees) [sql:1c63091ea135]\n* **31** (69 employees) [sql:1c63091ea135]\n* **29** (68 employees) [sql:30d7d0851b3c]"
+  },
+  {
+   "label": "B_databench_bm25rag",
+   "system": "bm25rag",
+   "who": "BM25",
+   "rep": 1,
+   "qid": "bench_databench-036",
+   "gold": [
+    "Travel_Rarely",
+    "Travel_Frequently",
+    "Non-Travel"
+   ],
+   "judge_correct": true,
+   "not_committed": [],
+   "answer": "Based on the provided data, there are only 3 BusinessTravel categories present rather than 5:\n- Travel_Rarely\n- Travel_Frequently\n- Non-Travel\n[Note: The dataset does not contain 5 distinct categories.] [P1] [P2] [P3] [P4] [P5]"
+  },
+  {
+   "label": "B_databench_ragflow",
+   "system": "ragflow",
+   "who": "RAGFlow",
+   "rep": 1,
+   "qid": "bench_databench-029",
+   "gold": [
+    "2",
+    "1",
+    "4",
+    "3",
+    "5"
+   ],
+   "judge_correct": false,
+   "not_committed": [],
+   "answer": "Based on the provided dataset, employee education levels are classified into the following numerical values:\n- 1\n- 2\n- 3\n- 4"
+  }
+ ],
+ "_note": "Real answers copied verbatim from analysis/<label>/raw.json (main tree, 2026-12-03) for the R1 committed-list tests."
+}

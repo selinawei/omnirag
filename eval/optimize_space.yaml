@@ -1,0 +1,21 @@
+# Search space of the dev-set optimizer (eval/optimize.py): the only config keys a proposed patch may set, each with
+# its type and range. Verification is never in it (verification cannot be traded for accuracy or latency); the loader
+# refuses a space that lists verify.*, components.verification, roles, endpoints, budget or judge keys.
+# type: int | float | bool | choice. `reingest: true` keys change what ingestion stores (a new index per corpus) and
+# are proposable only with --allow-reingest.
+max_keys_per_patch: 3
+keys:
+  retrieval.top_k: {type: int, min: 2, max: 20}
+  retrieval.chunk_words: {type: int, min: 100, max: 800, reingest: true}
+  retrieval.overlap_words: {type: int, min: 0, max: 200, reingest: true}
+  retrieval.w_bm25: {type: float, min: 0.0, max: 3.0}
+  retrieval.w_dense: {type: float, min: 0.0, max: 3.0}
+  retrieval.rrf_k: {type: int, min: 1, max: 200}
+  agent.search_max_k: {type: int, min: 4, max: 20}
+  limits.main_turns: {type: int, min: 4, max: 20}
+  limits.node_steps: {type: int, min: 2, max: 12}
+  limits.plan_concurrency: {type: int, min: 1, max: 4}
+  limits.subagent_steps: {type: int, min: 2, max: 12}
+  limits.reflection_rounds: {type: int, min: 0, max: 4}
+  prompts.variant: {type: choice, values: [default, minimal]}
+  components.subagents: {type: bool}

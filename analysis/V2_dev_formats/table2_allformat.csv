@@ -1,0 +1,6 @@
+system,group,name,text_readable_without_parser,n,n_results,accuracy,acc_ci_lo,acc_ci_hi,accuracy_secondary,judge_unusable_answers,judge_needed
+omnirag,dev_formats,all,,8,8,0.5,0.125,0.875,0.5,0,1
+omnirag,dev_formats,bib,True,2,2,0.5,0.0,1.0,0.5,0,1
+omnirag,dev_formats,ics,True,2,2,0.0,0.0,0.0,0.0,0,0
+omnirag,dev_formats,srt,True,2,2,1.0,1.0,1.0,1.0,0,0
+omnirag,dev_formats,vcf,True,2,2,0.5,0.0,1.0,0.5,0,0

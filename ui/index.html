@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>OmniRAG</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/ui/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-row">
+    <h1>OmniRAG</h1>
+    <nav class="tabs" role="tablist" aria-label="Views">
+      <button type="button" role="tab" id="tab-ask" aria-controls="view-ask" aria-selected="true">Ask</button>
+      <button type="button" role="tab" id="tab-replay" aria-controls="view-replay" aria-selected="false" tabindex="-1">Replay</button>
+    </nav>
+  </div>
+  <p class="tagline">Answers questions over a team's files (tables, documents, images) and checks every claim against
+    the evidence it cites.</p>
+  <ul class="legend" aria-label="Claim status legend">
+    <li class="s-verified"><span class="icon" aria-hidden="true">✓</span>verified</li>
+    <li class="s-revised"><span class="icon" aria-hidden="true">✎</span>revised</li>
+    <li class="s-unchecked"><span class="icon" aria-hidden="true">○</span>unchecked</li>
+    <li class="s-removed"><span class="icon" aria-hidden="true">✕</span>removed</li>
+  </ul>
+</header>
+
+<main>
+  <section id="view-ask" role="tabpanel" aria-labelledby="tab-ask">
+    <div id="intro" class="intro">
+      <p>Ask a question about the indexed files. Each sentence of the answer is a claim, marked with its
+        verification status. Click a numbered citation to see the evidence, or open <em>Process</em> to see how the
+        answer was found and checked.</p>
+      <p id="corpus" class="muted"></p>
+    </div>
+    <div id="log" aria-live="polite"></div>
+  </section>
+
+  <section id="view-replay" role="tabpanel" aria-labelledby="tab-replay" hidden>
+    <div class="replay-load">
+      <div class="field-row">
+        <label for="run-select">Saved run</label>
+        <select id="run-select"><option value="">(loading runs…)</option></select>
+        <button type="button" id="run-load" class="btn">Load</button>
+      </div>
+      <div class="field-row files">
+        <label>Or open files
+          <input type="file" id="trace-file" accept=".jsonl,.json,.txt" aria-label="trace.jsonl file">
+        </label>
+        <label>Result JSON (optional)
+          <input type="file" id="result-file" accept=".json,.jsonl" multiple aria-label="saved result JSON files">
+        </label>
+      </div>
+      <p id="replay-status" class="muted" role="status"></p>
+    </div>
+
+    <div id="replay-body" hidden>
+      <div class="field-row">
+        <label for="qid-select">Question</label>
+        <select id="qid-select"></select>
+      </div>
+      <div class="stepper" role="group" aria-label="Replay controls">
+        <button type="button" class="btn" id="step-first" aria-label="First step">⏮</button>
+        <button type="button" class="btn" id="step-prev" aria-label="Previous step">◀ Prev</button>
+        <span id="step-pos" class="step-pos" aria-live="polite"></span>
+        <button type="button" class="btn" id="step-next" aria-label="Next step">Next ▶</button>
+        <button type="button" class="btn" id="step-last" aria-label="Last step">⏭</button>
+        <button type="button" class="btn" id="step-play" aria-pressed="false">Play</button>
+        <input type="range" id="step-range" min="0" max="0" value="0" aria-label="Step">
+      </div>
+      <div class="replay-grid">
+        <div>
+          <h2 class="section-title">Step graph</h2>
+          <div id="replay-graph" class="graph"></div>
+        </div>
+        <div>
+          <h2 class="section-title">Current step</h2>
+          <div id="replay-current" class="current-step"></div>
+        </div>
+      </div>
+      <h2 class="section-title">Answer</h2>
+      <div id="replay-answer"></div>
+    </div>
+  </section>
+</main>
+
+<form id="composer" class="composer" autocomplete="off">
+  <div class="composer-row">
+    <label for="question" class="sr-only">Question</label>
+    <textarea id="question" rows="1" placeholder="Ask about the files… (Enter to send, Shift+Enter for a new line)"></textarea>
+    <label for="mode" class="sr-only">Mode</label>
+    <select id="mode" title="Fast answers directly; thorough adds a self-check pass (slower).">
+      <option value="fast">Fast</option>
+      <option value="thorough">Thorough</option>
+    </select>
+    <button type="submit" id="send" class="btn primary">Ask</button>
+    <button type="button" id="reset" class="btn" title="Start a new conversation">New</button>
+  </div>
+</form>
+
+<script src="/ui/app.js"></script>
+</body>
+</html>

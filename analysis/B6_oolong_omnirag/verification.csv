@@ -1,0 +1,3 @@
+system,group,results,n_draft,accuracy_draft,draft_ci_lo,draft_ci_hi,accuracy_final,final_ci_lo,final_ci_hi,n_questions,diff_final_minus_draft,ci_lo,ci_hi,wrong_to_right,right_to_wrong,same,mcnemar_p,draft_needs_judge
+omnirag,all,150,150,1.0,1.0,1.0,0.9733,0.9467,0.9933,150,-0.0267,-0.0533,-0.0067,0,4,146,0.125,0
+omnirag,set:bench_oolong,150,150,1.0,1.0,1.0,0.9733,0.9467,0.9933,150,-0.0267,-0.0533,-0.0067,0,4,146,0.125,0

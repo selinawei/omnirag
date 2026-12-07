@@ -1,0 +1,195 @@
+{"id": "bench_databench-001", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "Is our average employee older than 35?"}
+{"id": "bench_databench-002", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "Is the most frequent travel value rarely traveling?"}
+{"id": "bench_databench-003", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "Is the highest DailyRate equal to 1499?"}
+{"id": "bench_databench-004", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "Is the highest DailyRate negative?"}
+{"id": "bench_databench-005", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "Is our research dept bigger than sales?"}
+{"id": "bench_databench-006", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "Is the highest rating given to any performance to 4?"}
+{"id": "bench_databench-007", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "Are there more employees who travel frequently than those who work in the HR department?"}
+{"id": "bench_databench-008", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "Is the average MonthlyIncome of employees affected by attrition less than those not affected?"}
+{"id": "bench_databench-009", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "Is the standard number of working hours the same across all employees?"}
+{"id": "bench_databench-010", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "What is the most common role?"}
+{"id": "bench_databench-011", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "Which department has the highest average YearsAtCompany?"}
+{"id": "bench_databench-012", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "What is the least common marital status?"}
+{"id": "bench_databench-013", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "What is the most frequent field of education for our employees?"}
+{"id": "bench_databench-014", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "Which travel category has the highest average income?"}
+{"id": "bench_databench-015", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "Which gender is most satisfied with the job on average?"}
+{"id": "bench_databench-016", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "What is the most common score given work and life balance?"}
+{"id": "bench_databench-017", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "Which EducationField do we employ the least?"}
+{"id": "bench_databench-018", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "What is the average age of our employees?"}
+{"id": "bench_databench-019", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "What is the total number of different job roles offered by IBM?"}
+{"id": "bench_databench-020", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "What is the maximum years someone has been at IBM?"}
+{"id": "bench_databench-021", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "What is the median monthly income of our employees?"}
+{"id": "bench_databench-022", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "What is the sum of the miles employees have to travel to get to work?"}
+{"id": "bench_databench-023", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "What is the average number of total working years for employees who are working in sales?"}
+{"id": "bench_databench-024", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "How many employees rate their satisfaction with their environment with a score of 4?"}
+{"id": "bench_databench-025", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "What is the range (max - min) of YearsSinceLastPromotion?"}
+{"id": "bench_databench-026", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "What is the longest time someone has been without a promotion?"}
+{"id": "bench_databench-027", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "List the unique different grades received by anyone for their performance."}
+{"id": "bench_databench-028", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "List the amounts of the lowest 5 monthly incomes."}
+{"id": "bench_databench-029", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "List all the different education levels of our employees can be classified into."}
+{"id": "bench_databench-030", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "List the top 5 highest PercentSalaryHike values. The answer is a list with five values, even if they are repeated."}
+{"id": "bench_databench-031", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "List the 5 most common ages of our employees."}
+{"id": "bench_databench-032", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "List the top 3 most common job roles our company has."}
+{"id": "bench_databench-033", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "List the 2 departments that employ the most people."}
+{"id": "bench_databench-034", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "List the different marital status values in our database."}
+{"id": "bench_databench-035", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "List all the different (unique) values we use to classify the field of education of our employees."}
+{"id": "bench_databench-036", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "List the top 5 BusinessTravel categories."}
+{"id": "bench_databench-037", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "List all the unique possible values overtime can take."}
+{"id": "bench_databench-038", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "List the 4 most common JobLevels."}
+{"id": "bench_databench-039", "set": "bench_databench", "corpus": "databench_ibm_hr", "question": "List the 3 most common JobLevels."}
+{"id": "bench_databench-040", "set": "bench_databench", "corpus": "databench_stroke", "question": "Is it true that the oldest person in the dataset has a stroke?"}
+{"id": "bench_databench-041", "set": "bench_databench", "corpus": "databench_stroke", "question": "Do all smokers have hypertension?"}
+{"id": "bench_databench-042", "set": "bench_databench", "corpus": "databench_stroke", "question": "Are all people with heart diseases married?"}
+{"id": "bench_databench-043", "set": "bench_databench", "corpus": "databench_stroke", "question": "Is the average glucose level higher for males than females?"}
+{"id": "bench_databench-044", "set": "bench_databench", "corpus": "databench_stroke", "question": "How many people in the dataset have a stroke?"}
+{"id": "bench_databench-045", "set": "bench_databench", "corpus": "databench_stroke", "question": "What is the average age of people who smoke?"}
+{"id": "bench_databench-046", "set": "bench_databench", "corpus": "databench_stroke", "question": "What is the highest glucose level recorded in the dataset?"}
+{"id": "bench_databench-047", "set": "bench_databench", "corpus": "databench_stroke", "question": "How many unique 'work_type' categories are there in the dataset?"}
+{"id": "bench_databench-048", "set": "bench_databench", "corpus": "databench_stroke", "question": "What is the most common work type among stroke patients?"}
+{"id": "bench_databench-049", "set": "bench_databench", "corpus": "databench_stroke", "question": "What is the smoking status of the youngest person in the dataset?"}
+{"id": "bench_databench-050", "set": "bench_databench", "corpus": "databench_stroke", "question": "What is the residence type of the person with the highest BMI?"}
+{"id": "bench_databench-051", "set": "bench_databench", "corpus": "databench_stroke", "question": "What is the gender of the person with the lowest glucose level?"}
+{"id": "bench_databench-052", "set": "bench_databench", "corpus": "databench_stroke", "question": "What are the top 3 work types among people with heart diseases?"}
+{"id": "bench_databench-053", "set": "bench_databench", "corpus": "databench_stroke", "question": "What are the 5 most common smoking statuses among people with a stroke?"}
+{"id": "bench_databench-054", "set": "bench_databench", "corpus": "databench_stroke", "question": "What are the top 2 residence types of people with hypertension?"}
+{"id": "bench_databench-055", "set": "bench_databench", "corpus": "databench_stroke", "question": "What are the top 2 work types among people who have never married?"}
+{"id": "bench_databench-056", "set": "bench_databench", "corpus": "databench_stroke", "question": "What are the oldest 5 ages of people with strokes?"}
+{"id": "bench_databench-057", "set": "bench_databench", "corpus": "databench_stroke", "question": "What are the 3 lowest BMIs among people who smoke?"}
+{"id": "bench_databench-058", "set": "bench_databench", "corpus": "databench_stroke", "question": "What are the top 4 glucose levels of people who have heart diseases?"}
+{"id": "bench_databench-059", "set": "bench_databench", "corpus": "databench_stroke", "question": "What are the 6 highest ages of people who have never married?"}
+{"id": "bench_databench-060", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "Is there any customer with a PhD education level?"}
+{"id": "bench_databench-061", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "Do we have any customers who are married?"}
+{"id": "bench_databench-062", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "Is there any customer with income higher than 100000?"}
+{"id": "bench_databench-063", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "Has any customer made more than 10 web purchases?"}
+{"id": "bench_databench-064", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "How many customers do we have in the dataset?"}
+{"id": "bench_databench-065", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "What's the average income of our customers?"}
+{"id": "bench_databench-066", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "What's the maximum number of web purchases made by a customer?"}
+{"id": "bench_databench-067", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "What's the minimum recency of purchase among the customers?"}
+{"id": "bench_databench-068", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "What's the most common education level among our customers?"}
+{"id": "bench_databench-069", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "What's the most common marital status among our customers?"}
+{"id": "bench_databench-070", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "Who is the customer with the highest income?"}
+{"id": "bench_databench-071", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "Who is the customer with the most recent purchase?"}
+{"id": "bench_databench-072", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "Who are the 3 customers with the highest income?"}
+{"id": "bench_databench-073", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "What are the 2 most common education levels among our customers?"}
+{"id": "bench_databench-074", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "What are the 3 most common marital statuses among our customers?"}
+{"id": "bench_databench-075", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "Who are the 3 customers with the most web purchases?"}
+{"id": "bench_databench-076", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "What are the top 3 income values among our customers?"}
+{"id": "bench_databench-077", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "What are the top 2 recency values among our customers?"}
+{"id": "bench_databench-078", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "What are the bottom 3 income values among our customers?"}
+{"id": "bench_databench-079", "set": "bench_databench", "corpus": "databench_delicatessen", "question": "What are the bottom 2 recency values among our customers?"}
+{"id": "bench_databench-080", "set": "bench_databench", "corpus": "databench_professional", "question": "Is the maximum level of Extraversion greater than the maximum level of Agreeableness?"}
+{"id": "bench_databench-081", "set": "bench_databench", "corpus": "databench_professional", "question": "Is the profession with the highest Openness the same as the profession with the highest Conscientousness?"}
+{"id": "bench_databench-082", "set": "bench_databench", "corpus": "databench_professional", "question": "Does the profession with the lowest Emotional_Range also have the lowest level of Conversation?"}
+{"id": "bench_databench-083", "set": "bench_databench", "corpus": "databench_professional", "question": "Is the average level of Openness to Change higher than the average level of Hedonism?"}
+{"id": "bench_databench-084", "set": "bench_databench", "corpus": "databench_professional", "question": "What is the maximum value of Self-enhancement across all professions?"}
+{"id": "bench_databench-085", "set": "bench_databench", "corpus": "databench_professional", "question": "How many professions have an Emotional_Range above 0.5?"}
+{"id": "bench_databench-086", "set": "bench_databench", "corpus": "databench_professional", "question": "What is the average Extraversion level for the profession with the highest number of records (n)?"}
+{"id": "bench_databench-087", "set": "bench_databench", "corpus": "databench_professional", "question": "What is the minimum level of Self-transcendence?"}
+{"id": "bench_databench-088", "set": "bench_databench", "corpus": "databench_professional", "question": "What profession has the highest level of Conscientiousness?"}
+{"id": "bench_databench-089", "set": "bench_databench", "corpus": "databench_professional", "question": "What is the profession with the lowest level of Hedonism?"}
+{"id": "bench_databench-090", "set": "bench_databench", "corpus": "databench_professional", "question": "Which profession has the highest Emotional_Range?"}
+{"id": "bench_databench-091", "set": "bench_databench", "corpus": "databench_professional", "question": "What is the profession with the highest number of records (n)?"}
+{"id": "bench_databench-092", "set": "bench_databench", "corpus": "databench_professional", "question": "What are the top 3 professions with the highest Openness?"}
+{"id": "bench_databench-093", "set": "bench_databench", "corpus": "databench_professional", "question": "Which are the bottom 4 professions in terms of Agreeableness?"}
+{"id": "bench_databench-094", "set": "bench_databench", "corpus": "databench_professional", "question": "List the top 5 professions with the highest Conversation levels."}
+{"id": "bench_databench-095", "set": "bench_databench", "corpus": "databench_professional", "question": "Name the bottom 2 professions in terms of Self-enhancement."}
+{"id": "bench_databench-096", "set": "bench_databench", "corpus": "databench_professional", "question": "What are the top 3 values of Openness to Change across all professions?"}
+{"id": "bench_databench-097", "set": "bench_databench", "corpus": "databench_professional", "question": "List the bottom 4 Emotional_Range values."}
+{"id": "bench_databench-098", "set": "bench_databench", "corpus": "databench_professional", "question": "What are the highest 5 levels of Extraversion?"}
+{"id": "bench_databench-099", "set": "bench_databench", "corpus": "databench_professional", "question": "Name the lowest 6 levels of Self-transcendence."}
+{"id": "bench_databench-100", "set": "bench_databench", "corpus": "databench_bank", "question": "Does the dataset contain customers who are under the age of 18?"}
+{"id": "bench_databench-101", "set": "bench_databench", "corpus": "databench_bank", "question": "Are there any customers with a total transaction amount of zero?"}
+{"id": "bench_databench-102", "set": "bench_databench", "corpus": "databench_bank", "question": "Does the dataset include customers with a credit limit exceeding $50,000?"}
+{"id": "bench_databench-103", "set": "bench_databench", "corpus": "databench_bank", "question": "Are there any customers in the dataset who are inactive for more than 12 months?"}
+{"id": "bench_databench-104", "set": "bench_databench", "corpus": "databench_bank", "question": "What is the highest credit limit in the dataset?"}
+{"id": "bench_databench-105", "set": "bench_databench", "corpus": "databench_bank", "question": "What is the maximum total transaction amount recorded?"}
+{"id": "bench_databench-106", "set": "bench_databench", "corpus": "databench_bank", "question": "What is the largest total revolving balance in the dataset?"}
+{"id": "bench_databench-107", "set": "bench_databench", "corpus": "databench_bank", "question": "What is the highest customer age in the dataset?"}
+{"id": "bench_databench-108", "set": "bench_databench", "corpus": "databench_bank", "question": "What is the most common level of education among the customers?"}
+{"id": "bench_databench-109", "set": "bench_databench", "corpus": "databench_bank", "question": "What is the most common income category of the customers?"}
+{"id": "bench_databench-110", "set": "bench_databench", "corpus": "databench_bank", "question": "Which gender is most represented among the customers?"}
+{"id": "bench_databench-111", "set": "bench_databench", "corpus": "databench_bank", "question": "What is the most common attrition flag value?"}
+{"id": "bench_databench-112", "set": "bench_databench", "corpus": "databench_bank", "question": "What are the top 3 most common education levels among the customers?"}
+{"id": "bench_databench-113", "set": "bench_databench", "corpus": "databench_bank", "question": "Which are 4 most frequent income categories?"}
+{"id": "bench_databench-114", "set": "bench_databench", "corpus": "databench_bank", "question": "Which are the top 3 most frequent income categories?"}
+{"id": "bench_databench-115", "set": "bench_databench", "corpus": "databench_bank", "question": "Which are the two most frequent income categories?"}
+{"id": "bench_databench-116", "set": "bench_databench", "corpus": "databench_bank", "question": "How old are the 5 oldest customers in the dataset?"}
+{"id": "bench_databench-117", "set": "bench_databench", "corpus": "databench_bank", "question": "What are the five customer IDs with the highest credit limit?"}
+{"id": "bench_databench-118", "set": "bench_databench", "corpus": "databench_bank", "question": "Who are the 6 customers with the highest total transaction amount?"}
+{"id": "bench_databench-119", "set": "bench_databench", "corpus": "databench_bank", "question": "Who are the six customer ids with the highest total revolving balance?"}
+{"id": "bench_databench-120", "set": "bench_databench", "corpus": "databench_bakery", "question": "Are all transactions IDs unique?"}
+{"id": "bench_databench-121", "set": "bench_databench", "corpus": "databench_bakery", "question": "Is there any transaction that took place during the night?"}
+{"id": "bench_databench-122", "set": "bench_databench", "corpus": "databench_bakery", "question": "Do all items have transactions recorded on weekdays?"}
+{"id": "bench_databench-123", "set": "bench_databench", "corpus": "databench_bakery", "question": "Are there any transactions recorded in the evening on weekends?"}
+{"id": "bench_databench-124", "set": "bench_databench", "corpus": "databench_bakery", "question": "How many unique items are there in the dataset?"}
+{"id": "bench_databench-125", "set": "bench_databench", "corpus": "databench_bakery", "question": "On how many different days were transactions recorded?"}
+{"id": "bench_databench-126", "set": "bench_databench", "corpus": "databench_bakery", "question": "What's the highest transaction number?"}
+{"id": "bench_databench-127", "set": "bench_databench", "corpus": "databench_bakery", "question": "How many different IDs are there in the transactions that were made during the afternoon?"}
+{"id": "bench_databench-128", "set": "bench_databench", "corpus": "databench_bakery", "question": "Which day period has the highest number of unique transaction IDs?"}
+{"id": "bench_databench-129", "set": "bench_databench", "corpus": "databench_bakery", "question": "On weekdays, what's the most commonly bought item?"}
+{"id": "bench_databench-130", "set": "bench_databench", "corpus": "databench_bakery", "question": "What's the least popular item bought during weekdays?"}
+{"id": "bench_databench-131", "set": "bench_databench", "corpus": "databench_bakery", "question": "During which period of the day is Brownie\" most frequently bought?\""}
+{"id": "bench_databench-132", "set": "bench_databench", "corpus": "databench_bakery", "question": "List the top 3 items most frequently bought in the morning."}
+{"id": "bench_databench-133", "set": "bench_databench", "corpus": "databench_bakery", "question": "Name the top 2 most purchased during the afternoon."}
+{"id": "bench_databench-134", "set": "bench_databench", "corpus": "databench_bakery", "question": "Identify the top 2 items sold on weekends. If a tie then sort alphabetical."}
+{"id": "bench_databench-135", "set": "bench_databench", "corpus": "databench_bakery", "question": "What are the 4 items that were bought two times in the evening?"}
+{"id": "bench_databench-136", "set": "bench_databench", "corpus": "databench_bakery", "question": "Which are the 4 transaction numbers with the most items bought?"}
+{"id": "bench_databench-137", "set": "bench_databench", "corpus": "databench_bakery", "question": "Identify the highest 5 transaction numbers."}
+{"id": "bench_databench-138", "set": "bench_databench", "corpus": "databench_bakery", "question": "List the highest 4 transaction numbers during which 'Bread' was purchased."}
+{"id": "bench_databench-139", "set": "bench_databench", "corpus": "databench_bakery", "question": "Name the lowest 2 transaction numbers where purchases were made in the morning."}
+{"id": "bench_databench-140", "set": "bench_databench", "corpus": "databench_telco", "question": "Are there more than 2000 customers with a monthly charge higher than $80?"}
+{"id": "bench_databench-141", "set": "bench_databench", "corpus": "databench_telco", "question": "Do all customers have phone service?"}
+{"id": "bench_databench-142", "set": "bench_databench", "corpus": "databench_telco", "question": "Are there any customers with no internet service?"}
+{"id": "bench_databench-143", "set": "bench_databench", "corpus": "databench_telco", "question": "Are there any customers who are senior citizens and have dependents?"}
+{"id": "bench_databench-144", "set": "bench_databench", "corpus": "databench_telco", "question": "How many unique customers are there in the dataset?"}
+{"id": "bench_databench-145", "set": "bench_databench", "corpus": "databench_telco", "question": "What's the highest monthly charge?"}
+{"id": "bench_databench-146", "set": "bench_databench", "corpus": "databench_telco", "question": "What's the total number of customers?"}
+{"id": "bench_databench-147", "set": "bench_databench", "corpus": "databench_telco", "question": "What's the longest tenure?"}
+{"id": "bench_databench-148", "set": "bench_databench", "corpus": "databench_telco", "question": "What's the most common payment method?"}
+{"id": "bench_databench-149", "set": "bench_databench", "corpus": "databench_telco", "question": "What's the most common contract type?"}
+{"id": "bench_databench-150", "set": "bench_databench", "corpus": "databench_telco", "question": "Which customer has the highest total charge?"}
+{"id": "bench_databench-151", "set": "bench_databench", "corpus": "databench_telco", "question": "Which customer has the highest monthly charge?"}
+{"id": "bench_databench-152", "set": "bench_databench", "corpus": "databench_telco", "question": "What are the top 3 most common internet services?"}
+{"id": "bench_databench-153", "set": "bench_databench", "corpus": "databench_telco", "question": "Name the 4 most common payment methods."}
+{"id": "bench_databench-154", "set": "bench_databench", "corpus": "databench_telco", "question": "What are the 2 most common types of contract?"}
+{"id": "bench_databench-155", "set": "bench_databench", "corpus": "databench_telco", "question": "What are the 2 most common services for which customers have multiple lines?"}
+{"id": "bench_databench-156", "set": "bench_databench", "corpus": "databench_telco", "question": "What are the 5 highest total charges?"}
+{"id": "bench_databench-157", "set": "bench_databench", "corpus": "databench_telco", "question": "What are the 4 highest monthly charges?"}
+{"id": "bench_databench-158", "set": "bench_databench", "corpus": "databench_telco", "question": "What are the 6 longest tenures?"}
+{"id": "bench_databench-159", "set": "bench_databench", "corpus": "databench_telco", "question": "What are the 3 shortest tenures?"}
+{"id": "bench_databench-160", "set": "bench_databench", "corpus": "databench_nba", "question": "Is there a player with exactly a thousand total points in a given season? Answer True or False"}
+{"id": "bench_databench-161", "set": "bench_databench", "corpus": "databench_nba", "question": "Is there a season where any player scored more than 3000 points? Answer True or False"}
+{"id": "bench_databench-162", "set": "bench_databench", "corpus": "databench_nba", "question": "Did any player not miss any free throws in a single season? Answer True or False"}
+{"id": "bench_databench-163", "set": "bench_databench", "corpus": "databench_nba", "question": "Is there a team that had a player scoring exactly 2k points in one season? Answer True or False"}
+{"id": "bench_databench-164", "set": "bench_databench", "corpus": "databench_nba", "question": "Is there any player with a number of rebounds better than 500 in a single season? Answer True or False"}
+{"id": "bench_databench-165", "set": "bench_databench", "corpus": "databench_nba", "question": "Did any player ever achieve more than 500 assists in one season? Answer True or False"}
+{"id": "bench_databench-166", "set": "bench_databench", "corpus": "databench_nba", "question": "Did any player play in every game of a season? Answer True or False"}
+{"id": "bench_databench-167", "set": "bench_databench", "corpus": "databench_nba", "question": "Is there any player with a field goal record for a given season/playoffs better than 9/10?"}
+{"id": "bench_databench-168", "set": "bench_databench", "corpus": "databench_nba", "question": "Which player scored the most points in the season that finished in 2013?"}
+{"id": "bench_databench-169", "set": "bench_databench", "corpus": "databench_nba", "question": "Which player scored the most points in the season that started in 2012?"}
+{"id": "bench_databench-170", "set": "bench_databench", "corpus": "databench_nba", "question": "Which team had the highest total points scored by its players?"}
+{"id": "bench_databench-171", "set": "bench_databench", "corpus": "databench_nba", "question": "What is the player name with the highest yet non-perfect free throw performance in the 2012-2013 year?"}
+{"id": "bench_databench-172", "set": "bench_databench", "corpus": "databench_nba", "question": "Which team had the most rebounds?"}
+{"id": "bench_databench-173", "set": "bench_databench", "corpus": "databench_nba", "question": "Who led in assists in the regular season that started in 2012?"}
+{"id": "bench_databench-174", "set": "bench_databench", "corpus": "databench_nba", "question": "Which player had the most steals in a given season?"}
+{"id": "bench_databench-175", "set": "bench_databench", "corpus": "databench_nba", "question": "What is the highest number of steals in a given season?"}
+{"id": "bench_databench-176", "set": "bench_databench", "corpus": "databench_nba", "question": "What is the total number of rebounds recorded in the dataset?"}
+{"id": "bench_databench-177", "set": "bench_databench", "corpus": "databench_nba", "question": "What is the total number of rebounds recorded in the dataset where the ball didn't change possession?"}
+{"id": "bench_databench-178", "set": "bench_databench", "corpus": "databench_nba", "question": "In what percentage of the rebounds recorded in the dataset did the ball remain on the same team? Answer with a number"}
+{"id": "bench_databench-179", "set": "bench_databench", "corpus": "databench_nba", "question": "How many games did the player with the most minutes played in a single season play in that season?"}
+{"id": "bench_databench-180", "set": "bench_databench", "corpus": "databench_nba", "question": "What is the record set for single-season assists within the dataset?"}
+{"id": "bench_databench-181", "set": "bench_databench", "corpus": "databench_nba", "question": "How many players played in the 2010-11 season?"}
+{"id": "bench_databench-182", "set": "bench_databench", "corpus": "databench_nba", "question": "How many players scored exactly 2000 points in a season?"}
+{"id": "bench_databench-183", "set": "bench_databench", "corpus": "databench_nba", "question": "What was the highest number of blocks by any player in a season?"}
+{"id": "bench_databench-184", "set": "bench_databench", "corpus": "databench_nba", "question": "List the three highest rebound totals by a single player in one season."}
+{"id": "bench_databench-185", "set": "bench_databench", "corpus": "databench_nba", "question": "What are the three highest total assist values in one season?"}
+{"id": "bench_databench-186", "set": "bench_databench", "corpus": "databench_nba", "question": "List the top 4 total point achieved by a single player in one season."}
+{"id": "bench_databench-187", "set": "bench_databench", "corpus": "databench_nba", "question": "List the three highest numbers of steals."}
+{"id": "bench_databench-188", "set": "bench_databench", "corpus": "databench_nba", "question": "List the top 3 block counts in the dataset."}
+{"id": "bench_databench-189", "set": "bench_databench", "corpus": "databench_nba", "question": "List the 5 players with the least games played."}
+{"id": "bench_databench-190", "set": "bench_databench", "corpus": "databench_nba", "question": "List the three players with the most rebounds."}
+{"id": "bench_databench-191", "set": "bench_databench", "corpus": "databench_nba", "question": "List the top 5 of teams with the highest total points overall."}
+{"id": "bench_databench-192", "set": "bench_databench", "corpus": "databench_nba", "question": "List the top 5 of teams with the highest total rebounds overall."}
+{"id": "bench_databench-193", "set": "bench_databench", "corpus": "databench_nba", "question": "List the 2 players with the most steals overall."}
+{"id": "bench_databench-194", "set": "bench_databench", "corpus": "databench_nba", "question": "List the three players with the highest blocks in a single season."}
+{"id": "bench_databench-195", "set": "bench_databench", "corpus": "databench_nba", "question": "List the top 4 players by assists in a single given season."}

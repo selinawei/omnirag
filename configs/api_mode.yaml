@@ -1,0 +1,4 @@
+# API mode: the answer, router, planner, reflect and verifier_num roles use openrouter_answer
+# (openai/gpt-6-luna), verifier_text uses openrouter_verifier (google/gemini-2.5-flash-lite). The endpoints and the
+# role map `roles.api` are defined in default.yaml; this overlay only selects them. Needs OPENROUTER_API_KEY.
+mode: api

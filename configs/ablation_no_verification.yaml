@@ -1,0 +1,4 @@
+# Ablation: no claim verification of the answer.
+# Overlay on default.yaml; flips this one switch only.
+components:
+  verification: false

@@ -1,0 +1,661 @@
+{
+ "revision": "e75d53add267d2f9cfa32efd65ad77f0807adfad",
+ "tokenizer": "tiktoken o200k_base (GPT-4o/GPT-5 family), measured 2026-12-03 on the CSV written by databench.write_table",
+ "tables": {
+  "001_Forbes": {
+   "parquet": 1129142,
+   "rows": 2668,
+   "cols": 17,
+   "chars": 1962205,
+   "o200k": 496311,
+   "questions": 25,
+   "null": 1
+  },
+  "002_Titanic": {
+   "parquet": 25613,
+   "rows": 887,
+   "cols": 8,
+   "chars": 48491,
+   "o200k": 23391,
+   "questions": 20,
+   "null": 0
+  },
+  "003_Love": {
+   "parquet": 30390,
+   "rows": 373,
+   "cols": 35,
+   "chars": 90898,
+   "o200k": 38199,
+   "questions": 20,
+   "null": 0
+  },
+  "004_Taxi": {
+   "parquet": 1917724,
+   "rows": 100000,
+   "cols": 20,
+   "chars": 11187579,
+   "o200k": 8499494,
+   "questions": 20,
+   "null": 0
+  },
+  "005_NYC": {
+   "parquet": 11812165,
+   "skipped": "parquet over 6 MB: the CSV is millions of characters, above every band"
+  },
+  "006_London": {
+   "parquet": 61947853,
+   "skipped": "parquet over 6 MB: the CSV is millions of characters, above every band"
+  },
+  "007_Fifa": {
+   "parquet": 1077758,
+   "rows": 14620,
+   "cols": 59,
+   "chars": 4155846,
+   "o200k": 2239672,
+   "questions": 20,
+   "null": 0
+  },
+  "008_Tornados": {
+   "parquet": 1199406,
+   "rows": 67558,
+   "cols": 14,
+   "chars": 5250245,
+   "o200k": 3690414,
+   "questions": 20,
+   "null": 0
+  },
+  "009_Central": {
+   "parquet": 664466,
+   "rows": 56245,
+   "cols": 6,
+   "chars": 2660697,
+   "o200k": 2006556,
+   "questions": 20,
+   "null": 0
+  },
+  "010_ECommerce": {
+   "parquet": 4481007,
+   "rows": 23486,
+   "cols": 10,
+   "chars": 8353565,
+   "o200k": 2140362,
+   "questions": 20,
+   "null": 0
+  },
+  "011_SF": {
+   "parquet": 42697251,
+   "skipped": "parquet over 6 MB: the CSV is millions of characters, above every band"
+  },
+  "012_Heart": {
+   "parquet": 12282,
+   "rows": 918,
+   "cols": 12,
+   "chars": 37061,
+   "o200k": 22261,
+   "questions": 20,
+   "null": 0
+  },
+  "013_Roller": {
+   "parquet": 162023,
+   "rows": 1087,
+   "cols": 56,
+   "chars": 462563,
+   "o200k": 184093,
+   "questions": 20,
+   "null": 0
+  },
+  "014_Airbnb": {
+   "parquet": 15358661,
+   "skipped": "parquet over 6 MB: the CSV is millions of characters, above every band"
+  },
+  "015_Food": {
+   "parquet": 25315,
+   "rows": 906,
+   "cols": 4,
+   "chars": 44125,
+   "o200k": 13758,
+   "questions": 20,
+   "null": 0
+  },
+  "016_Holiday": {
+   "parquet": 80475,
+   "rows": 4888,
+   "cols": 20,
+   "chars": 530067,
+   "o200k": 293206,
+   "questions": 20,
+   "null": 0
+  },
+  "017_Hacker": {
+   "parquet": 1174075,
+   "rows": 9429,
+   "cols": 20,
+   "chars": 2961212,
+   "o200k": 1044890,
+   "questions": 20,
+   "null": 0
+  },
+  "018_Staff": {
+   "parquet": 102128,
+   "rows": 14999,
+   "cols": 11,
+   "chars": 993629,
+   "o200k": 618358,
+   "questions": 20,
+   "null": 0
+  },
+  "019_Aircraft": {
+   "parquet": 1656902,
+   "rows": 23519,
+   "cols": 23,
+   "chars": 9455220,
+   "o200k": 3469908,
+   "questions": 20,
+   "null": 0
+  },
+  "020_Real": {
+   "parquet": 1833125,
+   "rows": 26026,
+   "cols": 59,
+   "chars": 7768785,
+   "o200k": 4669015,
+   "questions": 20,
+   "null": 0
+  },
+  "021_Telco": {
+   "parquet": 193220,
+   "rows": 7043,
+   "cols": 21,
+   "chars": 971878,
+   "o200k": 406430,
+   "questions": 20,
+   "null": 0
+  },
+  "022_Airbnbs": {
+   "parquet": 2650673,
+   "rows": 37012,
+   "cols": 33,
+   "chars": 21260593,
+   "o200k": 7614604,
+   "questions": 20,
+   "null": 0
+  },
+  "023_Climate": {
+   "parquet": 862025,
+   "rows": 36858,
+   "cols": 26,
+   "chars": 7793325,
+   "o200k": 4883493,
+   "questions": 20,
+   "null": 0
+  },
+  "024_Salary": {
+   "parquet": 49639818,
+   "skipped": "parquet over 6 MB: the CSV is millions of characters, above every band"
+  },
+  "025_Data": {
+   "parquet": 4134,
+   "rows": 62,
+   "cols": 5,
+   "chars": 6225,
+   "o200k": 1802,
+   "questions": 20,
+   "null": 0
+  },
+  "026_Predicting": {
+   "parquet": 30814,
+   "rows": 1599,
+   "cols": 12,
+   "chars": 91976,
+   "o200k": 75087,
+   "questions": 20,
+   "null": 0
+  },
+  "027_Supermarket": {
+   "parquet": 59377,
+   "rows": 1000,
+   "cols": 17,
+   "chars": 147176,
+   "o200k": 75373,
+   "questions": 20,
+   "null": 0
+  },
+  "028_Predict": {
+   "parquet": 14969,
+   "rows": 768,
+   "cols": 9,
+   "chars": 23290,
+   "o200k": 16925,
+   "questions": 20,
+   "null": 0
+  },
+  "029_NYTimes": {
+   "parquet": 4233088,
+   "rows": 52588,
+   "cols": 5,
+   "chars": 13329948,
+   "o200k": 4299311,
+   "questions": 20,
+   "null": 0
+  },
+  "030_Professionals": {
+   "parquet": 888012,
+   "rows": 19169,
+   "cols": 64,
+   "chars": 25237213,
+   "o200k": 7347302,
+   "questions": 20,
+   "null": 0
+  },
+  "031_Trustpilot": {
+   "parquet": 1345089,
+   "rows": 8020,
+   "cols": 6,
+   "chars": 2343471,
+   "o200k": 627746,
+   "questions": 20,
+   "null": 0
+  },
+  "032_Delicatessen": {
+   "parquet": 80973,
+   "rows": 2240,
+   "cols": 29,
+   "chars": 255979,
+   "o200k": 178066,
+   "questions": 20,
+   "null": 0
+  },
+  "033_Employee": {
+   "parquet": 107195,
+   "rows": 14999,
+   "cols": 12,
+   "chars": 1115877,
+   "o200k": 651428,
+   "questions": 20,
+   "null": 0
+  },
+  "034_World": {
+   "parquet": 36609,
+   "rows": 153,
+   "cols": 20,
+   "chars": 38087,
+   "o200k": 17821,
+   "questions": 20,
+   "null": 0
+  },
+  "035_Billboard": {
+   "parquet": 3258902,
+   "rows": 5100,
+   "cols": 6,
+   "chars": 7932397,
+   "o200k": 1837215,
+   "questions": 24,
+   "null": 0
+  },
+  "036_US": {
+   "parquet": 2281853,
+   "rows": 288300,
+   "cols": 9,
+   "chars": 23402457,
+   "o200k": 11249358,
+   "questions": 20,
+   "null": 0
+  },
+  "037_Ted": {
+   "parquet": 26008904,
+   "skipped": "parquet over 6 MB: the CSV is millions of characters, above every band"
+  },
+  "038_Stroke": {
+   "parquet": 80369,
+   "rows": 5110,
+   "cols": 12,
+   "chars": 327009,
+   "o200k": 162849,
+   "questions": 20,
+   "null": 0
+  },
+  "039_Happy": {
+   "parquet": 6476091,
+   "skipped": "parquet over 6 MB: the CSV is millions of characters, above every band"
+  },
+  "040_Speed": {
+   "parquet": 261835,
+   "rows": 8378,
+   "cols": 123,
+   "chars": 6737716,
+   "o200k": 4371670,
+   "questions": 20,
+   "null": 0
+  },
+  "041_Airline": {
+   "parquet": 1472811,
+   "rows": 14640,
+   "cols": 15,
+   "chars": 3414172,
+   "o200k": 1170326,
+   "questions": 20,
+   "null": 0
+  },
+  "042_Predict": {
+   "parquet": 17913,
+   "rows": 395,
+   "cols": 33,
+   "chars": 41983,
+   "o200k": 24103,
+   "questions": 20,
+   "null": 0
+  },
+  "043_Predict": {
+   "parquet": 4322064,
+   "rows": 83656,
+   "cols": 20,
+   "chars": 13290446,
+   "o200k": 5678913,
+   "questions": 20,
+   "null": 0
+  },
+  "044_IMDb": {
+   "parquet": 31307950,
+   "skipped": "parquet over 6 MB: the CSV is millions of characters, above every band"
+  },
+  "045_Predict": {
+   "parquet": 1950463,
+   "rows": 21000,
+   "cols": 19,
+   "chars": 3534242,
+   "o200k": 2010076,
+   "questions": 20,
+   "null": 0
+  },
+  "046_120": {
+   "parquet": 6103022,
+   "skipped": "parquet over 6 MB: the CSV is millions of characters, above every band"
+  },
+  "047_Bank": {
+   "parquet": 188099,
+   "rows": 7088,
+   "cols": 15,
+   "chars": 528879,
+   "o200k": 316367,
+   "questions": 20,
+   "null": 0
+  },
+  "048_Data": {
+   "parquet": 1372125,
+   "rows": 742,
+   "cols": 28,
+   "chars": 3095251,
+   "o200k": 593085,
+   "questions": 20,
+   "null": 0
+  },
+  "049_Boris": {
+   "parquet": 640265,
+   "rows": 3220,
+   "cols": 34,
+   "chars": 2624905,
+   "o200k": 836644,
+   "questions": 19,
+   "null": 0
+  },
+  "050_ING": {
+   "parquet": 1308750,
+   "rows": 7244,
+   "cols": 22,
+   "chars": 3069581,
+   "o200k": 1068648,
+   "questions": 20,
+   "null": 0
+  },
+  "051_Pokemon": {
+   "parquet": 33633,
+   "rows": 1072,
+   "cols": 13,
+   "chars": 59652,
+   "o200k": 29190,
+   "questions": 20,
+   "null": 0
+  },
+  "052_Professional": {
+   "parquet": 135231,
+   "rows": 1227,
+   "cols": 12,
+   "chars": 263271,
+   "o200k": 116249,
+   "questions": 20,
+   "null": 0
+  },
+  "053_Patents": {
+   "parquet": 10112016,
+   "skipped": "parquet over 6 MB: the CSV is millions of characters, above every band"
+  },
+  "054_Joe": {
+   "parquet": 131239,
+   "rows": 491,
+   "cols": 34,
+   "chars": 439483,
+   "o200k": 145027,
+   "questions": 20,
+   "null": 0
+  },
+  "055_German": {
+   "parquet": 20227,
+   "rows": 1000,
+   "cols": 18,
+   "chars": 166081,
+   "o200k": 57473,
+   "questions": 20,
+   "null": 0
+  },
+  "056_Emoji": {
+   "parquet": 29663,
+   "rows": 58,
+   "cols": 35,
+   "chars": 12655,
+   "o200k": 9025,
+   "questions": 20,
+   "null": 0
+  },
+  "057_Spain": {
+   "parquet": 408904,
+   "rows": 20000,
+   "cols": 45,
+   "chars": 5255474,
+   "o200k": 3325778,
+   "questions": 20,
+   "null": 1
+  },
+  "058_US": {
+   "parquet": 202963,
+   "rows": 3523,
+   "cols": 52,
+   "chars": 2299842,
+   "o200k": 725784,
+   "questions": 20,
+   "null": 0
+  },
+  "059_Second": {
+   "parquet": 3820746,
+   "rows": 50000,
+   "cols": 21,
+   "chars": 13528841,
+   "o200k": 7303336,
+   "questions": 20,
+   "null": 0
+  },
+  "060_Bakery": {
+   "parquet": 180342,
+   "rows": 20507,
+   "cols": 5,
+   "chars": 955439,
+   "o200k": 438304,
+   "questions": 20,
+   "null": 0
+  },
+  "061_Disneyland": {
+   "parquet": 18236179,
+   "skipped": "parquet over 6 MB: the CSV is millions of characters, above every band"
+  },
+  "062_Trump": {
+   "parquet": 2521447,
+   "rows": 15039,
+   "cols": 20,
+   "chars": 6953319,
+   "o200k": 2281990,
+   "questions": 20,
+   "null": 0
+  },
+  "063_Influencers": {
+   "parquet": 213896,
+   "rows": 1039,
+   "cols": 14,
+   "chars": 1152847,
+   "o200k": 784782,
+   "questions": 20,
+   "null": 0
+  },
+  "064_Clustering": {
+   "parquet": 8432,
+   "rows": 101,
+   "cols": 18,
+   "chars": 4266,
+   "o200k": 3790,
+   "questions": 20,
+   "null": 0
+  },
+  "065_RFM": {
+   "parquet": 3579914,
+   "rows": 541909,
+   "cols": 8,
+   "chars": 46861591,
+   "o200k": 22496391,
+   "questions": 20,
+   "null": 0
+  },
+  "066_IBM_HR": {
+   "parquet": 71491,
+   "rows": 1470,
+   "cols": 35,
+   "chars": 226503,
+   "o200k": 115601,
+   "questions": 39,
+   "null": 0
+  },
+  "067_TripAdvisor": {
+   "parquet": 12504117,
+   "skipped": "parquet over 6 MB: the CSV is millions of characters, above every band"
+  },
+  "068_WorldBank_Awards": {
+   "parquet": 24159887,
+   "skipped": "parquet over 6 MB: the CSV is millions of characters, above every band"
+  },
+  "069_Taxonomy": {
+   "parquet": 31670,
+   "rows": 703,
+   "cols": 8,
+   "chars": 47109,
+   "o200k": 13625,
+   "questions": 35,
+   "null": 0
+  },
+  "070_OpenFoodFacts": {
+   "parquet": 595367,
+   "rows": 9483,
+   "cols": 11,
+   "chars": 6945339,
+   "o200k": 1675113,
+   "questions": 29,
+   "null": 0
+  },
+  "071_COL": {
+   "parquet": 12542,
+   "rows": 121,
+   "cols": 8,
+   "chars": 5252,
+   "o200k": 3531,
+   "questions": 36,
+   "null": 0
+  },
+  "072_Admissions": {
+   "parquet": 13070,
+   "rows": 500,
+   "cols": 9,
+   "chars": 16803,
+   "o200k": 13027,
+   "questions": 39,
+   "null": 0
+  },
+  "073_Med_Cost": {
+   "parquet": 24777,
+   "rows": 1338,
+   "cols": 7,
+   "chars": 54351,
+   "o200k": 26684,
+   "questions": 32,
+   "null": 0
+  },
+  "074_Lift": {
+   "parquet": 15601,
+   "rows": 3000,
+   "cols": 5,
+   "chars": 105117,
+   "o200k": 37698,
+   "questions": 35,
+   "null": 0
+  },
+  "075_Mortality": {
+   "parquet": 10313,
+   "rows": 400,
+   "cols": 7,
+   "chars": 21324,
+   "o200k": 9135,
+   "questions": 29,
+   "null": 0
+  },
+  "076_NBA": {
+   "parquet": 389217,
+   "rows": 8835,
+   "cols": 30,
+   "chars": 1273685,
+   "o200k": 733273,
+   "questions": 36,
+   "null": 0
+  },
+  "077_Gestational": {
+   "parquet": 10321,
+   "rows": 1012,
+   "cols": 7,
+   "chars": 21333,
+   "o200k": 16209,
+   "questions": 31,
+   "null": 0
+  },
+  "078_Fires": {
+   "parquet": 20521,
+   "rows": 517,
+   "cols": 15,
+   "chars": 39893,
+   "o200k": 22290,
+   "questions": 39,
+   "null": 0
+  },
+  "079_Coffee": {
+   "parquet": 1741476,
+   "rows": 149116,
+   "cols": 15,
+   "chars": 14657439,
+   "o200k": 6668467,
+   "questions": 38,
+   "null": 0
+  },
+  "080_Books": {
+   "parquet": 14513,
+   "rows": 40,
+   "cols": 13,
+   "chars": 5913,
+   "o200k": 2104,
+   "questions": 41,
+   "null": 0
+  }
+ }
+}

@@ -1,0 +1,16 @@
+# Control: every freeze-8 system fix switched off (freeze-7 behaviour); overlay on default.yaml.
+# Each fix also has its own switch below, so single-fix ablations flip one line (e.g. --set verify.text_guard=false).
+ingest:
+  table_headers: legacy     # report-table header detection (same ingestion fingerprint as freeze-7 indexes)
+  union_views: false        # freeze-9 L1 (see freeze8_controls.yaml): freeze-7 had no union views
+  record_dates: false       # freeze-9 F1: freeze-7 took date coverage from every date column
+agent:
+  direct_read: false        # R4 small-input route
+reflect:
+  full_sql_evidence: false  # R2 reflection sees the whole SQL result
+verify:
+  text_guard: false         # R3/F1 confirm a contradicted text verdict
+  flag_style: inline        # F2 verification-notes footer
+  max_recomputes: 2         # F3 tie-break recompute
+  tie_aware_lists: false    # F6 tie at the list boundary
+  retry_hint: "off"         # F4 verify-and-retry

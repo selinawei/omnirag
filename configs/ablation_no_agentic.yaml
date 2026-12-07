@@ -1,0 +1,4 @@
+# Ablation: single-shot: one hybrid search + the source cards, one answer call without tools; planner, research and reflection do not run; verification still does.
+# Overlay on default.yaml; flips this one switch only.
+components:
+  agentic: false

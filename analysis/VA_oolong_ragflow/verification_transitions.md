@@ -1,0 +1,24 @@
+| system | set | qid | rep | transition | draft_source | draft_method | final_method |
+|---|---|---|---|---|---|---|---|
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-001 | 1 | wrong_to_right | record | text_judge | text_judge |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-004 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-005 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-011 | 1 | wrong_to_right | record | text_judge | text_judge |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-015 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-020 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-024 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-025 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-030 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-034 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-035 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-038 | 1 | wrong_to_right | record | text_judge | text_match |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-041 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-047 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-048 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-059 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-061 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-062 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-071 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-072 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-073 | 1 | wrong_to_right | record | number | number |
+| omnirag_verify | bench_oolong_heldout | bench_oolong_heldout-074 | 1 | wrong_to_right | record | number | number |

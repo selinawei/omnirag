@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OmniRAG Playground</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo"></span>OmniRAG <span>Playground</span></div>
+  <nav class="seg" id="spaces" aria-label="Spaces"></nav>
+  <div class="top-r">
+    <span class="note" title="Every step, answer and number on this page comes from a recorded run of the evaluation. Nothing is generated in the browser.">Recorded runs · local Qwen3.6-35B-A3B</span>
+    <button class="icon-btn" id="theme" title="Light / dark"></button>
+  </div>
+</header>
+
+<section class="ask">
+  <div class="askbox">
+    <span class="ask-ic" id="ask-ic"></span>
+    <div class="qtext" id="qtext"></div>
+    <button class="run" id="run"></button>
+  </div>
+  <div class="chips" id="chips" role="tablist" aria-label="Questions"></div>
+</section>
+
+<main class="work">
+  <section class="panel files" aria-label="Files">
+    <div class="ph"><h2 data-ic="folder">Files</h2><span class="muted" id="fcount"></span><div class="fmtbar" id="fmtbar"></div></div>
+    <div class="tray" id="tray"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+  <section class="panel answer" aria-label="Answer">
+    <div class="ph"><h2 data-ic="answer">Answer</h2><span class="astat" id="astat"></span></div>
+    <div class="abody" id="abody"></div>
+  </section>
+</main>
+
+<section class="panel process" aria-label="How it was answered">
+  <div class="ph">
+    <h2 data-ic="agent">Process</h2>
+    <div class="stages" id="stages"></div>
+    <div class="ctl">
+      <span class="muted small" id="counter"></span>
+      <button class="icon-btn" id="restart" title="Restart"></button>
+      <button class="icon-btn" id="skip" title="Skip to the end"></button>
+      <div class="speed" id="speed" role="radiogroup" aria-label="Speed"></div>
+    </div>
+  </div>
+  <div class="tl-wrap" id="tl-wrap"><div class="tl" id="tl"></div></div>
+</section>
+
+<div class="tip" id="tip" role="tooltip"></div>
+
+<div class="modal" id="inspector" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="ins-title">
+    <header><span id="ins-icon"></span><div><h3 id="ins-title"></h3><div class="muted small" id="ins-meta"></div></div><button class="icon-btn" id="ins-close" title="Close"></button></header>
+    <div class="ins-body">
+      <section class="ins-orig"><h4 class="sec-h">Original file</h4><div id="ins-orig"></div></section>
+      <div class="ins-arrow" id="ins-arrow"></div>
+      <section class="ins-made"><h4 class="sec-h">What OmniRAG made of it</h4><div class="outs" id="ins-outs"></div><div id="ins-detail"></div></section>
+    </div>
+  </div>
+</div>
+
+<aside class="drawer" id="drawer" aria-hidden="true"><header><h4 id="d-title"></h4><button class="icon-btn" id="d-close" title="Close"></button></header><div class="body" id="d-body"></div></aside>
+
+<script src="spaces/team.js"></script>
+<script src="spaces/oolong.js"></script>
+<script src="spaces/newformats.js"></script>
+<script src="icons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

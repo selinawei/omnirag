@@ -1,0 +1,91 @@
+{"id": "bench_databench_heldout-001", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "Is the borrower with the highest loan amount also the one with the longest loan duration?"}
+{"id": "bench_databench_heldout-002", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "Does the borrower with the maximum number of existing loans also have the highest loan amount?"}
+{"id": "bench_databench_heldout-003", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "Does the borrower with the longest loan duration also have the maximum number of existing loans?"}
+{"id": "bench_databench_heldout-004", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "Does the oldest borrower also have the highest loan amount?"}
+{"id": "bench_databench_heldout-005", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "What is the highest loan amount in the dataset?"}
+{"id": "bench_databench_heldout-006", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "How many borrowers have more than 1 existing loan?"}
+{"id": "bench_databench_heldout-007", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "What is the longest loan duration in the dataset?"}
+{"id": "bench_databench_heldout-008", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "How many borrowers are older than 50?"}
+{"id": "bench_databench_heldout-009", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "What is the most common purpose of loans?"}
+{"id": "bench_databench_heldout-010", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "What is the most common job category for borrowers?"}
+{"id": "bench_databench_heldout-011", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "What is the most common credit history category for borrowers?"}
+{"id": "bench_databench_heldout-012", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "What is the most common savings account status for borrowers?"}
+{"id": "bench_databench_heldout-013", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "What are the top 3 jobs of borrowers with the highest loan amount?"}
+{"id": "bench_databench_heldout-014", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "What are the top 4 jobs of borrowers with the longest loan duration?"}
+{"id": "bench_databench_heldout-015", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "What are the 5 jobs of borrowers with the maximum number of existing loans?"}
+{"id": "bench_databench_heldout-016", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "What are the jobs of the oldest 2 borrowers?"}
+{"id": "bench_databench_heldout-017", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "What are the top 3 loan amounts in the dataset?"}
+{"id": "bench_databench_heldout-018", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "What are the top 4 loan durations in the dataset?"}
+{"id": "bench_databench_heldout-019", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "What are the 3 maximum numbers of existing loans among borrowers?"}
+{"id": "bench_databench_heldout-020", "set": "bench_databench_heldout", "corpus": "databench_german", "question": "What are the ages of the top 2 oldest borrowers?"}
+{"id": "bench_databench_heldout-021", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "Is there any woman in the dataset with a BMI greater than 30?"}
+{"id": "bench_databench_heldout-022", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "Is there any woman younger than 18 years?"}
+{"id": "bench_databench_heldout-023", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "Does the dataset contain any woman who has never been pregnant?"}
+{"id": "bench_databench_heldout-024", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "Are all women in the dataset younger than 40 years?"}
+{"id": "bench_databench_heldout-025", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "Does every woman in the dataset have an associated height strictly greater than 1.40 meters?"}
+{"id": "bench_databench_heldout-026", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "Is there at least one woman with heredity marked positively?"}
+{"id": "bench_databench_heldout-027", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "Are all women in the dataset predicted to be free of diabetes? (to have diabetes is associated with the positive label of the model)"}
+{"id": "bench_databench_heldout-028", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "How many teen pregnancies are there in this dataset?"}
+{"id": "bench_databench_heldout-029", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "Is there a woman with a weight of exactly 50000 grams?"}
+{"id": "bench_databench_heldout-030", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "What is the most value of the status marking hereditary diabetes risk in the dataset?"}
+{"id": "bench_databench_heldout-031", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "What is the age of the woman with the lowest body mass index?"}
+{"id": "bench_databench_heldout-032", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "What is the maximum height amongst the two heaviest women?"}
+{"id": "bench_databench_heldout-033", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "Which number of pregnancies is most common?"}
+{"id": "bench_databench_heldout-034", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "What is the most frequent BMI value in the dataset?"}
+{"id": "bench_databench_heldout-035", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "How much does the heaviest person in the dataset weight?"}
+{"id": "bench_databench_heldout-036", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "How tall is the shortest person in the dataset? Answer with the number of meters."}
+{"id": "bench_databench_heldout-037", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "What is the average BMI across all women?"}
+{"id": "bench_databench_heldout-038", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "What is the total number of women in the dataset?"}
+{"id": "bench_databench_heldout-039", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "What is the median age of women in the dataset?"}
+{"id": "bench_databench_heldout-040", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "How many women weight less than 60 kg?"}
+{"id": "bench_databench_heldout-041", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "What is the range (max-min) of the different heights in meters? Answer with a single number"}
+{"id": "bench_databench_heldout-042", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "What is the standard deviation found among the BMIs?"}
+{"id": "bench_databench_heldout-043", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "List the 3 heights of the 3 tallest women in the dataset (in cm)."}
+{"id": "bench_databench_heldout-044", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "List the different ages (in years) of teenagers found in the dataset."}
+{"id": "bench_databench_heldout-045", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "Provide a list with the unique reported pregnancy numbers of women weighing more (>) than 70000g. If there are none answer with an empty list."}
+{"id": "bench_databench_heldout-046", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "List the weights of women with a height of exactly 1m and 45cm."}
+{"id": "bench_databench_heldout-047", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "List the different labels assigned to heredity statuses."}
+{"id": "bench_databench_heldout-048", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "List the different prediction outcomes for diabetes found in the dataset."}
+{"id": "bench_databench_heldout-049", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "List the unique height values (converted to cm) found among of women with a BMI<18.5."}
+{"id": "bench_databench_heldout-050", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "List the unique pregnancy numbers of women older than 30 years. If there are none answer with an empty list."}
+{"id": "bench_databench_heldout-051", "set": "bench_databench_heldout", "corpus": "databench_gestational", "question": "List the unique ages of the youngest five women who have a diabetes risk associated with their family. If there are less than five answer with all the unique ages that match the criteria."}
+{"id": "bench_databench_heldout-052", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "Is there any wine with a quality rating of 10?"}
+{"id": "bench_databench_heldout-053", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "Are there any wines with residual sugar above 15g/dm^3?"}
+{"id": "bench_databench_heldout-054", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "Is the highest alcohol content wine also the one with the highest quality rating?"}
+{"id": "bench_databench_heldout-055", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "Does any wine have a pH level below 2.5?"}
+{"id": "bench_databench_heldout-056", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "How many unique quality ratings are there in the dataset?"}
+{"id": "bench_databench_heldout-057", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "What is the maximum fixed acidity level found in the dataset?"}
+{"id": "bench_databench_heldout-058", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "What is the minimum volatile acidity level in the dataset?"}
+{"id": "bench_databench_heldout-059", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "How many wines have free sulfur dioxide above 50 mg/dm^3?"}
+{"id": "bench_databench_heldout-060", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "What is the quality rating of the wine with the highest alcohol content?"}
+{"id": "bench_databench_heldout-061", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "What is the quality rating of the wine with the highest fixed acidity?"}
+{"id": "bench_databench_heldout-062", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "What is the quality rating of the wine with the lowest volatile acidity?"}
+{"id": "bench_databench_heldout-063", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "What is the quality rating of the wine with the highest pH level?"}
+{"id": "bench_databench_heldout-064", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "List the quality ratings of the top 3 wines with the highest alcohol content."}
+{"id": "bench_databench_heldout-065", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "Enumerate the quality ratings of the bottom 2 wines with the lowest residual sugar."}
+{"id": "bench_databench_heldout-066", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "Which are the quality ratings of the top 5 wines with the highest density?"}
+{"id": "bench_databench_heldout-067", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "List the quality ratings of the bottom 4 wines with the lowest pH level."}
+{"id": "bench_databench_heldout-068", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "What are the alcohol contents of the top 4 wines with the highest quality ratings?"}
+{"id": "bench_databench_heldout-069", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "List the volatile acidity levels of the bottom 3 wines with the lowest quality ratings."}
+{"id": "bench_databench_heldout-070", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "Enumerate the fixed acidity levels of the top 5 wines with the highest quality ratings."}
+{"id": "bench_databench_heldout-071", "set": "bench_databench_heldout", "corpus": "databench_predicting", "question": "Provide the residual sugar levels of the bottom 2 wines with the lowest quality ratings."}
+{"id": "bench_databench_heldout-072", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "Is there a customer with 'Large Business' as their occupation?"}
+{"id": "bench_databench_heldout-073", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "Are there customers with 'King' as their pitched product?"}
+{"id": "bench_databench_heldout-074", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "Is there a customer with designation 'VP'?"}
+{"id": "bench_databench_heldout-075", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "Is 'Unmarried' listed as a marital status in the dataset?"}
+{"id": "bench_databench_heldout-076", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "How many customers are there in the dataset?"}
+{"id": "bench_databench_heldout-077", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "How many unique occupations are there in the dataset?"}
+{"id": "bench_databench_heldout-078", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "How many unique designations are there in the dataset?"}
+{"id": "bench_databench_heldout-079", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "How many unique marital statuses are there in the dataset?"}
+{"id": "bench_databench_heldout-080", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "What is the occupation of the customer with ID 200000?"}
+{"id": "bench_databench_heldout-081", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "What is the product pitched to the customer with ID 200001?"}
+{"id": "bench_databench_heldout-082", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "What is the designation of the customer with ID 200002?"}
+{"id": "bench_databench_heldout-083", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "What is the marital status of the customer with ID 200003?"}
+{"id": "bench_databench_heldout-084", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "What are the 3 most common occupations?"}
+{"id": "bench_databench_heldout-085", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "What are the top 2 most common pitched products?"}
+{"id": "bench_databench_heldout-086", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "What are the 4 least common occupations?"}
+{"id": "bench_databench_heldout-087", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "What are the 2 least common pitched products?"}
+{"id": "bench_databench_heldout-088", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "What are the ages of the 3 oldest customers?"}
+{"id": "bench_databench_heldout-089", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "What are the ages of the 4 youngest customers?"}
+{"id": "bench_databench_heldout-090", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "What are the top 2 highest monthly incomes of the customers?"}
+{"id": "bench_databench_heldout-091", "set": "bench_databench_heldout", "corpus": "databench_holiday", "question": "What are the 4 most common duration of pitch?"}

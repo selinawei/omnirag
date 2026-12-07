@@ -1,0 +1,4 @@
+{"id": "dev_public-01", "set": "dev_public", "corpus": "public_financebench", "question": "Considering the data in the balance sheet, what is Block's (formerly known as Square) FY2016 working capital ratio? Define working capital ratio as total current assets divided by total current liabilities. Round your answer to two decimal places."}
+{"id": "dev_public-02", "set": "dev_public", "corpus": "public_tatqa", "question": "Report excerpt tatqa_2962bec4 (table tatqa_2962bec4.xlsx, text tatqa_2962bec4.docx): What is the total consolidated net revenue in 2018 and 2019?"}
+{"id": "dev_public-03", "set": "dev_public", "corpus": "public_bird", "question": "How many British drivers were born after 1980?"}
+{"id": "dev_public-04", "set": "dev_public", "corpus": "public_chartqa", "question": "Chart multi_col_20933.png: What is the average of net worth of the first three actors in the graph?"}

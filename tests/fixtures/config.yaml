@@ -1,0 +1,203 @@
+# Test configuration: independent of configs/default.yaml (which changes with production tuning).
+mode: local
+
+components:
+  two_paths: true
+  agentic: true
+  planner: false          # stage tests script one stage; tests/test_planner.py switches it on
+  reflection: true
+  verification: true
+  subagents: true
+  parsergen: true
+  thorough: false
+  versions: true
+  memory: true
+  feedback_log: true
+
+limits:
+  main_turns: 10
+  subagent_steps: 6
+  max_research_calls: 6
+  research_max_words: 300
+  max_history_messages: 8
+  show_budget: 1
+  no_progress_turns: 2
+  reflection_rounds: 2
+  plan_concurrency: 3
+  card_concurrency: 1       # serial: scripted fake models see a deterministic call order
+  sql_timeout_s: 10
+  sql_max_rows_model: 50
+  verifier_steps: 4
+
+retrieval:
+  chunk_words: 300
+  overlap_words: 50
+  top_k: 8
+  rrf_k: 60
+  w_bm25: 1.0
+  w_dense: 1.0
+  result_style: table
+  query_instruction: ""     # tests embed the bare query
+
+llm:
+  down_after_failures: 3
+  down_cooldown_s: 60
+
+budget:
+  run_usd_cap: 30.0
+
+trace:
+  keep_records: true        # tests inspect span records
+
+ingest:
+  vision_max_side: 800
+  max_degraded_retries: 2
+
+vision:
+  thinking: false
+  max_tokens: 4096
+
+verify:
+  rel_tol: 0.005
+  count_rel_tol: 0.0
+  max_revise_rounds: 1
+  max_parallel: 1           # deterministic call order for scripted fake models
+  max_numeric_claims: 6
+  loop_thinking: false
+  json_thinking: false
+  text_thinking: false
+  evidence_chars: 2000
+  max_tokens: 8192
+  draft_context: neighbors
+  require_agreement: true
+  text_fallback_role: answer
+  max_recomputes: 2
+  replay: true
+  lead_failure: flag
+  min_revision_overlap: 0.5
+  revise_thinking: false
+  max_attached_ids: 6
+  dedupe_recomputes: true
+  joint_max_statements: 1   # one loop per claim: the scripted verifier runs of the tests are per claim
+  flag_style: inline        # the tests read the flag in the claim text; tests of the footer set it themselves
+  retry_hint: "off"         # scripted pipeline tests run one agent pass; tests of the retry set it themselves
+
+parsergen:
+  role: answer
+  sandbox: local            # tests never need Docker
+  docker_image: omnirag-sandbox:1
+  timeout_s: 20
+  startup_grace_s: 5
+  memory_mb: 1024
+  cpus: 1
+  max_output_mb: 8
+  min_coverage: 0.9
+  max_attempts: 3
+  roundtrip_samples: 12
+  coverage_max_tokens: 500
+  truncate_fraction: 0.5
+  sample_bytes: 2000
+  dump_max_chars: 1000000
+  max_tokens: 4096
+  thinking: false
+  seed: 0
+
+reflect:
+  thinking: false
+  evidence_chars: 1500
+  max_evidence_chars: 12000
+  conflict_rel_tol: 0.01
+  max_tokens: 4096
+  recheck_abstentions: false
+
+agent:
+  max_tokens: 16384
+  history_chars: 500
+  direct_read: false        # the scripted tests drive the tool loop; tests of the small-input route set it themselves
+
+planner:
+  max_tokens: 4096
+  node_max_tokens: 8192
+
+cards:
+  role: planner
+  max_tokens: 2048
+  max_doc_rules: 5
+  doc_rule_chars: 300
+  doc_excerpt_chars: 1200
+  doc_rule_listing_share: 0.3
+  doc_rule_listing_min_words: 6
+  flag_caveats: true
+  thinking: false
+
+fullread:                   # full-context baseline (eval/systems/fullread.py)
+  max_output_tokens: 16000  # completion cap; a truncated answer is kept and flagged
+  max_input_tokens: 1000000 # estimated prompt size (chars / 4) above which no call is made: error context_overflow
+
+judge:
+  max_parallel: 4
+  usd_cap: 5.0
+  max_tokens: 600
+
+baselines:                  # single-call baselines (eval/systems): same answer rules as OmniRAG, no tools, no citations
+  bm25_top_k: 5
+  fullread_prompt: "You answer questions about a team's files. The files are given in full below, and the question follows them. Answer using ONLY these files.\n\n{answer_format}"
+  bm25_prompt: "You answer questions about a team's files. The user message gives excerpts labelled [P1], [P2], ... retrieved for the question, then the question. Answer using ONLY these excerpts. Cite every fact inline with the label of the excerpt it comes from, in square brackets, e.g. [P1]; several as [P1] [P2]. Cite only labels that appear in the excerpts.\n\n{answer_format}"
+
+endpoints:
+  local_answer:
+    base_url: http://127.0.0.1:30000/v1
+    model: omni-answer          # set in Phase 2 (ledger)
+    api_key_env: OMNIRAG_LOCAL_KEY
+    family: qwen
+    kind: local
+  local_embed:
+    base_url: http://127.0.0.1:30001/v1
+    model: omni-embed           # set in Phase 2 (ledger)
+    api_key_env: OMNIRAG_LOCAL_KEY
+    family: qwen
+    kind: local
+  course_api:
+    base_url: https://api.cs2680.com/v1
+    model: standard             # set in Phase 2 (ledger)
+    api_key_env: CS2680_API_KEY
+    family: unknown
+    kind: api
+    max_concurrency: 8
+    price_in_per_m: 0.0         # TODO Phase 2
+    price_out_per_m: 0.0        # TODO Phase 2
+  course_embed:
+    base_url: https://api.cs2680.com/v1
+    model: text-embedding-3-small   # set in Phase 2 (ledger)
+    api_key_env: CS2680_API_KEY
+    family: openai
+    kind: api
+    price_in_per_m: 0.02
+
+roles:
+  local:
+    answer: local_answer
+    router: local_answer
+    planner: local_answer
+    reflect: local_answer
+    verifier_num: local_answer
+    vision: local_answer
+    embed: local_embed
+    verifier_text: course_api
+    judge: course_api
+    fullread: course_api
+    memory: local_answer
+    optimizer: local_answer
+  api:
+    answer: course_api
+    router: course_api
+    planner: course_api
+    reflect: course_api
+    verifier_num: course_api
+    verifier_text: course_api
+    judge: course_api
+    vision: course_api
+    embed: course_embed
+    fullread: course_api
+    memory: course_api
+    optimizer: course_api

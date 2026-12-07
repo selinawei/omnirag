@@ -1,0 +1,27 @@
+| system | set | qid | rep | transition | draft_source | draft_method | final_method |
+|---|---|---|---|---|---|---|---|
+| omnirag | bench_databench | bench_databench-028 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-029 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-031 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-035 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-038 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-039 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-056 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-057 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-058 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-075 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-078 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-096 | 1 | wrong_to_right | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-097 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-109 | 1 | right_to_wrong | record | text_judge | text_judge |
+| omnirag | bench_databench | bench_databench-113 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-114 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-118 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-135 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-137 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-138 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-173 | 1 | wrong_to_right | record | text_judge | text_judge |
+| omnirag | bench_databench | bench_databench-184 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-185 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-186 | 1 | right_to_wrong | record | list_judge | list_judge |
+| omnirag | bench_databench | bench_databench-195 | 1 | right_to_wrong | record | list_judge | list_judge |

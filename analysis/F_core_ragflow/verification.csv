@@ -1,0 +1,5 @@
+system,group,results,n_draft,accuracy_draft,accuracy_final,diff_final_minus_draft,ci_lo,ci_hi,wrong_to_right,right_to_wrong,same,mcnemar_p,draft_needs_judge
+ragflow,all,100,0,,,,,,0,0,0,,0
+ragflow,set:core_easy,30,0,,,,,,0,0,0,,0
+ragflow,set:core_hard,30,0,,,,,,0,0,0,,0
+ragflow,set:core_public,40,0,,,,,,0,0,0,,0

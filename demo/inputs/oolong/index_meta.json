@@ -1,0 +1,44 @@
+{
+"sources": [
+[
+"readme_md",
+"README.md",
+"md"
+],
+[
+"data_csv",
+"data.csv",
+"csv"
+]
+],
+"tables": [
+[
+"data",
+"data_csv",
+"data.csv",
+2433
+]
+],
+"chunks": [
+[
+"data_csv",
+1
+],
+[
+"readme_md",
+1
+]
+],
+"cards": [
+[
+"data_csv",
+"Labeled text instances with dates and user IDs. Answers queries about label distribution, temporal trends, and user activity.",
+"# data_csv (table, csv)\n\nLabeled text instances with dates and user IDs. Answers queries about label distribution, temporal trends, and user activity.\n\n## Table `data` (2433 rows, from data.csv)\n\n- `date` TEXT - header: Date; ISO-8601 dates (range 2022-02-16 .. 2025-06-21; ISO date)\n- `user` INTEGER - header: User (range 10032 .. 99988)\n- `instance` TEXT - header: Instance\n- `label` TEXT - header: Label (values: formal, informal)\nDate coverage: `date` 2022-02-16 .. 2025-06-21\nSample rows:\n- {\"date\": \"2022-09-23\", \"user\": 45501, \"instance\": \"I know I'm gonna end up (going to court…\", \"label\": \"informal\"}\n- {\"date\": \"2023-03-20\", \"user\": 23160, \"instance\": \"This makes me sad.\", \"label\": \"informal\"}\n- {\"date\": \"2024-06-07\", \"user\": 38423, \"instance\": \"i prefer braids because relaxers are to…\", \"label\": \"informal\"}\n\n## Caveats\n- 'instance' contains truncated text; do not rely on full content.\n- No NULL values in key columns.\n- Date range: 2022-02-16 to 2025-06-21.\n- Labels are strictly 'formal' or 'informal'.\n- User IDs are integers, not names.\n\n## Example queries (validated)\n- How many formal vs informal labels exist?\n  ```sql\n  SELECT label, COUNT(*) FROM data GROUP BY label\n  ```\n- What is the most active user?\n  ```sql\n  SELECT user, COUNT(*) as cnt FROM data GROUP BY user ORDER BY cnt DESC LIMIT 1\n  ```\n- Count labels per month in 2023.\n  ```sql\n  SELECT strftime('%Y-%m', date) as month, label, COUNT(*) FROM data WHERE date LIKE '2023%' GROUP BY month, label\n  ```\n- Show first 3 informal instances.\n  ```sql\n  SELECT date, user, instance FROM data WHERE label = 'informal' LIMIT 3\n  ```\n- Total rows in dataset.\n  ```sql\n  SELECT COUNT(*) FROM data\n  ```\n"
+],
+[
+"readme_md",
+"Reference for the 'Data description' README. Answers questions about the dataset structure, label types (informal/formal), and total record count (2433).",
+"# readme_md (document, md)\n\nReference for the 'Data description' README. Answers questions about the dataset structure, label types (informal/formal), and total record count (2433).\n\n## Document\n1 chunks\n- Data description\nStored text: 1 text chunks, about 1045 characters; search or read_source it.\n\n## Caveats\n- This source contains NO data tables; it only describes the external file `data.csv`.\n- Cannot answer questions requiring specific row values, user names, or instance details.\n- Cannot calculate aggregate statistics (counts, percentages) as the actual data is not present.\n- Labels are strictly 'informal' or 'formal'; no 'neutral' class exists.\n- Total record count is fixed at 2433.\n\n## Example queries (validated)\n- How many records are in the dataset?\n  ```sql\n  SELECT 2433 AS total_records\n  ```\n- What are the possible label values?\n  ```sql\n  SELECT 'informal' AS label UNION SELECT 'formal' AS label\n  ```\n- Does the dataset contain neutral sentences?\n  ```sql\n  SELECT 0 AS has_neutral\n  ```\n- What is the format of the data file?\n  ```sql\n  SELECT 'csv' AS format\n  ```\n- What columns are in the data file?\n  ```sql\n  SELECT 'Date, User, Instance, Label' AS columns\n  ```\n"
+]
+]
+}

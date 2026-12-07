@@ -1,0 +1,3 @@
+system,group,results,n_draft,accuracy_draft,accuracy_final,diff_final_minus_draft,ci_lo,ci_hi,wrong_to_right,right_to_wrong,same,mcnemar_p,draft_needs_judge
+fullread,all,40,0,,,,,,0,0,0,,0
+fullread,set:allformat,40,0,,,,,,0,0,0,,0

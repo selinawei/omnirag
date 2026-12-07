@@ -1,0 +1,1357 @@
+{
+ "label": "E5b_dev_formats",
+ "records": [
+  {
+   "qid": "devformat-bib-01",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_bib",
+   "gold_type": "number",
+   "unit": "entries",
+   "format": "bib",
+   "difficulty": "easy",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data. The `references__references` table from `references_bib` does not include a column indicating the BibTeX entry type (e.g., @inproceedings, @article, @book), so it is not possible to distinguish @inproceedings entries from other entry types. The table contains 20 rows with year >= 2021, but none of them are labeled with their BibTeX entry type.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "draft_source": "same_as_final",
+   "draft_answer": "Cannot determine: not in the data. The `references__references` table from `references_bib` does not include a column indicating the BibTeX entry type (e.g., @inproceedings, @article, @book), so it is not possible to distinguish @inproceedings entries from other entry types. The table contains 20 rows with year >= 2021, but none of them are labeled with their BibTeX entry type.",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "abstained_on_answerable",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "skipped": "the draft abstains",
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "simple",
+   "tool_calls": 2,
+   "steps": 3,
+   "tokens": 13633,
+   "cost_usd": 0.0,
+   "gpu_s": 23.859227917157114,
+   "latency_s": 23.896,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "references.bib"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 3,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": false,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-bib-02",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_bib",
+   "gold_type": "text",
+   "unit": null,
+   "format": "bib",
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "\"Proceedings of the VLDB Endowment Workshops\" appears most often, with 8 occurrences [sql:751a7ba224a4].\n\nThe full distribution of booktitles is:\n- Proceedings of the VLDB Endowment Workshops: 8 [sql:ddefcdbc1a3d] [sql:2d5e429970c0] [sql:a103f44aa226]\n- International Conference on Data Engineering: 6 [sql:31340bf698bc]\n- ACM SIGMOD Conference: 6 [sql:9c82f579d080] [sql:ddefcdbc1a3d] [sql:263c02ca2d0e]\n- Conference on Information and Knowledge Management: 4 [sql:f1c32275bae0] [sql:1a5eb2c631bc] [sql:d989a4e2603b]\n- Empirical Methods in Natural Language Processing: 2 [sql:ddefcdbc1a3d] [sql:a22aa6451317]",
+   "needs_judge": true,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "text_nojudge",
+   "draft_source": "record",
+   "draft_answer": "\"Proceedings of the VLDB Endowment Workshops\" appears most often, with 8 occurrences [sql:751a7ba224a4].\n\nThe full distribution of booktitles is:\n- Proceedings of the VLDB Endowment Workshops: 8\n- International Conference on Data Engineering: 6\n- ACM SIGMOD Conference: 6\n- Conference on Information and Knowledge Management: 4\n- Empirical Methods in Natural Language Processing: 2",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "text_nojudge",
+   "draft_needs_judge": true,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 6,
+     "cited": 1,
+     "uncited": 5
+    },
+    "final": {
+     "claims": 6,
+     "cited": 6
+    },
+    "statuses": {
+     "verified": 6,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 5,
+    "text_changed": 0,
+    "lead": "verified",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 6,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 6,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 0,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 6,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 6,
+   "ver_final_cited": 6,
+   "ver_cited_by_verifier": 5,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 6,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 6,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 0,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 29,
+   "steps": 40,
+   "tokens": 154861,
+   "cost_usd": 0.0,
+   "gpu_s": 96.3539030039683,
+   "latency_s": 59.327,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "references.bib"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 6,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "devformat-bib-02",
+     "text": "\"Proceedings of the VLDB Endowment Workshops\" appears most often, with 8 occurrences [sql:751a7ba224a4].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:751a7ba224a4"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:751a7ba224a4]\nSQL: SELECT booktitle, COUNT(*) as cnt FROM references__references WHERE booktitle IS NOT NULL GROUP BY booktitle ORDER BY cnt DESC\nbooktitle | cnt\nProceedings of the VLDB Endowment Workshops | 8\nInternational Conference on Data Engineering | 6\nACM SIGMOD Conference | 6\nConference on Information and Knowledge Management | 4\nEmpirical Methods in Natural Language Processing | 2\nrow_count: 5\nlineage: references__references=26",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-02",
+     "text": "Proceedings of the VLDB Endowment Workshops: 8 [sql:ddefcdbc1a3d] [sql:2d5e429970c0] [sql:a103f44aa226]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:ddefcdbc1a3d",
+      "sql:2d5e429970c0",
+      "sql:a103f44aa226"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:ddefcdbc1a3d]\nSQL: SELECT booktitle, COUNT(*) as count FROM references__references WHERE booktitle IS NOT NULL GROUP BY booktitle ORDER BY count DESC\nbooktitle | count\nProceedings of the VLDB Endowment Workshops | 8\nInternational Conference on Data Engineering | 6\nACM SIGMOD Conference | 6\nConference on Information and Knowledge Management | 4\nEmpirical Methods in Natural Language Processing | 2\nrow_count: 5\nlineage: references__references=26\n\n[sql:2d5e429970c0]\nSQL: SELECT booktitle, COUNT(*) as count FROM references__references WHERE booktitle = 'Proceedings of the VLDB Endowment Workshops' GROUP BY booktitle\nbooktitle | count\nProceedings of the VLDB Endowment Workshops | 8\nrow_count: 1\nlineage: references__references=8\n\n[sql:a103f44aa226]\nSQL: SELECT booktitle, journal, COUNT(*) as count FROM references__references WHERE booktitle = 'Proceedings of the VLDB Endowment Workshops' GROUP BY booktitle, journal\nbooktitle | journal | count\nProceedings of the VLDB Endowment Workshops |  | 8\nrow_count: 1\nlineage: references__references=8",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-02",
+     "text": "International Conference on Data Engineering: 6 [sql:31340bf698bc]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:31340bf698bc"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:31340bf698bc]\nSQL: SELECT COUNT(*) FROM references__references WHERE booktitle = 'International Conference on Data Engineering'\nCOUNT(*)\n6\nrow_count: 1\nlineage: references__references=6",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-02",
+     "text": "ACM SIGMOD Conference: 6 [sql:9c82f579d080] [sql:ddefcdbc1a3d] [sql:263c02ca2d0e]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:9c82f579d080",
+      "sql:ddefcdbc1a3d",
+      "sql:263c02ca2d0e"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:9c82f579d080]\nSQL: SELECT COUNT(*) FROM references__references WHERE booktitle = 'ACM SIGMOD Conference'\nCOUNT(*)\n6\nrow_count: 1\nlineage: references__references=6\n\n[sql:ddefcdbc1a3d]\nSQL: SELECT booktitle, COUNT(*) as count FROM references__references WHERE booktitle IS NOT NULL GROUP BY booktitle ORDER BY count DESC\nbooktitle | count\nProceedings of the VLDB Endowment Workshops | 8\nInternational Conference on Data Engineering | 6\nACM SIGMOD Conference | 6\nConference on Information and Knowledge Management | 4\nEmpirical Methods in Natural Language Processing | 2\nrow_count: 5\nlineage: references__references=26\n\n[sql:263c02ca2d0e]\nSQL: SELECT COUNT(*) FROM references__references WHERE journal IS NOT NULL AND booktitle IS NOT NULL\nCOUNT(*)\n0\nrow_count: 1\nlineage: references__references=0",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-02",
+     "text": "Conference on Information and Knowledge Management: 4 [sql:f1c32275bae0] [sql:1a5eb2c631bc] [sql:d989a4e2603b]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:f1c32275bae0",
+      "sql:1a5eb2c631bc",
+      "sql:d989a4e2603b"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:f1c32275bae0]\nSQL: SELECT COUNT(*) FROM references__references WHERE booktitle = 'Conference on Information and Knowledge Management'\nCOUNT(*)\n4\nrow_count: 1\nlineage: references__references=4\n\n[sql:1a5eb2c631bc]\nSQL: SELECT COUNT(*) FROM references__references WHERE booktitle = 'Conference on Information and Knowledge Management' AND journal IS NULL\nCOUNT(*)\n4\nrow_count: 1\nlineage: references__references=4\n\n[sql:d989a4e2603b]\nSQL: SELECT * FROM references__references WHERE booktitle = 'Conference on Information and Knowledge Management'\n_rid | author | booktitle | doi | howpublished | journal | note | number | pages | publisher | title | volume | year\n2 | Iyer, Hana and Moreau, Kenji and Ibarra, Amara and Okada, Kenji | Conference on Information and Knowledge Management | 10.1411/375358 |  |  |  |  | 82--406 |  | Documents for Documents: An Evaluation |  | 2024\n6 | Lindqvist, Nadia and Ibarra, Dmitri | Conference on Information and Knowledge Management | 10.6398/850861 |  |  |  |  | 371--404 |  | Retrieval for Evidence: Methods and Limits |  | 2026\n21 | Ibarra, Priya | Conference on Information and Knowledge Management |  |  |  |  |  | 205--404 |  | Long Context for Agents: Methods and Limits |  | 2017\n34 | Rossi, Nadia and Bianchi, Elias and Tanaka, Rafael and Fischer, Callum | Conference on Information and Knowledge Management |  |  |  |  |  | 167--403 |  | Retrieval for Tables: A Study |  | 2018\nrow_count: 4\nlineage: references__references=4",
+     "verdict": null,
+     "quote": ""
+    },
+    {
+     "qid": "devformat-bib-02",
+     "text": "Empirical Methods in Natural Language Processing: 2 [sql:ddefcdbc1a3d] [sql:a22aa6451317]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:ddefcdbc1a3d",
+      "sql:a22aa6451317"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:ddefcdbc1a3d]\nSQL: SELECT booktitle, COUNT(*) as count FROM references__references WHERE booktitle IS NOT NULL GROUP BY booktitle ORDER BY count DESC\nbooktitle | count\nProceedings of the VLDB Endowment Workshops | 8\nInternational Conference on Data Engineering | 6\nACM SIGMOD Conference | 6\nConference on Information and Knowledge Management | 4\nEmpirical Methods in Natural Language Processing | 2\nrow_count: 5\nlineage: references__references=26\n\n[sql:a22aa6451317]\nSQL: SELECT booktitle, COUNT(*) as count FROM references__references WHERE booktitle LIKE 'Empirical Methods in Natural Language%' GROUP BY booktitle\nbooktitle | count\nEmpirical Methods in Natural Language Processing | 2\nrow_count: 1\nlineage: references__references=2",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 6,
+   "n_cited_factual": 6,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-ics-01",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_ics",
+   "gold_type": "number",
+   "unit": "hours",
+   "format": "ics",
+   "difficulty": "hard",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data — the sources do not contain: The specific dates, times, and locations of all events in Room 4B in March 2026 to verify the count and duration.; Confirmation that the events listed in the draft answer (e.g., Mar 3 Demo day prep, Mar 9 1:1, Mar 10 Demo day prep, Mar 10 Design review, Mar 13 Architecture sync, Mar 16 Daily standup, Mar 19 Daily standup, Mar 20 Sprint planning, Mar 23 Sprint planning, Mar 30 Sprint planning) actually exist in t.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "draft_source": null,
+   "draft_correct": null,
+   "draft_correct_secondary": null,
+   "draft_score": null,
+   "draft_method": null,
+   "draft_needs_judge": false,
+   "draft_transition": null,
+   "verification_summary": null,
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "simple",
+   "tool_calls": 36,
+   "steps": 40,
+   "tokens": 357075,
+   "cost_usd": 0.0,
+   "gpu_s": 164.68397270981222,
+   "latency_s": 163.602,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "team_calendar.ics"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 1,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": false,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-ics-02",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_ics",
+   "gold_type": "number",
+   "unit": "events",
+   "format": "ics",
+   "difficulty": "easy",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data — the sources do not contain: The organizer and attendee list for the event on Apr 2 (Backlog refinement) to confirm if Dana Whitfield is an attendee and who the organizer is.; The organizer and attendee list for the event on Apr 3 (Backlog refinement) to confirm if Dana Whitfield is an attendee and who the organizer is.; The organizer and attendee list for the event on Apr 6 (Architecture sync) to confirm if Dana Whitfield is an attendee and who the organizer is.; The organizer and attendee list for the event on Apr 7 (Incident review) to confirm if Dana Whitfield is an attendee and who the organizer is.; The organizer and attendee list for the event on Apr 9 (Architecture sync) to confirm if Dana Whitfield is an attendee and who the organizer is.; The organizer and attendee list for the event on Apr 13 (Design review) to confirm if Dana Whitfield is an attendee and who the organizer is.; The organizer and attendee list for the event on Apr 13 (Demo day prep) to confirm if Dana Whitfield is an attendee and who the organizer is.; The organizer and attendee list for the event on Apr 20 (Architecture sync) to confirm if Dana Whitfield is an attendee and who the organizer is.; The organizer and attendee list for the event on Apr 22 (Incident review) to confirm if Dana Whitfield is an attendee and who the organizer is.; The organizer and attendee list for the event on Apr 24 (Sprint planning) to confirm if Dana Whitfield is an attendee and who the organizer is.; The organizer and attendee list for the event on Apr 27 (Demo day prep) to confirm if Dana Whitfield is an attendee and who the organizer is.; The organizer and attendee list for the event on Apr 28 (Architecture sync) to confirm if Dana Whitfield is an attendee and who the organizer is.; The organizer and attendee list for the event on Apr 28 (Sprint planning) to confirm if Dana Whitfield is an attendee and who the organizer is.; The organizer and attendee list for the event on Apr 29 (Demo day prep) to confirm if Dana Whitfield is an attendee and who the organizer is.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "draft_source": null,
+   "draft_correct": null,
+   "draft_correct_secondary": null,
+   "draft_score": null,
+   "draft_method": null,
+   "draft_needs_judge": false,
+   "draft_transition": null,
+   "verification_summary": null,
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "simple",
+   "tool_calls": 14,
+   "steps": 18,
+   "tokens": 178784,
+   "cost_usd": 0.0,
+   "gpu_s": 312.92109883390367,
+   "latency_s": 313.034,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "team_calendar.ics"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 1,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": false,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-srt-01",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_srt",
+   "gold_type": "number",
+   "unit": "cues",
+   "format": "srt",
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "There are 48 subtitle cues spoken by MARA in the pilot episode [sql:7a23fd38f769].",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    48.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": "counted_noun",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "There are 48 subtitle cues spoken by MARA in the pilot episode [sql:7a23fd38f769].",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 1,
+     "cited": 1,
+     "uncited": 0
+    },
+    "final": {
+     "claims": 1,
+     "cited": 1
+    },
+    "statuses": {
+     "verified": 1,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 0,
+    "lead": "verified",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 1,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 1,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 0,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 1,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 1,
+   "ver_final_cited": 1,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 1,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 1,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 0,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 4,
+   "steps": 7,
+   "tokens": 17684,
+   "cost_usd": 0.0,
+   "gpu_s": 10.838019876740873,
+   "latency_s": 10.935,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "pilot_episode.srt"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 1,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "devformat-srt-01",
+     "text": "There are 48 subtitle cues spoken by MARA in the pilot episode [sql:7a23fd38f769].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:7a23fd38f769"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:7a23fd38f769]\nSQL: SELECT COUNT(*) FROM pilot_episode__subtitles WHERE text LIKE 'MARA:%'\nCOUNT(*)\n48\nrow_count: 1\nlineage: pilot_episode__subtitles=48",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 1,
+   "n_cited_factual": 1,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-srt-02",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_srt",
+   "gold_type": "number",
+   "unit": "s",
+   "format": "srt",
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The total on-screen time of subtitle cues in episode 2 that start at or after 00:10:00 and before 00:20:00 is approximately **257.75 seconds** (about 4 minutes and 18 seconds) [sql:2a3970bc2aa0].",
+   "needs_judge": true,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    2.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": true,
+   "method": "number_ambiguous_nojudge",
+   "signal": null,
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "draft_source": "record",
+   "draft_answer": "The total on-screen time of subtitle cues in episode 2 that start at or after 00:10:00 and before 00:20:00 is approximately **257.75 seconds** (about 4 minutes and 18 seconds) [sql:2a3970bc2aa0].",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "number_ambiguous_nojudge",
+   "draft_needs_judge": true,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 1,
+     "cited": 1,
+     "uncited": 0
+    },
+    "final": {
+     "claims": 1,
+     "cited": 1
+    },
+    "statuses": {
+     "verified": 1,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 0,
+    "lead": "verified",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 4,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 1,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 0,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 1,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 1,
+   "ver_final_cited": 1,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 4,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 1,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 0,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 8,
+   "steps": 13,
+   "tokens": 49019,
+   "cost_usd": 0.0,
+   "gpu_s": 74.7898510824889,
+   "latency_s": 74.944,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "episode_02.srt"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 1,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "devformat-srt-02",
+     "text": "The total on-screen time of subtitle cues in episode 2 that start at or after 00:10:00 and before 00:20:00 is approximately **257.75 seconds** (about 4 minutes and 18 seconds) [sql:2a3970bc2aa0].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:2a3970bc2aa0"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:2a3970bc2aa0]\nSQL: SELECT SUM(\n    (CAST(substr(end_time, 1, 2) AS REAL) * 3600 +\n     CAST(substr(end_time, 4, 2) AS REAL) * 60 +\n     CAST(substr(end_time, 7, 2) AS REAL) +\n     CAST(substr(end_time, 10, 3) AS REAL) / 1000) -\n    (CAST(substr(start_time, 1, 2) AS REAL) * 3600 +\n     CAST(substr(start_time, 4, 2) AS REAL) * 60 +\n     CAST(substr(start_time, 7, 2) AS REAL) +\n     CAST(substr(start_time, 10, 3) AS REAL) / 1000)\n) AS total_seconds\nFROM episode_02__subtitles\nWHERE start_time >= '00:10:00,000' AND start_time < '00:20:00,000'\ntotal_seconds\n257.74799999999937\nrow_count: 1\nlineage: episode_02__subtitles=97",
+     "verdict": null,
+     "quote": ""
+    }
+   ],
+   "grounded": [],
+   "n_factual": 1,
+   "n_cited_factual": 1,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-vcf-01",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_vcf",
+   "gold_type": "number",
+   "unit": "contacts",
+   "format": "vcf",
+   "difficulty": "easy",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data. The vendors_vcf source is empty and contains no tables or data, so it is not possible to count contacts for Lumen Freight.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "draft_source": "same_as_final",
+   "draft_answer": "Cannot determine: not in the data. The vendors_vcf source is empty and contains no tables or data, so it is not possible to count contacts for Lumen Freight.",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "abstained_on_answerable",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "skipped": "the draft abstains",
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "simple",
+   "tool_calls": 1,
+   "steps": 2,
+   "tokens": 5368,
+   "cost_usd": 0.0,
+   "gpu_s": 7.012462750077248,
+   "latency_s": 7.032,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 2,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": false,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "devformat-vcf-02",
+   "set": "dev_formats",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "devformat_vcf",
+   "gold_type": "number",
+   "unit": "contacts",
+   "format": "vcf",
+   "difficulty": "easy",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data — the sources do not contain: BDAY for Aiko Ibarra; BDAY for Saanvi Duarte; BDAY for Priya Lindqvist.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "draft_source": null,
+   "draft_correct": null,
+   "draft_correct_secondary": null,
+   "draft_score": null,
+   "draft_method": null,
+   "draft_needs_judge": false,
+   "draft_transition": null,
+   "verification_summary": null,
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "simple",
+   "tool_calls": 10,
+   "steps": 14,
+   "tokens": 114933,
+   "cost_usd": 0.0,
+   "gpu_s": 97.76221270859241,
+   "latency_s": 97.548,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "team_contacts.vcf"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 1,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": false,
+   "grounded_na_claims": 0
+  }
+ ],
+ "unscored_qids": [],
+ "manifest": {
+  "label": "E5b_dev_formats",
+  "commit": "unknown",
+  "code_trees": {
+   "omnirag": "e3010c3c74dc",
+   "eval": "366c8fcbf908",
+   "configs": "c14b41db1547"
+  },
+  "dirty_tree": false,
+  "config_fingerprint": "07b51c9605c7",
+  "components": {
+   "two_paths": true,
+   "agentic": true,
+   "planner": true,
+   "reflection": true,
+   "verification": true,
+   "subagents": true,
+   "parsergen": true,
+   "thorough": false,
+   "versions": true
+  },
+  "profiles": [],
+  "profile": "default",
+  "mixed": false,
+  "mode": "local",
+  "models": {
+   "answer": "omni-answer",
+   "embed": "Qwen/Qwen3-Embedding-0.6B",
+   "fullread": "openai/gpt-6-luna",
+   "judge": "anthropic/claude-haiku-5.5",
+   "planner": "omni-answer",
+   "reflect": "omni-answer",
+   "router": "omni-answer",
+   "verifier_num": "omni-answer",
+   "verifier_text": "google/gemini-2.5-flash-lite",
+   "vision": "omni-answer"
+  },
+  "hardware": "unspecified",
+  "budget_cap_usd": 2.0,
+  "started_at": "2026-11-28T08:31:03+00:00",
+  "ended_at": "2026-11-28T08:51:50+00:00",
+  "status": "complete",
+  "stop_reason": null,
+  "spent_usd": 0.0,
+  "questions": 8,
+  "question_ids": [
+   "devformat-ics-01",
+   "devformat-ics-02",
+   "devformat-vcf-01",
+   "devformat-vcf-02",
+   "devformat-srt-01",
+   "devformat-srt-02",
+   "devformat-bib-01",
+   "devformat-bib-02"
+  ],
+  "systems_info": {
+   "omnirag/1": {
+    "ingest_fingerprint": "72a7235d",
+    "indexes": {
+     "devformat_bib": "/Users/kxia/fp/wt/e5b/data/index/devformat_bib@72a7235d",
+     "devformat_ics": "/Users/kxia/fp/wt/e5b/data/index/devformat_ics@72a7235d",
+     "devformat_srt": "/Users/kxia/fp/wt/e5b/data/index/devformat_srt@72a7235d",
+     "devformat_vcf": "/Users/kxia/fp/wt/e5b/data/index/devformat_vcf@72a7235d"
+    },
+    "sources": {
+     "devformat_bib": {
+      "n": 3,
+      "ids_sha256": "a82414f3421a30cb"
+     },
+     "devformat_ics": {
+      "n": 3,
+      "ids_sha256": "f4469af32be64040"
+     },
+     "devformat_srt": {
+      "n": 3,
+      "ids_sha256": "96569b08ff13b88f"
+     },
+     "devformat_vcf": {
+      "n": 3,
+      "ids_sha256": "ce4421e841efba44"
+     }
+    },
+    "degraded": {
+     "devformat_bib": {
+      "zotero_export_partial_bib": {
+       "parsergen": "checks_failed"
+      }
+     },
+     "devformat_ics": {
+      "dataconf_2026_ics": {
+       "parsergen": "partial"
+      },
+      "facilities_export_ics": {
+       "parsergen": "checks_failed"
+      },
+      "team_calendar_ics": {
+       "parsergen": "checks_failed"
+      }
+     },
+     "devformat_srt": {
+      "episode_03_draft_srt": {
+       "parsergen": "partial"
+      }
+     },
+     "devformat_vcf": {
+      "legacy_crm_export_vcf": {
+       "parsergen": "checks_failed"
+      },
+      "team_contacts_vcf": {
+       "parsergen": "checks_failed"
+      },
+      "vendors_vcf": {
+       "parsergen": "checks_failed"
+      }
+     }
+    }
+   }
+  },
+  "prepared": {
+   "omnirag": {
+    "devformat_ics": {
+     "rep": 1,
+     "at": "2026-11-28T08:35:43+00:00"
+    },
+    "devformat_vcf": {
+     "rep": 1,
+     "at": "2026-11-28T08:40:16+00:00"
+    },
+    "devformat_srt": {
+     "rep": 1,
+     "at": "2026-11-28T08:41:26+00:00"
+    },
+    "devformat_bib": {
+     "rep": 1,
+     "at": "2026-11-28T08:45:14+00:00"
+    }
+   }
+  },
+  "index_drift": false,
+  "index_drift_reps": {},
+  "invocations": [
+   {
+    "sets": "dev_formats",
+    "systems": [
+     "omnirag"
+    ],
+    "profiles": [],
+    "profile": "default",
+    "repeats": 1,
+    "concurrency": 2,
+    "config_fingerprint": "07b51c9605c7",
+    "commit": "unknown",
+    "code_trees": {
+     "omnirag": "e3010c3c74dc",
+     "eval": "366c8fcbf908",
+     "configs": "c14b41db1547"
+    },
+    "dirty_tree": false,
+    "started_at": "2026-11-28T08:31:03+00:00",
+    "ended_at": "2026-11-28T08:51:50+00:00",
+    "status": "complete",
+    "stop_reason": null,
+    "question_files": {
+     "dev_formats": "684ed64b35e4610f213da390694050059272443e6a89bbe9740857373ba5ce08"
+    },
+    "corpus_manifests": {
+     "devformat_ics": "444fd68d6ef4d46c0bb7110a0e96184e9e8c94188a12eeffaea248797612e389",
+     "devformat_vcf": "f98a428104e3a1351e4ddb7026c561f86cb2fa0144e22bbdb50090800b8ac057",
+     "devformat_srt": "4ac632311982f5d989904346c043c5c5875524af1c4f1f41effc2e0320b9a8d1",
+     "devformat_bib": "69a12ff44be6beb4b53b31ce629ca352b106a079caebd9d600c99066599bfd6c"
+    },
+    "served_models": {
+     "local_embed": [
+      "Qwen/Qwen3-Embedding-0.6B"
+     ],
+     "local_answer": [
+      "omni-answer"
+     ]
+    },
+    "error_results": 0,
+    "deterministic_error_results": 0,
+    "done": 8,
+    "skipped": 0,
+    "errors": 0
+   }
+  ]
+ },
+ "context_uncaptured": {
+  "omnirag": {
+   "answers": 0,
+   "of": 8,
+   "factual_claims_not_grounded": 0
+  }
+ },
+ "gold_sha256": {
+  "allformat.jsonl": "d63cd40f54e51e67a737352a073f160a67c406b1b10a4f30d195f8919e6682a5",
+  "core_easy.jsonl": "1107cf24addf124bb01101243def67e9e0825da3a36df3b94597f3258cc4eef0",
+  "core_hard.jsonl": "033f80ad60f68a4b796716e12523cec976c9f063eabacc1eddf80a6033c5f831",
+  "core_public.jsonl": "4ef3331eacaf92d96e20aa7e878b8ed887917f639c4ca60b2ab8f9186a4a74d5",
+  "dev.jsonl": "a121832e2c27b6d1dfc2f783d7cd8f7ac5cb3b07ebaaf864dd523fbe2f51928e",
+  "dev_formats.jsonl": "866d478935a7e435f631933ccc22cb54ec00804cecfaaa867ab46ecc3012b8d0",
+  "dev_public.jsonl": "fc4cb26dbf16d283fba27928c280aebc3fbd8577811ae5f5e1b5dc9072289b26"
+ },
+ "judge": null,
+ "settings": {
+  "strict_money_rel_tol": 0.001,
+  "money_units": [
+   "USD",
+   "USD k",
+   "USD million"
+  ],
+  "unit_scales": {
+   "USD k": 1000,
+   "USD million": 1000000,
+   "million": 1000000,
+   "thousand": 1000
+  },
+  "percent_units": [
+   "percent",
+   "%",
+   "accuracy",
+   "WER"
+  ],
+  "text_match_max_tokens": 12,
+  "short_scale_units": [
+   "USD",
+   "USD k",
+   "USD million",
+   "million",
+   "thousand",
+   ""
+  ],
+  "number_words": {
+   "max": 20,
+   "dozen": true
+  },
+  "explicit_units": [
+   "GPU-hours",
+   "GPU-hour",
+   "GPU-minutes",
+   "GPU-minute",
+   "hours",
+   "hour",
+   "hrs",
+   "hr",
+   "h",
+   "minutes",
+   "minute",
+   "min",
+   "seconds",
+   "second",
+   "sec",
+   "s",
+   "ms",
+   "days",
+   "day",
+   "weeks",
+   "week",
+   "months",
+   "month",
+   "years",
+   "year",
+   "USD",
+   "EUR",
+   "GBP",
+   "km",
+   "mi",
+   "miles",
+   "mile",
+   "m",
+   "GB",
+   "MB",
+   "TB",
+   "bpm",
+   "mV",
+   "x",
+   "kilometers",
+   "kilometres",
+   "meters",
+   "metres",
+   "dollars",
+   "dollar",
+   "secs",
+   "mins"
+  ],
+  "unit_dimensions": {
+   "time": [
+    "seconds",
+    "second",
+    "sec",
+    "secs",
+    "s",
+    "ms",
+    "minutes",
+    "minute",
+    "min",
+    "mins",
+    "hours",
+    "hour",
+    "hrs",
+    "hr",
+    "h",
+    "days",
+    "day",
+    "weeks",
+    "week",
+    "months",
+    "month",
+    "years",
+    "year"
+   ],
+   "compute": [
+    "GPU-hours",
+    "GPU-hour",
+    "GPU-minutes",
+    "GPU-minute"
+   ],
+   "distance": [
+    "km",
+    "kilometers",
+    "kilometres",
+    "mi",
+    "miles",
+    "mile",
+    "m",
+    "meters",
+    "metres"
+   ],
+   "money": [
+    "USD",
+    "EUR",
+    "GBP",
+    "dollars",
+    "dollar"
+   ],
+   "data": [
+    "GB",
+    "MB",
+    "TB"
+   ]
+  },
+  "absence_phrases": [
+   "does not exist",
+   "do not exist",
+   "doesn't exist",
+   "no such",
+   "not found in"
+  ],
+  "partial_counts_as_correct": false,
+  "judge": {
+   "temperature": 0,
+   "retries": 2,
+   "max_evidence_chars": 6000,
+   "max_context_chars": 24000,
+   "failure_warn_rate": 0.05,
+   "max_claims_per_question": 40
+  },
+  "verification": {
+   "read_draft_from_trace": true
+  },
+  "stats": {
+   "confidence": 0.95,
+   "bootstrap_resamples": 10000,
+   "bootstrap_seed": 20261128
+  },
+  "spotcheck": {
+   "size": 100,
+   "seed": 20261128,
+   "flagged_first": true
+  },
+  "tables": {
+   "core_sets": [
+    "core_easy",
+    "core_hard",
+    "core_public"
+   ],
+   "allformat_sets": [
+    "allformat"
+   ],
+   "allformat_dev_sets": [
+    "dev_formats"
+   ]
+  },
+  "format_text_readable": {
+   "eml": true,
+   "ipynb": true,
+   "gpx": true,
+   "health": true,
+   "ics": true,
+   "vcf": true,
+   "srt": true,
+   "bib": true,
+   "parquet": false,
+   "slack": false,
+   "pptx": false,
+   "epub": false
+  }
+ },
+ "tables": {
+  "table1_core": [],
+  "table2_allformat": [
+   {
+    "system": "omnirag",
+    "group": "dev_formats",
+    "name": "all",
+    "text_readable_without_parser": "",
+    "n": 8,
+    "n_results": 8,
+    "accuracy": 0.125,
+    "acc_ci_lo": 0.0,
+    "acc_ci_hi": 0.375,
+    "accuracy_secondary": 0.125,
+    "judge_unusable_answers": 0,
+    "judge_needed": 2
+   },
+   {
+    "system": "omnirag",
+    "group": "dev_formats",
+    "name": "bib",
+    "text_readable_without_parser": true,
+    "n": 2,
+    "n_results": 2,
+    "accuracy": 0.0,
+    "acc_ci_lo": 0.0,
+    "acc_ci_hi": 0.0,
+    "accuracy_secondary": 0.0,
+    "judge_unusable_answers": 0,
+    "judge_needed": 1
+   },
+   {
+    "system": "omnirag",
+    "group": "dev_formats",
+    "name": "ics",
+    "text_readable_without_parser": true,
+    "n": 2,
+    "n_results": 2,
+    "accuracy": 0.0,
+    "acc_ci_lo": 0.0,
+    "acc_ci_hi": 0.0,
+    "accuracy_secondary": 0.0,
+    "judge_unusable_answers": 0,
+    "judge_needed": 0
+   },
+   {
+    "system": "omnirag",
+    "group": "dev_formats",
+    "name": "srt",
+    "text_readable_without_parser": true,
+    "n": 2,
+    "n_results": 2,
+    "accuracy": 0.5,
+    "acc_ci_lo": 0.0,
+    "acc_ci_hi": 1.0,
+    "accuracy_secondary": 0.5,
+    "judge_unusable_answers": 0,
+    "judge_needed": 1
+   },
+   {
+    "system": "omnirag",
+    "group": "dev_formats",
+    "name": "vcf",
+    "text_readable_without_parser": true,
+    "n": 2,
+    "n_results": 2,
+    "accuracy": 0.0,
+    "acc_ci_lo": 0.0,
+    "acc_ci_hi": 0.0,
+    "accuracy_secondary": 0.0,
+    "judge_unusable_answers": 0,
+    "judge_needed": 0
+   }
+  ],
+  "table3_ablations": [],
+  "comparisons": [],
+  "verification": [
+   {
+    "system": "omnirag",
+    "group": "all",
+    "results": 8,
+    "n_draft": 5,
+    "accuracy_draft": 0.2,
+    "draft_ci_lo": 0.0,
+    "draft_ci_hi": 0.6,
+    "accuracy_final": 0.2,
+    "final_ci_lo": 0.0,
+    "final_ci_hi": 0.6,
+    "n_questions": 5,
+    "diff_final_minus_draft": 0.0,
+    "ci_lo": 0.0,
+    "ci_hi": 0.0,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0,
+    "same": 5,
+    "mcnemar_p": 1.0,
+    "draft_needs_judge": 2
+   },
+   {
+    "system": "omnirag",
+    "group": "set:dev_formats",
+    "results": 8,
+    "n_draft": 5,
+    "accuracy_draft": 0.2,
+    "draft_ci_lo": 0.0,
+    "draft_ci_hi": 0.6,
+    "accuracy_final": 0.2,
+    "final_ci_lo": 0.0,
+    "final_ci_hi": 0.6,
+    "n_questions": 5,
+    "diff_final_minus_draft": 0.0,
+    "ci_lo": 0.0,
+    "ci_hi": 0.0,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0,
+    "same": 5,
+    "mcnemar_p": 1.0,
+    "draft_needs_judge": 2
+   }
+  ]
+ },
+ "judge_failures": [
+  {
+   "system": "omnirag",
+   "set": "dev_formats",
+   "judge_items": 0,
+   "judge_unusable_answers": 0,
+   "judge_unusable_claims": 0,
+   "failure_rate": null
+  }
+ ],
+ "warnings": [],
+ "notes": {
+  "accuracy": "Accuracy: mean over questions of the per-question mean over repeats; CI: percentile bootstrap over questions (resamples and seed in eval/scoring.yaml). n = questions; judge failures are excluded and counted (judge_unusable_*).",
+  "rates": "false_support_*, grounded_unsupported, citation_coverage: ratio of claim counts summed over repeats; CI: cluster bootstrap by question id (claims and repeats of a question are one cluster). Full-read is the reference: no citations, so these are N/A.",
+  "draft": "Draft vs final: the answer before verification and after it, scored by the same scorer, settings and judge, on the same questions and repeats (n_draft). wrong_to_right: verification fixed the answer; right_to_wrong: it broke it. McNemar: exact, on per-repeat pairs. n/a where no verification summary or draft was saved (older runs). The draft text is read from the question's trace.",
+  "paired": "Paired comparison: accuracy difference with a paired bootstrap over questions (per-question mean over repeats); McNemar exact test on per-repeat pairs (same qid and rep) pooled over questions (repeats of one question are not independent, so p is optimistic when repeats > 1)."
+ },
+ "scoring_notes": [],
+ "judge_used": false,
+ "ablation_judge": {}
+}

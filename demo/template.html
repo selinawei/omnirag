@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OmniRAG Demo</title>
+<style>
+:root {
+  --bg: #f4f6f9; --surface: #ffffff; --surface-2: #f6f8fb; --ink: #16202b; --ink-2: #5b6776; --line: #e2e7ed; --wire: #b8c1cc;
+  --omni: #257de0; --full: #e8692a; --rag: #00a383; --ok: #0a8f1f; --bad: #d23b3c; --warn: #c98a00; --gold: #e0a100;
+  --q-bg: #eceff3; --q-fg: #2b3644; --file-bg: #f3ece0; --file-fg: #6b4e1f; --stage-bg: #e8ebf0; --stage-fg: #3b4757;
+  --llm-bg: #efe9fd; --llm-fg: #5b3cc4; --tool-bg: #fbe8e8; --tool-fg: #8c1d1d; --agent-bg: #e4effd; --agent-fg: #1556b8;
+  --verify-bg: #e5f5e8; --verify-fg: #0c6b1d; --step-bg: #fff; --step-fg: #2b3644; --answer-bg: #1f2a37; --answer-fg: #fff;
+  --chunk-bg: #e2f5f0; --chunk-fg: #0b6b57;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Noto Sans SC", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #0e1217; --surface: #161b22; --surface-2: #1b2129; --ink: #e9edf2; --ink-2: #9ba6b3; --line: #2a323c; --wire: #4a5563;
+    --omni: #4c9cf0; --full: #f0843f; --rag: #1fbf9b; --ok: #3fc456; --bad: #ef6b6b; --warn: #e3b341;
+    --q-bg: #252c36; --q-fg: #dfe5ec; --file-bg: #2f281c; --file-fg: #e8c98f; --stage-bg: #232a33; --stage-fg: #c9d2dc;
+    --llm-bg: #2a2342; --llm-fg: #c4b2ff; --tool-bg: #3a2020; --tool-fg: #ffb3b3; --agent-bg: #1a2c47; --agent-fg: #9cc7ff;
+    --verify-bg: #16301c; --verify-fg: #8fe0a0; --step-bg: #161b22; --step-fg: #dfe5ec; --answer-bg: #e9edf2; --answer-fg: #10161d;
+    --chunk-bg: #13302a; --chunk-fg: #8fe3cf; color-scheme: dark; }
+}
+:root[data-theme="dark"] { --bg: #0e1217; --surface: #161b22; --surface-2: #1b2129; --ink: #e9edf2; --ink-2: #9ba6b3; --line: #2a323c; --wire: #4a5563;
+  --omni: #4c9cf0; --full: #f0843f; --rag: #1fbf9b; --ok: #3fc456; --bad: #ef6b6b; --warn: #e3b341;
+  --q-bg: #252c36; --q-fg: #dfe5ec; --file-bg: #2f281c; --file-fg: #e8c98f; --stage-bg: #232a33; --stage-fg: #c9d2dc;
+  --llm-bg: #2a2342; --llm-fg: #c4b2ff; --tool-bg: #3a2020; --tool-fg: #ffb3b3; --agent-bg: #1a2c47; --agent-fg: #9cc7ff;
+  --verify-bg: #16301c; --verify-fg: #8fe0a0; --step-bg: #161b22; --step-fg: #dfe5ec; --answer-bg: #e9edf2; --answer-fg: #10161d;
+  --chunk-bg: #13302a; --chunk-fg: #8fe3cf; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 var(--sans); }
+.wrap { max-width: 1600px; margin: 0 auto; padding: 16px 16px 40px; }
+header.top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-bottom: 10px; }
+h1 { font-size: 24px; margin: 0; letter-spacing: -.01em; }
+h1 b { color: var(--omni); }
+.tag { color: var(--ink-2); font-size: 14px; flex: 1 1 300px; }
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+button { font: inherit; cursor: pointer; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 8px; padding: 6px 12px; }
+button:hover { border-color: var(--ink-2); }
+button.on { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+button.primary { background: var(--omni); color: #fff; border-color: var(--omni); font-weight: 600; }
+.controls { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.controls select { font: inherit; padding: 5px 6px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
+.qcard { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 22px; margin-bottom: 10px; }
+.qcard .q { font-size: 19px; font-weight: 600; }
+.qcard .meta { color: var(--ink-2); font-size: 13.5px; }
+.qcard .gold { text-align: right; align-self: center; }
+.qcard .gold span { display: block; color: var(--ink-2); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }
+.qcard .gold b { font-size: 22px; }
+.chips { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 4px; }
+.chip { font-size: 12px; padding: 1px 8px; border-radius: 99px; background: var(--surface-2); border: 1px solid var(--line); color: var(--ink-2); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--ink-2); margin: 0 0 10px; align-items: center; }
+.legend .pill { position: static; display: inline-block; height: 20px; line-height: 16px; font-size: 10.5px; padding: 0 7px; cursor: default; width: auto; }
+.cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 1100px) { .cols { grid-template-columns: minmax(0, 1fr); } }
+.col { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; display: flex; flex-direction: column; min-width: 0; border-top: 5px solid var(--c); }
+.col[data-k="fullread"] { --c: var(--full); } .col[data-k="ragflow"] { --c: var(--rag); } .col[data-k="omnirag"] { --c: var(--omni); }
+.colhead { padding: 10px 14px 8px; border-bottom: 1px solid var(--line); }
+.colhead h2 { margin: 0; font-size: 18px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.colhead h2 small { font-size: 12.5px; font-weight: 400; color: var(--ink-2); }
+.shape { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin-top: 6px; font-size: 12px; }
+.shape span { border: 1px solid var(--c); border-radius: 6px; padding: 1px 6px; background: var(--surface-2); }
+.shape i { color: var(--ink-2); font-style: normal; }
+.counter { margin-top: 5px; font-size: 12px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.caption { padding: 7px 14px; border-bottom: 1px solid var(--line); background: var(--surface-2); height: 62px; overflow: hidden; font-size: 13px; }
+.caption b { display: block; font-size: 13.5px; }
+.caption span { color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.canvas-wrap { flex: none; overflow: auto; height: 62vh; min-height: 380px; }
+.canvas { position: relative; margin: 0 auto; }
+.canvas svg { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; }
+.canvas svg path { fill: none; stroke: var(--wire); stroke-width: 1.6; }
+.canvas svg path.dash { stroke-dasharray: 4 4; }
+.canvas svg text { fill: var(--ink-2); font: italic 10.5px var(--sans); }
+.canvas .hid { visibility: hidden; }
+.pill { position: absolute; height: 26px; border-radius: 13px; border: 1.5px solid transparent; font: 600 11.5px/23px var(--mono); text-align: center;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 0 7px; cursor: pointer; }
+.pill:hover { filter: brightness(.96); }
+.pill.k-question { background: var(--q-bg); color: var(--q-fg); border-color: var(--line); }
+.pill.k-file { background: var(--file-bg); color: var(--file-fg); }
+.pill.k-stage { background: var(--stage-bg); color: var(--stage-fg); }
+.pill.k-llm { background: var(--llm-bg); color: var(--llm-fg); }
+.pill.k-tool { background: var(--tool-bg); color: var(--tool-fg); }
+.pill.k-agent { background: var(--agent-bg); color: var(--agent-fg); }
+.pill.k-verify { background: var(--verify-bg); color: var(--verify-fg); }
+.pill.k-chunk { background: var(--chunk-bg); color: var(--chunk-fg); }
+.pill.k-step { background: var(--step-bg); color: var(--step-fg); border-color: var(--ink-2); }
+.pill.k-answer { background: var(--answer-bg); color: var(--answer-fg); }
+.pill.narrow { font-size: 10px; padding: 0 2px; letter-spacing: -.02em; }
+.pill.dashed { border-style: dashed; }
+.pill.s-ok { border-color: var(--ok); }
+.pill.s-bad { border-color: var(--bad); border-width: 2px; color: var(--bad); }
+.pill.k-answer.s-bad { background: var(--bad); color: #fff; }
+.pill.k-answer.s-ok { background: var(--ok); color: #fff; }
+.pill.s-warn { border-color: var(--warn); }
+.pill.s-dim { opacity: .5; }
+.pill.s-key { box-shadow: 0 0 0 2px var(--gold); }
+.pill.active { box-shadow: 0 0 0 3px var(--gold); }
+.pill.flash { animation: pop .5s ease-out; }
+@keyframes pop { from { transform: scale(1.15); } to { transform: none; } }
+.res { border-top: 1px solid var(--line); padding: 10px 14px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 10px; align-items: center; min-height: 64px; }
+.res.hid > * { visibility: hidden; }
+.res .big { font-size: 30px; font-weight: 700; grid-row: span 2; }
+.res .big.ok { color: var(--ok); } .res .big.bad { color: var(--bad); }
+.res .ans { font-size: 16px; font-weight: 600; }
+.res .why { font-size: 12.5px; color: var(--ink-2); }
+.concl { margin-top: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; }
+.concl.hid { display: none; }
+.concl h3 { margin: 0 0 8px; font-size: 18px; }
+table.cmp { border-collapse: collapse; width: 100%; font-size: 14px; margin-bottom: 10px; }
+table.cmp th, table.cmp td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.cmp th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-2); }
+table.cmp td.y { color: var(--ok); font-weight: 600; } table.cmp td.n { color: var(--bad); font-weight: 600; }
+table.cmp tr.omni td { background: color-mix(in srgb, var(--omni) 9%, transparent); }
+.concl ul { margin: 6px 0 0; padding-left: 20px; }
+.concl li { margin: 4px 0; }
+.drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(640px, 100vw); background: var(--surface); border-left: 1px solid var(--line);
+  box-shadow: -10px 0 30px rgba(0,0,0,.15); transform: translateX(105%); transition: transform .2s; z-index: 10; display: flex; flex-direction: column; }
+.drawer.open { transform: none; }
+.drawer header { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.drawer header h4 { margin: 0; flex: 1; font-size: 16px; }
+.drawer .body { overflow: auto; padding: 10px 16px 30px; }
+.blk { margin: 10px 0; }
+.blk h5 { margin: 0 0 4px; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-2); }
+.blk .t { white-space: pre-wrap; font-size: 14px; }
+.blk pre { margin: 0; white-space: pre-wrap; word-break: break-word; font: 12.5px/1.45 var(--mono); background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; max-height: 380px; overflow: auto; }
+.blk table { border-collapse: collapse; font-size: 12.5px; width: 100%; }
+.blk td, .blk th { border: 1px solid var(--line); padding: 3px 6px; text-align: left; vertical-align: top; }
+.blk img { max-width: 100%; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.strip { position: relative; height: 34px; border-radius: 6px; background: var(--surface-2); border: 1px solid var(--line); margin: 6px 0 4px; }
+.strip i { position: absolute; top: -3px; bottom: -3px; width: 3px; margin-left: -1px; background: var(--ink-2); border-radius: 2px; }
+.strip i.bad { background: var(--bad); width: 4px; }
+.strip i.tick { top: 5px; bottom: 5px; width: 2px; }
+.strip-legend { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--ink-2); }
+.strip-keys { font-size: 12.5px; margin-top: 4px; }
+.strip-keys span { margin-right: 12px; display: inline-block; } .strip-keys span.bad { color: var(--bad); font-weight: 600; }
+.foot { margin-top: 16px; color: var(--ink-2); font-size: 12px; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+kbd { font: 11px var(--mono); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 4px; }
+@media (prefers-reduced-motion: reduce) { .pill.flash { animation: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1><b>OmniRAG</b> · one question, three systems</h1>
+    <div class="tag">Each system drawn as a flowchart and replayed from its recorded evaluation run: preprocessing, every model call, sub-agent and tool call, then the answer.</div>
+  </header>
+  <header class="top">
+    <div class="tabs" id="tabs"></div>
+    <div class="controls">
+      <button class="primary" id="play">▶ Replay</button>
+      <button id="step" title="one step (→)">Step</button>
+      <button id="skip">Skip to end</button>
+      <select id="speed" aria-label="speed"><option value="700">0.5×</option><option value="350" selected>1×</option><option value="170">2×</option><option value="80">4×</option></select>
+      <button id="theme" title="light / dark">◐</button>
+    </div>
+  </header>
+  <section class="qcard" id="qcard"></section>
+  <div class="legend" id="legend"></div>
+  <section class="cols" id="cols"></section>
+  <section class="concl" id="concl"></section>
+  <div class="foot"><span>Click any pill for its recorded inputs and outputs. <kbd>Space</kbd> play/pause · <kbd>→</kbd> step · <kbd>Esc</kbd> close.</span><span><!--@STAMP@--></span></div>
+</div>
+<aside class="drawer" id="drawer" aria-hidden="true"><header><h4 id="dtitle"></h4><button id="dclose">Close</button></header><div class="body" id="dbody"></div></aside>
+<script>
+const DATA = /*@DATA@*/null;
+const $ = (s) => document.querySelector(s);
+const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+const SVG = 'http://www.w3.org/2000/svg';
+const G = { h: 26, pitch: 40, top: 14, trunkW: 184, minW: 40 };
+let cur = 0, timer = null, state = { shown: {}, queues: {} };
+
+/* ---------- layout: pills on a grid, wires as SVG paths; a fork splits the width into lanes that merge again ---------- */
+function layoutFlow(items, cx, width, y, anchors, out) {
+  for (const it of items) {
+    if (it.type === 'pill') {
+      const w = Math.max(G.minW, Math.min(G.trunkW, width - 10));
+      out.pills.push({ p: it, x: cx - w / 2, y, w });
+      if (anchors.length === 1 && !anchors[0].skip) {
+        const a = anchors[0];
+        out.wires.push({ d: Math.abs(a.x - cx) < .5 ? `M${a.x} ${a.y}V${y}` : `M${a.x} ${a.y}V${y - 7}H${cx}V${y}`, owner: it.id });
+      } else if (anchors.length > 1) {
+        const ym = y - (G.pitch - G.h) / 2, maxY = Math.max(...anchors.map((a) => a.y));
+        for (const a of anchors) {
+          out.wires.push({ d: `M${a.x} ${a.y}V${ym}`, owner: it.id, dash: a.y < maxY - 1 });  // a lane that ended early: dashed tail
+          out.wires.push({ d: `M${a.x} ${ym}H${cx}V${y}`, owner: it.id });
+        }
+      }
+      anchors = [{ x: cx, y: y + G.h }];
+      y += G.pitch;
+    } else {
+      const n = it.lanes.length, laneW = width / n;
+      if (anchors.length > 1) {  // a fork straight after a fork: merge into a junction first
+        const ym = y - 6;
+        for (const a of anchors) out.wires.push({ d: `M${a.x} ${a.y}V${ym}H${cx}`, owner: it.lanes[0][0].id });
+        anchors = [{ x: cx, y: ym }];
+        y += 8;
+      }
+      y += 6;
+      const a = anchors[0] || { x: cx, y: y - 12 }, ybar = y - 9;
+      if (it.caption) out.labels.push({ x: cx - width / 2 + 4, y: ybar - 4, t: it.caption, owner: it.lanes[0][0].id });
+      const ends = [];
+      let maxY = y;
+      it.lanes.forEach((lane, i) => {
+        const lx = cx - width / 2 + laneW * (i + .5);
+        out.wires.push({ d: `M${a.x} ${a.y}V${ybar}H${lx}V${y}`, owner: lane[0].id });
+        const r = layoutFlow(lane, lx, laneW, y, [{ x: lx, y, skip: true }], out);
+        ends.push(...r.anchors);
+        maxY = Math.max(maxY, r.y);
+      });
+      anchors = ends;
+      y = maxY + 6;
+    }
+  }
+  return { y, anchors };
+}
+
+function revealOrder(flow) {  // the order things happened: recorded start time where there is one, else document order
+  const seq = [];
+  const walk = (items) => items.forEach((it) => { if (it.type === 'pill') seq.push(it); else it.lanes.forEach(walk); });
+  walk(flow);
+  let last = -1e9;
+  const keyed = seq.map((p, i) => { const k = p.t != null ? p.t : last; last = k; return { p, k, i }; });
+  keyed.sort((a, b) => a.k - b.k || a.i - b.i);
+  return keyed.map((x) => x.p);
+}
+
+function drawCanvas(sys) {
+  const wrap = $('#cw-' + sys.key), cv = $('#cv-' + sys.key);
+  const W = Math.max(280, wrap.clientWidth - 12);
+  const out = { pills: [], wires: [], labels: [] };
+  const r = layoutFlow(sys.flow, W / 2, W, G.top, [], out);
+  const H = r.y + 16;
+  cv.replaceChildren(); cv.style.width = W + 'px'; cv.style.height = H + 'px';
+  const svg = document.createElementNS(SVG, 'svg'); svg.setAttribute('width', W); svg.setAttribute('height', H);
+  const shown = state.shown[sys.key];
+  const hide = (id) => shown && !shown.has(id);
+  for (const w of out.wires) {
+    const p = document.createElementNS(SVG, 'path'); p.setAttribute('d', w.d); p.dataset.owner = w.owner;
+    if (w.dash) p.classList.add('dash'); if (hide(w.owner)) p.classList.add('hid'); svg.append(p);
+  }
+  for (const l of out.labels) {
+    const t = document.createElementNS(SVG, 'text'); t.setAttribute('x', l.x); t.setAttribute('y', l.y); t.textContent = l.t; t.dataset.owner = l.owner;
+    if (hide(l.owner)) t.classList.add('hid'); svg.append(t);
+  }
+  cv.append(svg);
+  for (const q of out.pills) {
+    const p = q.p, b = el('button', `pill k-${p.kind}` + (p.status ? ' s-' + p.status : '') + (p.dashed ? ' dashed' : ''), p.label);
+    b.style.left = q.x + 'px'; b.style.top = q.y + 'px'; b.style.width = q.w + 'px'; b.dataset.id = p.id;
+    if (q.w < 90) b.classList.add('narrow');
+    b.title = p.label + (p.sub ? ' — ' + p.sub : '');
+    if (hide(p.id)) b.classList.add('hid');
+    b.onclick = () => openDrawer(p, sys);
+    cv.append(b);
+  }
+}
+
+/* ---------- page ---------- */
+function counts(sys) {
+  const c = [0, 0, 0], shown = state.shown[sys.key];
+  const walk = (items) => items.forEach((it) => { if (it.type === 'pill') { if (!shown || shown.has(it.id)) it.c.forEach((v, i) => c[i] += v); } else it.lanes.forEach(walk); });
+  walk(sys.flow);
+  return `${c[0]} model call${c[0] === 1 ? '' : 's'} · ${c[1]} tool call${c[1] === 1 ? '' : 's'} · ${c[2]} agent${c[2] === 1 ? '' : 's'}`;
+}
+
+function legend() {
+  const L = $('#legend'); L.replaceChildren();
+  [['files', 'k-file', 'input files'], ['stage', 'k-stage', 'preprocessing'], ['model', 'k-llm', 'model call'], ['SQL', 'k-tool', 'tool call'],
+   ['sub-agent', 'k-agent', 'agent'], ['chunk', 'k-chunk', 'retrieved chunk'], ['✓ match', 'k-verify s-ok', 'verified'],
+   ['stated', 'k-step dashed', 'step only stated in its answer'], ['slip', 'k-step s-bad dashed', 'where it goes wrong']]
+    .forEach(([t, c, d]) => { const s = el('span'); s.append(el('span', 'pill ' + c, t), document.createTextNode(' ' + d)); L.append(s); });
+}
+
+function replaying() { return Object.values(state.queues).some((q) => q.length); }
+
+function render() {
+  stop();
+  const S = DATA[cur];
+  $('#tabs').replaceChildren(...DATA.map((s, i) => { const b = el('button', i === cur ? 'on' : '', s.title); b.onclick = () => { cur = i; state = { shown: {}, queues: {} }; render(); }; return b; }));
+  const q = $('#qcard'); q.replaceChildren();
+  const left = el('div'); left.append(el('div', 'meta', S.blurb), el('div', 'q', S.question));
+  const chips = el('div', 'chips'); Object.entries(S.formats).forEach(([f, n]) => chips.append(el('span', 'chip', `${n} × ${f === 'image' ? 'png/jpg' : '.' + f}`)));
+  left.append(chips);
+  const g = el('div', 'gold'); g.append(el('span', '', 'correct answer'), el('b', '', String(S.gold)));
+  q.append(left, g);
+  const cols = $('#cols'); cols.replaceChildren();
+  for (const sys of S.systems) {
+    const c = el('div', 'col'); c.dataset.k = sys.key;
+    const h = el('div', 'colhead'); const h2 = el('h2', '', sys.name); h2.append(el('small', '', sys.model)); h.append(h2);
+    const sh = el('div', 'shape'); sys.shape.forEach((s, i) => { if (i) sh.append(el('i', '', '→')); sh.append(el('span', '', s)); }); h.append(sh);
+    const cn = el('div', 'counter'); cn.id = 'cn-' + sys.key; h.append(cn);
+    const cap = el('div', 'caption'); cap.id = 'cap-' + sys.key; cap.append(el('b', '', 'Press ▶ Replay'), el('span', '', 'or click any pill.'));
+    const wrap = el('div', 'canvas-wrap'); wrap.id = 'cw-' + sys.key; const cv = el('div', 'canvas'); cv.id = 'cv-' + sys.key; wrap.append(cv);
+    const pending = state.queues[sys.key] && state.queues[sys.key].length;
+    const res = el('div', 'res' + (pending ? ' hid' : '')); res.id = 'res-' + sys.key;
+    res.append(el('div', 'big ' + (sys.correct ? 'ok' : 'bad'), sys.correct ? '✓' : '✗'), el('div', 'ans', sys.short),
+               el('div', 'why', `cites: ${sys.cites} · verified: ${sys.verified} · ${sys.time}`));
+    c.append(h, cap, wrap, res); cols.append(c);
+  }
+  for (const sys of S.systems) { drawCanvas(sys); $('#cn-' + sys.key).textContent = counts(sys); }
+  renderConcl(S);
+  $('#concl').classList.toggle('hid', replaying());
+}
+
+function renderConcl(S) {
+  const c = $('#concl'); c.replaceChildren();
+  c.append(el('h3', '', 'Result'));
+  const t = el('table', 'cmp'); const hr = el('tr'); ['system', 'answer', 'correct', 'cites sources', 'numbers verified', 'time'].forEach((x) => hr.append(el('th', '', x))); t.append(hr);
+  const g = el('tr'); g.append(el('td', '', 'correct answer'), el('td', '', String(S.gold)), el('td'), el('td'), el('td'), el('td')); t.append(g);
+  for (const s of S.systems) {
+    const r = el('tr', s.key === 'omnirag' ? 'omni' : '');
+    r.append(el('td', '', `${s.name} · ${s.model}`), el('td', '', s.short), el('td', s.correct ? 'y' : 'n', s.correct ? '✓ yes' : '✗ no'), el('td', '', s.cites), el('td', '', s.verified), el('td', '', s.time));
+    t.append(r);
+  }
+  c.append(t);
+  const ul = el('ul');
+  [['Full read', 'reads every file, but finding, counting and adding rows all happen inside one generation. It gets most of the way and slips on one row: one of five expense lines sitting next to the others, a tally one short of the leader. There are no citations, so nothing tells you which part to trust.'],
+   ['RAGFlow', 'reasons correctly over what it retrieves, but it retrieves only six chunks: 8 of 400 expense rows, 48 of 2,433 records. The rest of the data never reaches the model.'],
+   ['OmniRAG', 'turns every format into SQL tables before any question, so its agents count and join over all rows with SQL, split the work across sub-agents, and independent verifiers recompute each number before it is marked ✓. Same local model as RAGFlow.']]
+    .forEach(([a, b]) => { const li = el('li'); li.append(el('b', '', a + ' '), document.createTextNode(b)); ul.append(li); });
+  c.append(ul);
+}
+
+/* ---------- replay ---------- */
+function startReplay() {
+  state = { shown: {}, queues: {} };
+  DATA[cur].systems.forEach((s) => { state.shown[s.key] = new Set(); state.queues[s.key] = revealOrder(s.flow); });
+  render();
+}
+
+function reveal(sys, p) {
+  state.shown[sys.key].add(p.id);
+  const cv = $('#cv-' + sys.key);
+  cv.querySelectorAll(`[data-owner="${p.id}"]`).forEach((w) => w.classList.remove('hid'));
+  cv.querySelectorAll('.pill.active').forEach((x) => x.classList.remove('active'));
+  const b = cv.querySelector(`.pill[data-id="${p.id}"]`);
+  if (b) {
+    b.classList.remove('hid', 'flash'); void b.offsetWidth; b.classList.add('flash', 'active');
+    const wrap = $('#cw-' + sys.key), top = b.offsetTop;
+    if (top > wrap.scrollTop + wrap.clientHeight - 60 || top < wrap.scrollTop) wrap.scrollTo({ top: top - wrap.clientHeight * .6, behavior: 'smooth' });
+  }
+  $('#cap-' + sys.key).replaceChildren(el('b', '', p.label), el('span', '', p.sub || ''));
+  $('#cn-' + sys.key).textContent = counts(sys);
+}
+
+function tick() {
+  let any = false;
+  for (const s of DATA[cur].systems) {
+    const q = state.queues[s.key];
+    if (!q || !q.length) continue;
+    reveal(s, q.shift()); any = true;
+    if (!q.length) $('#res-' + s.key).classList.remove('hid');
+  }
+  if (!any) { stop(); $('#concl').classList.remove('hid'); }
+  return any;
+}
+
+function play() {
+  if (timer) { stop(); return; }
+  if (!replaying()) startReplay();
+  $('#play').textContent = '⏸ Pause';
+  timer = setInterval(() => { if (!tick()) stop(); }, +$('#speed').value);
+}
+function stop() { if (timer) clearInterval(timer); timer = null; $('#play').textContent = '▶ Replay'; }
+
+/* ---------- details ---------- */
+function openDrawer(p, sys) {
+  $('#dtitle').textContent = `${sys.name} · ${p.label}`;
+  const b = $('#dbody'); b.replaceChildren();
+  if (p.sub) { const d = el('div', 'blk'); d.append(el('div', 't', p.sub)); b.append(d); }
+  if (p.t != null) { const d = el('div', 'blk'); d.append(el('h5', '', 'Timing'), el('div', 't', `starts at +${p.t.toFixed(1)} s` + (p.dur != null ? `, takes ${p.dur.toFixed(1)} s` : ''))); b.append(d); }
+  for (const x of p.detail) {
+    const d = el('div', 'blk'); d.append(el('h5', '', x.h || ''));
+    if (x.text != null) d.append(el('div', 't', x.text));
+    if (x.code != null) d.append(el('pre', '', x.code));
+    if (x.img) { const im = el('img'); im.src = x.img; im.alt = x.h; d.append(im); }
+    if (x.cols) { const t = el('table'); const hr = el('tr'); x.cols.forEach((c) => hr.append(el('th', '', c))); t.append(hr); x.rows.forEach((r) => { const tr = el('tr'); r.forEach((c) => tr.append(el('td', '', String(c)))); t.append(tr); }); d.append(t); }
+    if (x.strip) {
+      const s = el('div', 'strip');
+      x.strip.forEach((m) => { const i = el('i', (m.bad ? 'bad' : '') + (m.tick ? ' tick' : '')); i.style.left = m.pct + '%'; i.title = `${m.label} · ${m.pct}%`; s.append(i); });
+      const lg = el('div', 'strip-legend'); lg.append(el('span', '', 'start of prompt'), el('span', '', 'end'));
+      const keys = el('div', 'strip-keys'), seen = new Set();
+      x.strip.forEach((m) => { if (seen.has(m.label)) return; seen.add(m.label); const n = x.strip.filter((z) => z.label === m.label).length;
+        keys.append(el('span', m.bad ? 'bad' : '', `${m.bad ? '▮' : '▯'} ${m.label}` + (n > 1 ? ` (${n} rows)` : ` at ${m.pct}%`))); });
+      d.append(s, lg, keys);
+    }
+    b.append(d);
+  }
+  if (!p.detail.length && !p.sub) b.append(el('div', 'blk', 'No further detail recorded for this step.'));
+  $('#drawer').classList.add('open'); $('#drawer').setAttribute('aria-hidden', 'false');
+}
+function closeDrawer() { $('#drawer').classList.remove('open'); $('#drawer').setAttribute('aria-hidden', 'true'); }
+
+$('#play').onclick = play;
+$('#step').onclick = () => { stop(); if (!replaying()) startReplay(); tick(); };
+$('#skip').onclick = () => { state = { shown: {}, queues: {} }; render(); };
+$('#speed').onchange = () => { if (timer) { stop(); play(); } };
+$('#theme').onclick = () => { const r = document.documentElement; const dark = r.dataset.theme ? r.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; r.dataset.theme = dark ? 'light' : 'dark'; };
+$('#dclose').onclick = closeDrawer;
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeDrawer();
+  else if (e.key === ' ' && e.target === document.body) { e.preventDefault(); play(); }
+  else if (e.key === 'ArrowRight') $('#step').click();
+});
+let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => DATA[cur].systems.forEach(drawCanvas), 150); });
+legend();
+render();
+</script>
+</body>
+</html>

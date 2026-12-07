@@ -1,0 +1,4 @@
+# Ablation: structure-aware ingestion off: tables are stored as row text only, no SQL tables (the agent loses run_sql).
+# Overlay on default.yaml; flips this one switch only.
+components:
+  two_paths: false

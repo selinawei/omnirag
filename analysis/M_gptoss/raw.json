@@ -1,0 +1,4317 @@
+{
+ "label": "M_gptoss",
+ "records": [
+  {
+   "qid": "dev-01",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "latency_ms",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data. The Q3 model review minutes state that run R‑01218 was chosen as the release checkpoint for the Osprey Feature Store【chunk:meetings__2026_09_18_model_review_docx:c4】, but the PLT‑OSPREY evaluation chart lists only checkpoints R‑00004, R‑00144, R‑00334, R‑00478, R‑00657, R‑00898, R‑01229, and R‑01493【chunk:charts__plt_osprey_eval_curve_png:c1】, so the serve‑bench‑p95 latency for R‑01218 is not available in the provided data.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "draft_source": "same_as_final",
+   "draft_answer": "Cannot determine: not in the data. The Q3 model review minutes state that run R‑01218 was chosen as the release checkpoint for the Osprey Feature Store【chunk:meetings__2026_09_18_model_review_docx:c4】, but the PLT‑OSPREY evaluation chart lists only checkpoints R‑00004, R‑00144, R‑00334, R‑00478, R‑00657, R‑00898, R‑01229, and R‑01493【chunk:charts__plt_osprey_eval_curve_png:c1】, so the serve‑bench‑p95 latency for R‑01218 is not available in the provided data.",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "abstained_on_answerable",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "skipped": "the draft abstains",
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "complex",
+   "tool_calls": 11,
+   "steps": 14,
+   "tokens": 136214,
+   "cost_usd": 0.0,
+   "gpu_s": 52.099305915413424,
+   "latency_s": 52.197,
+   "file_recall": 0.25,
+   "routing_ok": false,
+   "retrieved_files": [
+    "charts/PLT-OSPREY_eval_curve.png",
+    "meetings/2026-09-18_model_review.docx",
+    "notes/weekly/2026-W19_platform.md",
+    "notes/weekly/2026-W22_platform.md",
+    "notes/weekly/2026-W27_platform.md",
+    "notes/weekly/2026-W29_platform.md",
+    "notes/weekly/2026-W42_platform.md"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 2,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-02",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "abstain",
+   "unit": null,
+   "format": null,
+   "difficulty": "hard",
+   "abstained": true,
+   "abstain_reason": "conflict",
+   "error": null,
+   "answer": "Cannot determine: sources conflict — the sources give different values and none says which is right.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "gold_reason": "conflict",
+   "reason_match": true,
+   "method": "abstain",
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": null,
+   "draft_correct": null,
+   "draft_correct_secondary": null,
+   "draft_score": null,
+   "draft_method": null,
+   "draft_needs_judge": false,
+   "draft_transition": null,
+   "verification_summary": null,
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "simple",
+   "tool_calls": 4,
+   "steps": 8,
+   "tokens": 70584,
+   "cost_usd": 0.0,
+   "gpu_s": 37.92989745922387,
+   "latency_s": 38.026,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "charts/monthly_gpu_spend_by_team.png",
+    "notes/weekly/2026-W06_language.md",
+    "notes/weekly/2026-W12_language.md",
+    "notes/weekly/2026-W17_language.md",
+    "notes/weekly/2026-W34_language.md",
+    "notes/weekly/2026-W37_language.md",
+    "reports/2026-Q2_language_report.docx",
+    "reports/2026-Q3_language_report.docx",
+    "reports/2026-Q3_platform_report.docx",
+    "reports/2026-Q3_speech_report.docx",
+    "reports/2026-Q3_vision_report.docx",
+    "wiki/teams/language.md",
+    "wiki/teams/platform.md",
+    "wiki/teams/speech.md",
+    "wiki/teams/vision.md"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 1,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": false,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-03",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "runs",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "21 runs【sql:73fb7e7c785e】\n\n- The Moth Document OCR project is owned by the Vision team【chunk:wiki__project_index_md:c1】.  \n- The Vision team members with IDs P007, P012, P014, P016, P021, P022, and P024 are confirmed in the employee directory【sql:49cae7f319d9】.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    21.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": "counted_noun",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "21 runs【sql:73fb7e7c785e】\n\n- The Moth Document OCR project is owned by the Vision team【chunk:wiki__project_index_md:c1】.  \n- The Vision team members with IDs P007, P012, P014, P016, P021, P022, and P024 are confirmed in the employee directory【sql:49cae7f319d9】.  \n- Among the runs that started between 2026‑04‑01 and 2026‑06‑30, 21 of them were owned by these Vision team members and had status “failed”.",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 4,
+     "cited": 3,
+     "uncited": 1
+    },
+    "final": {
+     "claims": 3,
+     "cited": 3
+    },
+    "statuses": {
+     "verified": 3,
+     "revised": 0,
+     "removed": 1,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 0,
+    "lead": "verified",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 1,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 5,
+     "kept_from_round_0": 5,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 2,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 1,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 4,
+   "ver_draft_cited": 3,
+   "ver_final_claims": 3,
+   "ver_final_cited": 3,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 1,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 5,
+   "ver_numbers_kept_from_round_0": 5,
+   "ver_work_recomputes": 2,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 1,
+   "ver_work_revisions_rejected": 0,
+   "route": "complex",
+   "tool_calls": 21,
+   "steps": 29,
+   "tokens": 286768,
+   "cost_usd": 0.0,
+   "gpu_s": 132.00968167022802,
+   "latency_s": 102.911,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "data/experiments.db",
+    "hr/directory.csv",
+    "notes/weekly/2026-W14_platform.md",
+    "notes/weekly/2026-W31_language.md",
+    "notes/weekly/2026-W34_language.md",
+    "notes/weekly/2026-W40_vision.md",
+    "reports/2026-Q2_vision_report.docx",
+    "wiki/project_index.md",
+    "wiki/teams/vision.md"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 3,
+    "revised": 0,
+    "removed": 1,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-03",
+     "text": "21 runs【sql:73fb7e7c785e】",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:73fb7e7c785e"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:73fb7e7c785e]\nSQL: SELECT COUNT(*) FROM experiments__runs WHERE retracted = 0 AND status = 'failed' AND start_ts >= '2026-04-01T00:00:00Z' AND start_ts <= '2026-06-30T23:59:59Z' AND owner_id IN ('P007','P012','P014','P016','P021','P022','P024');\nCOUNT(*)\n21\nrow_count: 1\nlineage: experiments__runs=21",
+     "verdict": "supported",
+     "quote": "COUNT(*)\n21"
+    },
+    {
+     "qid": "dev-03",
+     "text": "The Moth Document OCR project is owned by the Vision team【chunk:wiki__project_index_md:c1】.",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:wiki__project_index_md:c1"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:wiki__project_index_md:c1]\nwiki/project_index.md, section Project index\nCode | Official name | Aliases | Team | Lead\nSPC-WREN | Wren Speaker Diarization | the diarization work; the who-spoke-when project | Speech | Camille Okafor\nSPC-LARK | Lark Multilingual TTS | the text-to-speech project; the voice synthesis effort | Speech | Bastian Lindqvist\nSPC-ORCA | Orca Streaming ASR | the streaming speech project; real-time ASR; the live captioning model | Speech | Farah Jaramillo\nVIS-KITE | Kite Video Segmentation | the video segmentation project; the frame segmenter | Vision | Quentin Valdez\nVIS-FINCH | Finch Defect Inspection | the factory inspection model; the defect detector | Vision | Emeka Jensen\nVIS-MOTH | Moth Document OCR | the OCR project; the document reading model | Vision | Umar Hollis\nLNG-IBIS | Ibis Contract Summarizer | the legal summarization project; the contract summaries work | Language | Amara Carvalho\nLNG-PLOVER | Plover Code Review Bot | the code review assistant; the PR bot | Language | Wesley Haddad\nPLT-FALCON | Falcon Training Scheduler | the job scheduler; the cluster scheduler | Platform | Elena Kowalski\nPLT-OSPREY | Osprey Feature Store | the feature store; the shared embeddings cache | Platform | Dmitri Engel\nVIS-FALCONLS | Falcon Label Studio | the labelling tool; the annotation studio | Vision | Goran Eriksen\nLNG-ORCAPL | Orca Prompt Library | the prompt library; the shared prompt repo | Language | Hana Farrow",
+     "verdict": "supported",
+     "quote": "VIS-MOTH | Moth Document OCR | the OCR project; the document reading model | Vision | Umar Hollis"
+    },
+    {
+     "qid": "dev-03",
+     "text": "The Vision team members with IDs P007, P012, P014, P016, P021, P022, and P024 are confirmed in the employee directory【sql:49cae7f319d9】.",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:49cae7f319d9"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:49cae7f319d9]\nSQL: SELECT person_id, name, team FROM directory WHERE person_id IN ('P007','P012','P014','P016','P021','P022','P024');\nperson_id | name | team\nP007 | Umar Hollis | Vision\nP012 | Quentin Valdez | Vision\nP014 | Emeka Jensen | Vision\nP016 | Vera Whitfield | Vision\nP021 | Zara Garrison | Vision\nP022 | Goran Eriksen | Vision\nP024 | Idris Yamamoto | Vision\nrow_count: 7\nlineage: directory=7",
+     "verdict": "supported",
+     "quote": "P007 | Umar Hollis | Vision\nP012 | Quentin Valdez | Vision\nP014 | Emeka Jensen | Vision\nP016 | Vera Whitfield | Vision\nP021 | Zara Garrison | Vision\nP022 | Goran Eriksen | Vision\nP024 | Idris Yamamoto | Vision"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev-03",
+     "text": "21 runs【sql:73fb7e7c785e】",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-03",
+     "text": "The Moth Document OCR project is owned by the Vision team【chunk:wiki__project_index_md:c1】.",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-03",
+     "text": "The Vision team members with IDs P007, P012, P014, P016, P021, P022, and P024 are confirmed in the employee directory【sql:49cae7f319d9】.",
+     "status": "verified",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 3,
+   "n_cited_factual": 3,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-04",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "runs",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "22 runs with status completed were owned by the lead of project Kite Video Segmentation and started in Q2 2026 (April – June) (could not be verified)【chunk:reports__2026_q3_vision_report_docx:c3】【sql:82245526da62】【sql:aad787e28ff4】",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    22.0
+   ],
+   "matched_in": "lead+body_count",
+   "ambiguous": false,
+   "method": "number",
+   "signal": null,
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "22 runs with status completed were owned by the lead of project Kite Video Segmentation and started in Q2 2026 (April – June)【chunk:reports__2026_q3_vision_report_docx:c3】【sql:82245526da62】【sql:aad787e28ff4】",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 1,
+     "cited": 1,
+     "uncited": 0
+    },
+    "final": {
+     "claims": 1,
+     "cited": 1
+    },
+    "statuses": {
+     "verified": 0,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 1
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 0,
+    "lead": "failed_kept",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 0,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 1,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 1,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 1,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 1,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 1,
+   "ver_final_cited": 1,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 0,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 1,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 1,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 1,
+   "ver_work_revisions_rejected": 0,
+   "route": "complex",
+   "tool_calls": 22,
+   "steps": 32,
+   "tokens": 287646,
+   "cost_usd": 0.0,
+   "gpu_s": 78.19377900031395,
+   "latency_s": 78.373,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "data/experiments.db",
+    "finance/expenses_2026.csv",
+    "hr/directory.csv",
+    "meetings/2026-06-18_model_review.docx",
+    "meetings/2026-09-18_model_review.docx",
+    "notes/weekly/2026-W08_vision.md",
+    "notes/weekly/2026-W14_vision.md",
+    "notes/weekly/2026-W22_vision.md",
+    "notes/weekly/2026-W23_vision.md",
+    "notes/weekly/2026-W26_vision.md",
+    "policies/compute_usage_policy.pdf",
+    "reports/2026-Q2_vision_report.docx",
+    "reports/2026-Q3_vision_report.docx",
+    "runbooks/experiment_database.md",
+    "wiki/project_index.md",
+    "wiki/teams/vision.md"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 1
+   },
+   "cited": [
+    {
+     "qid": "dev-04",
+     "text": "22 runs with status completed were owned by the lead of project Kite Video Segmentation and started in Q2 2026 (April – June) (could not be verified)【chunk:reports__2026_q3_vision_report_docx:c3】【sql:82245526da62】【sql:aad787e28ff4】",
+     "status": "failed_kept",
+     "evidence_ids": [
+      "chunk:reports__2026_q3_vision_report_docx:c3",
+      "sql:82245526da62",
+      "sql:aad787e28ff4"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:reports__2026_q3_vision_report_docx:c3]\nreports/2026-Q3_vision_report.docx, section Projects\nProject | Lead | Status | Start date\nKite Video Segmentation | Quentin Valdez | on hold | 2025-05-20\nFinch Defect Inspection | Emeka Jensen | active | 2025-03-19\nMoth Document OCR | Umar Hollis | active | 2025-10-01\nFalcon Label Studio | Goran Eriksen | active | 2026-02-05\n\n[sql:82245526da62]\nSQL: SELECT person_id FROM experiments__people WHERE name='Quentin Valdez';\nperson_id\nP012\nrow_count: 1\nlineage: experiments__people=1\n\n[sql:aad787e28ff4]\nSQL: SELECT COUNT(*) as cnt FROM experiments__runs WHERE owner_id='P012' AND status='completed' AND retracted=0 AND start_ts >= '2026-04-01T00:00:00Z' AND start_ts <= '2026-06-30T23:59:59Z';\ncnt\n22\nrow_count: 1\nlineage: experiments__runs=22",
+     "verdict": "not_supported",
+     "quote": "SELECT COUNT(*) as cnt FROM experiments__runs WHERE owner_id='P012' AND status='completed' AND retracted=0 AND start_ts >= '2026-04-01T00:00:00Z' AND start_ts <= '2026-06-30T23:59:59Z';"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev-04",
+     "text": "22 runs with status completed were owned by the lead of project Kite Video Segmentation and started in Q2 2026 (April – June) (could not be verified)【chunk:reports__2026_q3_vision_report_docx:c3】【sql:82245526da62】【sql:aad787e28ff4】",
+     "status": "failed_kept",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 1,
+   "n_cited_factual": 1,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-05",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "WER",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The release checkpoint run was R‑00754, which achieved a WER of **4.55 %** on the librispeech‑test‑clean benchmark【chunk:meetings__2026_06_18_model_review_docx:c4】【sql:24b4c28fc21e】",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    4.55
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": "bold",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "The release checkpoint run was R‑00754, which achieved a WER of **4.55 %** on the librispeech‑test‑clean benchmark【chunk:meetings__2026_06_18_model_review_docx:c4】【sql:24b4c28fc21e】",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 1,
+     "cited": 1,
+     "uncited": 0
+    },
+    "final": {
+     "claims": 1,
+     "cited": 1
+    },
+    "statuses": {
+     "verified": 0,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 1,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 0,
+    "lead": "unchecked",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 1,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 1,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 1,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 0,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 1,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 1,
+   "ver_final_cited": 1,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 1,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 1,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 1,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 0,
+   "ver_work_revisions_rejected": 0,
+   "route": "complex",
+   "tool_calls": 19,
+   "steps": 24,
+   "tokens": 241688,
+   "cost_usd": 0.0,
+   "gpu_s": 62.13582070870325,
+   "latency_s": 62.3,
+   "file_recall": 0.75,
+   "routing_ok": true,
+   "retrieved_files": [
+    "data/experiments.db",
+    "meetings/2026-06-18_model_review.docx",
+    "meetings/2026-09-18_model_review.docx",
+    "notes/weekly/2026-W04_speech.md",
+    "notes/weekly/2026-W09_speech.md",
+    "notes/weekly/2026-W15_speech.md",
+    "notes/weekly/2026-W16_speech.md",
+    "notes/weekly/2026-W17_speech.md",
+    "notes/weekly/2026-W20_speech.md",
+    "notes/weekly/2026-W23_speech.md",
+    "notes/weekly/2026-W25_speech.md",
+    "notes/weekly/2026-W32_speech.md",
+    "notes/weekly/2026-W35_speech.md",
+    "reports/2026-Q2_speech_report.docx",
+    "reports/2026-Q3_language_report.docx",
+    "reports/2026-Q3_speech_report.docx"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 1,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-05",
+     "text": "The release checkpoint run was R‑00754, which achieved a WER of **4.55 %** on the librispeech‑test‑clean benchmark【chunk:meetings__2026_06_18_model_review_docx:c4】【sql:24b4c28fc21e】",
+     "status": "unchecked",
+     "evidence_ids": [
+      "chunk:meetings__2026_06_18_model_review_docx:c4",
+      "sql:24b4c28fc21e"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:meetings__2026_06_18_model_review_docx:c4]\nmeetings/2026-06-18_model_review.docx, section Decisions\nRelease checkpoint for the text-to-speech project: the group selected run R-00754, evaluated on librispeech-test-clean (WER). The release is due by 2026-07-10.\nRelease checkpoint for the OCR project: the group selected run R-00745, evaluated on shelf-v3 (mAP). The release is due by 2026-07-13.\nRelease checkpoint for the diarization work: the group selected run R-00807, evaluated on callcenter-v2 (WER). The release is due by 2026-06-29.\nRelease checkpoint for the frame segmenter: the group selected run R-00439, evaluated on coco-val2017 (mAP). The release is due by 2026-07-17.\n\n[sql:24b4c28fc21e]\nSQL: SELECT run_id, benchmark, metric, value FROM experiments__eval_results WHERE run_id='R-00754' AND benchmark='librispeech-test-clean' AND metric='WER';\nrun_id | benchmark | metric | value\nR-00754 | librispeech-test-clean | WER | 4.55\nrow_count: 1\nlineage: experiments__eval_results=1",
+     "verdict": "supported",
+     "quote": "Release checkpoint for the text-to-speech project: the group selected run R-00754, evaluated on librispeech-test-clean (WER).; R-00754 | librispeech-test-clean | WER | 4.55"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev-05",
+     "text": "The release checkpoint run was R‑00754, which achieved a WER of **4.55 %** on the librispeech‑test‑clean benchmark【chunk:meetings__2026_06_18_model_review_docx:c4】【sql:24b4c28fc21e】",
+     "status": "unchecked",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 1,
+   "n_cited_factual": 1,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-06",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "abstain",
+   "unit": null,
+   "format": null,
+   "difficulty": "hard",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data. The available FX rate table (finance__fx_monthly_2026_csv) only covers January‑October 2026 and does not include any December 2025 EUR‑to‑USD rates. [sql:0db6e8bd4547]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "gold_reason": "out_of_range",
+   "reason_match": false,
+   "method": "abstain",
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "same_as_final",
+   "draft_answer": "Cannot determine: not in the data. The available FX rate table (finance__fx_monthly_2026_csv) only covers January‑October 2026 and does not include any December 2025 EUR‑to‑USD rates. [sql:0db6e8bd4547]",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "abstain",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "skipped": "the draft abstains",
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "complex",
+   "tool_calls": 2,
+   "steps": 3,
+   "tokens": 41031,
+   "cost_usd": 0.0,
+   "gpu_s": 21.340930916834623,
+   "latency_s": 21.374,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "finance/fx_monthly_2026.csv"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 2,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-07",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "USD",
+   "format": null,
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The Speech team spent **$5,878.95** on conference registrations from January through March 2026 [calc:4c0f956b27a9].\n\n**Evidence**  \n- Speech team members and person_id mapping: P002 Bastian Lindqvist, P003 Tessa Takahashi, P009 Farah Jaramillo, P010 Keiko Sandoval, P017 Yusuf Ivanova, P025 Gideon Underwood, P026 Camille Okafor [sql:8249f0b689f0].  \n- Conference expense rows for Speech team Jan‑Mar 2026: EXP‑0027, EXP‑0052, EXP‑0084, EXP‑0106, EXP‑0109 [sql:971b0c6c225a].  \n- Currency conversions: EUR amounts converted using Jan‑Mar 2026 rates (EUR USD Jan 1.0688, Feb 1.0698, Mar 1.0451) [sql:9c00a49a6f6b]; calculations: 1040.01 × 1.0698 = 1,112.60, 1430.70 × 1.0451 = 1,495.22, 1428.74 × 1.0451 = 1,493.18, 601.39 × 1.0451 = 628.51 [calc:acee43e22884] [calc:bac9f3a91449] [calc:cddddbba5caa] [calc:1f679cf88d8d].  \n- Total USD: 1,149.43 + 1,112.60 + 1,495.22 + 1,493.18 + 628.51 = 5,878.95 [calc:4c0f956b27a9].",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": true,
+   "candidates": [
+    5878.95
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": "bold",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "The Speech team spent **$5,878.95** on conference registrations from January through March 2026.  \n\n**Evidence**  \n- Speech team members and person_id mapping: P002 Bastian Lindqvist, P003 Tessa Takahashi, P009 Farah Jaramillo, P010 Keiko Sandoval, P017 Yusuf Ivanova, P025 Gideon Underwood, P026 Camille Okafor [sql:8249f0b689f0].  \n- Conference expense rows for Speech team Jan‑Mar 2026: EXP‑0027, EXP‑0052, EXP‑0084, EXP‑0106, EXP‑0109 [sql:971b0c6c225a].  \n- Currency conversions: EUR amounts converted using Jan‑Mar 2026 rates (EUR USD Jan 1.0688, Feb 1.0698, Mar 1.0451) [sql:9c00a49a6f6b]; calculations: 1040.01 × 1.0698 = 1,112.60, 1430.70 × 1.0451 = 1,495.22, 1428.74 × 1.0451 = 1,493.18, 601.39 × 1.0451 = 628.51 [calc:acee43e22884] [calc:bac9f3a91449] [calc:cddddbba5caa] [calc:1f679cf88d8d].  \n- Total USD: 1,149.43 + 1,112.60 + 1,495.22 + 1,493.18 + 628.51 = 5,878.95 [calc:4c0f956b27a9].  \n\nNo additional conference expenses for Speech team members were found outside these rows.",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 6,
+     "cited": 4,
+     "uncited": 2
+    },
+    "final": {
+     "claims": 5,
+     "cited": 5
+    },
+    "statuses": {
+     "verified": 1,
+     "revised": 1,
+     "removed": 1,
+     "unchecked": 3,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 1,
+    "lead": "revised",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 0,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 27,
+     "kept_from_round_0": 1,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 4,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 2,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 6,
+   "ver_draft_cited": 4,
+   "ver_final_claims": 5,
+   "ver_final_cited": 5,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 1,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 0,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 27,
+   "ver_numbers_kept_from_round_0": 1,
+   "ver_work_recomputes": 4,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 2,
+   "ver_work_revisions_rejected": 0,
+   "route": "complex",
+   "tool_calls": 50,
+   "steps": 69,
+   "tokens": 597475,
+   "cost_usd": 0.0,
+   "gpu_s": 222.1223007584922,
+   "latency_s": 177.476,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "finance/expenses_2026.csv",
+    "finance/fx_monthly_2026.csv",
+    "hr/directory.csv",
+    "wiki/teams/speech.md"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 1,
+    "revised": 1,
+    "removed": 1,
+    "unchecked": 3,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-07",
+     "text": "The Speech team spent **$5,878.95** on conference registrations from January through March 2026 [calc:4c0f956b27a9].",
+     "status": "revised",
+     "evidence_ids": [
+      "calc:4c0f956b27a9"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:4c0f956b27a9]\n1149.43 + 1040.01*1.0698 + 1430.7*1.0451 + 1428.74*1.0451 + 601.39*1.0451 = 5878.946131",
+     "verdict": "not_supported",
+     "quote": "1149.43 + 1040.01*1.0698 + 1430.7*1.0451 + 1428.74*1.0451 + 601.39*1.0451 = 5878.946131"
+    },
+    {
+     "qid": "dev-07",
+     "text": "Speech team members and person_id mapping: P002 Bastian Lindqvist, P003 Tessa Takahashi, P009 Farah Jaramillo, P010 Keiko Sandoval, P017 Yusuf Ivanova, P025 Gideon Underwood, P026 Camille Okafor [sql:8249f0b689f0].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:8249f0b689f0"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:8249f0b689f0]\nSQL: SELECT person_id, name, team FROM directory WHERE team='Speech'\nperson_id | name | team\nP002 | Bastian Lindqvist | Speech\nP003 | Tessa Takahashi | Speech\nP009 | Farah Jaramillo | Speech\nP010 | Keiko Sandoval | Speech\nP017 | Yusuf Ivanova | Speech\nP025 | Gideon Underwood | Speech\nP026 | Camille Okafor | Speech\nrow_count: 7\nlineage: directory=7",
+     "verdict": "supported",
+     "quote": "P002 | Bastian Lindqvist | Speech\nP003 | Tessa Takahashi | Speech\nP009 | Farah Jaramillo | Speech\nP010 | Keiko Sandoval | Speech\nP017 | Yusuf Ivanova | Speech\nP025 | Gideon Underwood | Speech\nP026 | Camille Okafor | Speech"
+    },
+    {
+     "qid": "dev-07",
+     "text": "Conference expense rows for Speech team Jan‑Mar 2026: EXP‑0027, EXP‑0052, EXP‑0084, EXP‑0106, EXP‑0109 [sql:971b0c6c225a].",
+     "status": "unchecked",
+     "evidence_ids": [
+      "sql:971b0c6c225a"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:971b0c6c225a]\nSQL: SELECT e.expense_id, e.person_id, e.date, e.amount, e.currency, e.description, d.team FROM expenses_2026 e JOIN directory d ON e.person_id = d.person_id WHERE e.category='conference' AND e.date BETWEEN '2026-01-01' AND '2026-03-31' AND d.team='Speech'\nexpense_id | person_id | date | amount | currency | description | team\nEXP-0027 | P002 | 2026-02-04 | 1149.43 | USD | Registration - MLSys Practitioners Meetup 2026 | Speech\nEXP-0052 | P017 | 2026-02-24 | 1040.01 | EUR | Registration - EuroSpeech Forum 2026 | Speech\nEXP-0084 | P010 | 2026-03-17 | 1430.7 | EUR | Registration - EuroSpeech Forum 2026 | Speech\nEXP-0106 | P009 | 2026-03-21 | 1428.74 | EUR | Registration - EuroSpeech Forum 2026 | Speech\nEXP-0109 | P003 | 2026-03-25 | 601.39 | EUR | Registration - EuroSpeech Forum 2026 | Speech\nrow_count: 5\nlineage: directory=5, expenses_2026=5",
+     "verdict": "supported",
+     "quote": "EXP-0027 | P002 | 2026-02-04 | 1149.43 | USD | Registration - MLSys Practitioners Meetup 2026 | Speech\nEXP-0052 | P017 | 2026-02-24 | 1040.01 | EUR | Registration - EuroSpeech Forum 2026 | Speech\nEXP-0084 | P010 | 2026-03-17 | 1430.7 | EUR | Registration - EuroSpeech Forum 2026 | Speech\nEXP-0106 | P009 | 2026-03-21 | 1428.74 | EUR | Registration - EuroSpeech Forum 2026 | Speech\nEXP-0109 | P003 | 2026-03-25 | 601.39 | EUR | Registration - EuroSpeech Forum 2026 | Speech"
+    },
+    {
+     "qid": "dev-07",
+     "text": "Currency conversions: EUR amounts converted using Jan‑Mar 2026 rates (EUR USD Jan 1.0688, Feb 1.0698, Mar 1.0451) [sql:9c00a49a6f6b]; calculations: 1040.01 × 1.0698 = 1,112.60, 1430.70 × 1.0451 = 1,495.22, 1428.74 × 1.0451 = 1,493.18, 601.39 × 1.0451 = 628.51 [calc:acee43e22884] [calc:bac9f3a91449] [calc:cddddbba5caa] [calc:1f679cf88d8d].",
+     "status": "unchecked",
+     "evidence_ids": [
+      "sql:9c00a49a6f6b",
+      "calc:acee43e22884",
+      "calc:bac9f3a91449",
+      "calc:cddddbba5caa",
+      "calc:1f679cf88d8d"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:9c00a49a6f6b]\nSQL: SELECT month, currency, usd_per_unit FROM fx_monthly_2026 WHERE month IN ('2026-01','2026-02','2026-03') ORDER BY month, currency;\nmonth | currency | usd_per_unit\n2026-01 | EUR | 1.0688\n2026-01 | GBP | 1.2509\n2026-02 | EUR | 1.0698\n2026-02 | GBP | 1.2377\n2026-03 | EUR | 1.0451\n2026-03 | GBP | 1.2525\nrow_count: 6\nlineage: fx_monthly_2026=6\n\n[calc:acee43e22884]\n1040.01 * 1.0698 = 1112.602698\n\n[calc:bac9f3a91449]\n1430.7 * 1.0451 = 1495.22457\n\n[calc:cddddbba5caa]\n1428.74 * 1.0451 = 1493.176174\n\n[calc:1f679cf88d8d]\n601.39 * 1.0451 = 628.512689",
+     "verdict": "supported",
+     "quote": "2026-01 | EUR | 1.0688; 2026-02 | EUR | 1.0698; 2026-03 | EUR | 1.0451. 1040.01 * 1.0698 = 1112.602698; 1430.7 * 1.0451 = 1495.22457; 1428.74 * 1.0451 = 1493.176174; 601.39 * 1.0451 = 628.512689."
+    },
+    {
+     "qid": "dev-07",
+     "text": "Total USD: 1,149.43 + 1,112.60 + 1,495.22 + 1,493.18 + 628.51 = 5,878.95 [calc:4c0f956b27a9].",
+     "status": "unchecked",
+     "evidence_ids": [
+      "calc:4c0f956b27a9"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:4c0f956b27a9]\n1149.43 + 1040.01*1.0698 + 1430.7*1.0451 + 1428.74*1.0451 + 601.39*1.0451 = 5878.946131",
+     "verdict": "not_supported",
+     "quote": "1149.43 + 1040.01*1.0698 + 1430.7*1.0451 + 1428.74*1.0451 + 601.39*1.0451 = 5878.946131"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev-07",
+     "text": "The Speech team spent **$5,878.95** on conference registrations from January through March 2026 [calc:4c0f956b27a9].",
+     "status": "revised",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-07",
+     "text": "Speech team members and person_id mapping: P002 Bastian Lindqvist, P003 Tessa Takahashi, P009 Farah Jaramillo, P010 Keiko Sandoval, P017 Yusuf Ivanova, P025 Gideon Underwood, P026 Camille Okafor [sql:8249f0b689f0].",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-07",
+     "text": "Conference expense rows for Speech team Jan‑Mar 2026: EXP‑0027, EXP‑0052, EXP‑0084, EXP‑0106, EXP‑0109 [sql:971b0c6c225a].",
+     "status": "unchecked",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-07",
+     "text": "Currency conversions: EUR amounts converted using Jan‑Mar 2026 rates (EUR USD Jan 1.0688, Feb 1.0698, Mar 1.0451) [sql:9c00a49a6f6b]; calculations: 1040.01 × 1.0698 = 1,112.60, 1430.70 × 1.0451 = 1,495.22, 1428.74 × 1.0451 = 1,493.18, 601.39 × 1.0451 = 628.51 [calc:acee43e22884] [calc:bac9f3a91449] [calc:cddddbba5caa] [calc:1f679cf88d8d].",
+     "status": "unchecked",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-07",
+     "text": "Total USD: 1,149.43 + 1,112.60 + 1,495.22 + 1,493.18 + 628.51 = 5,878.95 [calc:4c0f956b27a9].",
+     "status": "unchecked",
+     "verdict": "not_supported"
+    }
+   ],
+   "n_factual": 5,
+   "n_cited_factual": 5,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-08",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "list",
+   "unit": null,
+   "format": null,
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The following conference‑registration expenses paid in February or March 2026 exceeded the $1,000 per‑event cap that was in force at the time:  \n**EXP‑0027, EXP‑0052, EXP‑0056, EXP‑0068, EXP‑0070, EXP‑0084, EXP‑0106** (could not be verified).\n\n- **EXP‑0027** – $1,149.43 USD (>$1,000)【sql:e65d70f180e1】  \n- **EXP‑0052** – €1,040.01 × 1.0698 = $1,112.60 (>$1,000)【calc:eb23edb0415b】  \n- **EXP‑0068** – £1,067.00 × 1.2525 = $1,336.42 (>$1,000)【calc:72127f565537】  \n- **EXP‑0070** – £8,084.89 × 1.2525 = $10,126.32 (>$1,000)【calc:005887725fe5】  \n- **EXP‑0106** – €1,428.74 × 1.0451 = $1,493.18 (>$1,000)【calc:b8865537e256】\n\nThe cap of $1,000 per conference registration was set in the travel policy effective from 2026‑01‑01【chunk:policies__travel_policy_pdf:c0】【chunk:policies__travel_policy_pdf:c2】.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "recall": 1.0,
+   "precision": 0.0,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "list_set",
+   "draft_source": "record",
+   "draft_answer": "The following conference‑registration expenses paid in February or March 2026 exceeded the $1,000 per‑event cap that was in force at the time:  \n**EXP‑0027, EXP‑0052, EXP‑0056, EXP‑0068, EXP‑0070, EXP‑0084, EXP‑0106**.  \n\n- **EXP‑0027** – $1,149.43 USD (>$1,000)【sql:e65d70f180e1】  \n- **EXP‑0052** – €1,040.01 × 1.0698 = $1,112.60 (>$1,000)【calc:eb23edb0415b】  \n- **EXP‑0056** – €1,003.10 × 1.0698 = $1,073.12 (>$1,000)【calc:6b8e78266e8e】  \n- **EXP‑0068** – £1,067.00 × 1.2525 = $1,336.42 (>$1,000)【calc:72127f565537】  \n- **EXP‑0070** – £8,084.89 × 1.2525 = $10,126.32 (>$1,000)【calc:005887725fe5】  \n- **EXP‑0084** – €1,430.70 × 1.0451 = $1,495.22 (>$1,000)【calc:fb75503c6656】  \n- **EXP‑0106** – €1,428.74 × 1.0451 = $1,493.18 (>$1,000)【calc:b8865537e256】\n\nThe cap of $1,000 per conference registration was set in the travel policy effective from 2026‑01‑01【chunk:policies__travel_policy_pdf:c0】【chunk:policies__travel_policy_pdf:c2】.",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "list_set",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 9,
+     "cited": 8,
+     "uncited": 1
+    },
+    "final": {
+     "claims": 7,
+     "cited": 6
+    },
+    "statuses": {
+     "verified": 0,
+     "revised": 0,
+     "removed": 2,
+     "unchecked": 6,
+     "failed_kept": 1
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 0,
+    "lead": "failed_kept",
+    "matched_on_recheck": 3,
+    "numbers": {
+     "match": 4,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 39,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 3
+    },
+    "work": {
+     "recomputes": 7,
+     "cached_recomputes": 3,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 3,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 3,
+     "revisions_rejected": 2
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 9,
+   "ver_draft_cited": 8,
+   "ver_final_claims": 7,
+   "ver_final_cited": 6,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 3,
+   "ver_numbers_match": 4,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 39,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 7,
+   "ver_work_cached_recomputes": 3,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 3,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 3,
+   "ver_work_revisions_rejected": 2,
+   "route": "complex",
+   "tool_calls": 62,
+   "steps": 92,
+   "tokens": 787254,
+   "cost_usd": 0.0,
+   "gpu_s": 390.03522882889956,
+   "latency_s": 330.012,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "finance/expenses_2026.csv",
+    "finance/fx_monthly_2026.csv",
+    "notes/weekly/2026-W04_vision.md",
+    "notes/weekly/2026-W26_vision.md",
+    "policies/travel_policy.pdf",
+    "policies/travel_policy_rev.pdf",
+    "reports/2026-Q3_platform_report.docx",
+    "wiki/teams/platform.md"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 2,
+    "unchecked": 6,
+    "failed_kept": 1
+   },
+   "cited": [
+    {
+     "qid": "dev-08",
+     "text": "**EXP‑0027** – $1,149.43 USD (>$1,000)【sql:e65d70f180e1】",
+     "status": "unchecked",
+     "evidence_ids": [
+      "sql:e65d70f180e1"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:e65d70f180e1]\nSQL: SELECT expense_id, date, amount, currency FROM expenses_2026 WHERE category='conference' AND date LIKE '2026-02-%' OR date LIKE '2026-03-%' AND currency IN ('EUR','GBP');\nexpense_id | date | amount | currency\nEXP-0027 | 2026-02-04 | 1149.43 | USD\nEXP-0042 | 2026-02-21 | 747.85 | USD\nEXP-0050 | 2026-02-23 | 737.54 | USD\nEXP-0052 | 2026-02-24 | 1040.01 | EUR\nEXP-0056 | 2026-02-27 | 1003.1 | EUR\nEXP-0060 | 2026-03-02 | 566.54 | EUR\nEXP-0068 | 2026-03-10 | 1067.0 | GBP\nEXP-0070 | 2026-03-11 | 8084.89 | GBP\nEXP-0072 | 2026-03-11 | 829.13 | EUR\nEXP-0077 | 2026-03-16 | 534.94 | EUR\nEXP-0084 | 2026-03-17 | 1430.7 | EUR\nEXP-0106 | 2026-03-21 | 1428.74 | EUR\nEXP-0107 | 2026-03-23 | 591.66 | GBP\nEXP-0109 | 2026-03-25 | 601.39 | EUR\nrow_count: 14\nlineage: expenses_2026=14",
+     "verdict": "supported",
+     "quote": "EXP-0027 | 2026-02-04 | 1149.43 | USD"
+    },
+    {
+     "qid": "dev-08",
+     "text": "**EXP‑0052** – €1,040.01 × 1.0698 = $1,112.60 (>$1,000)【calc:eb23edb0415b】",
+     "status": "unchecked",
+     "evidence_ids": [
+      "calc:eb23edb0415b"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:eb23edb0415b]\n1040.01*1.0698 = 1112.602698",
+     "verdict": "not_supported",
+     "quote": "1040.01*1.0698 = 1112.602698"
+    },
+    {
+     "qid": "dev-08",
+     "text": "**EXP‑0068** – £1,067.00 × 1.2525 = $1,336.42 (>$1,000)【calc:72127f565537】",
+     "status": "unchecked",
+     "evidence_ids": [
+      "calc:72127f565537"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:72127f565537]\n1067.0*1.2525 = 1336.41750",
+     "verdict": "not_supported",
+     "quote": "1067.0*1.2525 = 1336.41750"
+    },
+    {
+     "qid": "dev-08",
+     "text": "**EXP‑0070** – £8,084.89 × 1.2525 = $10,126.32 (>$1,000)【calc:005887725fe5】",
+     "status": "unchecked",
+     "evidence_ids": [
+      "calc:005887725fe5"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:005887725fe5]\n8084.89*1.2525 = 10126.324725",
+     "verdict": "not_supported",
+     "quote": "8084.89*1.2525 = 10126.324725"
+    },
+    {
+     "qid": "dev-08",
+     "text": "**EXP‑0106** – €1,428.74 × 1.0451 = $1,493.18 (>$1,000)【calc:b8865537e256】",
+     "status": "unchecked",
+     "evidence_ids": [
+      "calc:b8865537e256"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:b8865537e256]\n1428.74*1.0451 = 1493.176174",
+     "verdict": "not_supported",
+     "quote": "1428.74*1.0451 = 1493.176174"
+    },
+    {
+     "qid": "dev-08",
+     "text": "The cap of $1,000 per conference registration was set in the travel policy effective from 2026‑01‑01【chunk:policies__travel_policy_pdf:c0】【chunk:policies__travel_policy_pdf:c2】.",
+     "status": "unchecked",
+     "evidence_ids": [
+      "chunk:policies__travel_policy_pdf:c0",
+      "chunk:policies__travel_policy_pdf:c2"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:policies__travel_policy_pdf:c0]\npolicies/travel_policy.pdf, page 1, section Travel and Expense Policy\nTravel and Expense Policy\nHalcyon Applied AI Lab - owned by the Finance team\nEffective date: 2026-01-01\n\n[chunk:policies__travel_policy_pdf:c2]\npolicies/travel_policy.pdf, page 1, section Limits\nLimits\nPer diem (meals and incidentals): up to USD 85.00 per day.\nConference registration: up to USD 1000.00 per event.",
+     "verdict": "supported",
+     "quote": "Effective date: 2026-01-01\nConference registration: up to USD 1000.00 per event."
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev-08",
+     "text": "**EXP‑0027, EXP‑0052, EXP‑0056, EXP‑0068, EXP‑0070, EXP‑0084, EXP‑0106** (could not be verified).",
+     "status": "failed_kept",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "dev-08",
+     "text": "**EXP‑0027** – $1,149.43 USD (>$1,000)【sql:e65d70f180e1】",
+     "status": "unchecked",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-08",
+     "text": "**EXP‑0052** – €1,040.01 × 1.0698 = $1,112.60 (>$1,000)【calc:eb23edb0415b】",
+     "status": "unchecked",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "dev-08",
+     "text": "**EXP‑0068** – £1,067.00 × 1.2525 = $1,336.42 (>$1,000)【calc:72127f565537】",
+     "status": "unchecked",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "dev-08",
+     "text": "**EXP‑0070** – £8,084.89 × 1.2525 = $10,126.32 (>$1,000)【calc:005887725fe5】",
+     "status": "unchecked",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-08",
+     "text": "**EXP‑0106** – €1,428.74 × 1.0451 = $1,493.18 (>$1,000)【calc:b8865537e256】",
+     "status": "unchecked",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-08",
+     "text": "The cap of $1,000 per conference registration was set in the travel policy effective from 2026‑01‑01【chunk:policies__travel_policy_pdf:c0】【chunk:policies__travel_policy_pdf:c2】.",
+     "status": "unchecked",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 7,
+   "n_cited_factual": 6,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-09",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "USD",
+   "format": null,
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The Vision team’s June GPU spend shown in the chart is $342 higher than the figure reported in its Q2 report [sql:e2ab5dd9596c][sql:50c96e1676e1][calc:df389e93a278].\n\n- Chart (June): $7,242 USD [sql:7d893b912f56]  \n- Q2 report (June): $6,900 USD [chunk:reports__2026_q2_vision_report_docx:c6]  \n- Difference: $7,242 – $6,900 = $342 [calc:ddf89d4e76a1]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": true,
+   "candidates": [
+    342.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": null,
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "The Vision team’s June GPU spend shown in the chart is **$3,442 higher** than the figure reported in its Q2 report.  \n\n- Chart (June): $7,242 USD [sql:7d893b912f56]  \n- Q2 report (June): $6,900 USD [chunk:reports__2026_q2_vision_report_docx:c6]  \n- Difference: $7,242 – $6,900 = $3,442 [calc:ddf89d4e76a1]",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "wrong_to_right",
+   "verification_summary": {
+    "draft": {
+     "claims": 4,
+     "cited": 3,
+     "uncited": 1
+    },
+    "final": {
+     "claims": 4,
+     "cited": 4
+    },
+    "statuses": {
+     "verified": 2,
+     "revised": 2,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 2,
+    "lead": "revised",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 5,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 1,
+     "kept_from_round_0": 2,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 7,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 1,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 1,
+     "reviser_calls": 2,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 4,
+   "ver_draft_cited": 3,
+   "ver_final_claims": 4,
+   "ver_final_cited": 4,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 2,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 5,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 1,
+   "ver_numbers_kept_from_round_0": 2,
+   "ver_work_recomputes": 7,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 1,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 1,
+   "ver_work_reviser_calls": 2,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 44,
+   "steps": 56,
+   "tokens": 482766,
+   "cost_usd": 0.0,
+   "gpu_s": 113.19821453629993,
+   "latency_s": 69.87,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "charts/monthly_gpu_spend_by_team.png",
+    "reports/2026-Q2_language_report.docx",
+    "reports/2026-Q2_platform_report.docx",
+    "reports/2026-Q2_speech_report.docx",
+    "reports/2026-Q2_vision_report.docx",
+    "reports/2026-Q3_vision_report.docx"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 2,
+    "revised": 2,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-09",
+     "text": "The Vision team’s June GPU spend shown in the chart is $342 higher than the figure reported in its Q2 report [sql:e2ab5dd9596c][sql:50c96e1676e1][calc:df389e93a278].",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:e2ab5dd9596c",
+      "sql:50c96e1676e1",
+      "calc:df389e93a278"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:e2ab5dd9596c]\nSQL: SELECT vision FROM monthly_gpu_spend_by_team WHERE month='June'\nvision\n7242\nrow_count: 1\nlineage: monthly_gpu_spend_by_team=1\n\n[sql:50c96e1676e1]\nSQL: SELECT * FROM reports__t_2026_q2_vision_report LIMIT 5\n_rid | month | gpu_spend\n1 | April 2026 | 6600\n2 | May 2026 | 8400\n3 | June 2026 | 6900\nrow_count: 3\nlineage: reports__t_2026_q2_vision_report=3\n\n[calc:df389e93a278]\n7242-6900 = 342",
+     "verdict": "supported",
+     "quote": "vision: 7242; June 2026 | 6900; 7242-6900 = 342"
+    },
+    {
+     "qid": "dev-09",
+     "text": "Chart (June): $7,242 USD [sql:7d893b912f56]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:7d893b912f56"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:7d893b912f56]\nSQL: SELECT vision FROM monthly_gpu_spend_by_team WHERE month = 'June'\nvision\n7242\nrow_count: 1\nlineage: monthly_gpu_spend_by_team=1",
+     "verdict": "not_supported",
+     "quote": "SELECT vision FROM monthly_gpu_spend_by_team WHERE month = 'June'\nvision\n7242"
+    },
+    {
+     "qid": "dev-09",
+     "text": "Q2 report (June): $6,900 USD [chunk:reports__2026_q2_vision_report_docx:c6]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:reports__2026_q2_vision_report_docx:c6"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:reports__2026_q2_vision_report_docx:c6]\nreports/2026-Q2_vision_report.docx, section GPU spend\nMonth | GPU spend (USD, preliminary)\nApril 2026 | 6,600\nMay 2026 | 8,400\nJune 2026 | 6,900",
+     "verdict": "supported",
+     "quote": "June 2026 | 6,900"
+    },
+    {
+     "qid": "dev-09",
+     "text": "Difference: $7,242 – $6,900 = $342 [calc:ddf89d4e76a1]",
+     "status": "revised",
+     "evidence_ids": [
+      "calc:ddf89d4e76a1"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:ddf89d4e76a1]\n7242 - 6900 = 342",
+     "verdict": "not_supported",
+     "quote": "7242 - 6900 = 342"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev-09",
+     "text": "The Vision team’s June GPU spend shown in the chart is $342 higher than the figure reported in its Q2 report [sql:e2ab5dd9596c][sql:50c96e1676e1][calc:df389e93a278].",
+     "status": "revised",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-09",
+     "text": "Chart (June): $7,242 USD [sql:7d893b912f56]",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-09",
+     "text": "Q2 report (June): $6,900 USD [chunk:reports__2026_q2_vision_report_docx:c6]",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-09",
+     "text": "Difference: $7,242 – $6,900 = $342 [calc:ddf89d4e76a1]",
+     "status": "revised",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 4,
+   "n_cited_factual": 4,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-10",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "abstain",
+   "unit": null,
+   "format": null,
+   "difficulty": "hard",
+   "abstained": true,
+   "abstain_reason": "out_of_range",
+   "error": null,
+   "answer": "Cannot determine: outside the data's time range. The available expense records for the Vision team only cover January‑to‑October 2026, and no GPU‑related entries exist for November or December 2026. [sql:5885991dfa1e] [sql:8ea157b00b1c]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "gold_reason": "out_of_range",
+   "reason_match": true,
+   "method": "abstain",
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "same_as_final",
+   "draft_answer": "Cannot determine: outside the data's time range. The available expense records for the Vision team only cover January‑to‑October 2026, and no GPU‑related entries exist for November or December 2026. [sql:5885991dfa1e] [sql:8ea157b00b1c]",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "abstain",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "skipped": "the draft abstains",
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "complex",
+   "tool_calls": 11,
+   "steps": 14,
+   "tokens": 154815,
+   "cost_usd": 0.0,
+   "gpu_s": 66.78348037484102,
+   "latency_s": 70.862,
+   "file_recall": 0.5,
+   "routing_ok": false,
+   "retrieved_files": [
+    "data/experiments.db",
+    "hr/directory.csv"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 2,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-11",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "runs",
+   "format": null,
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "Two recorded runs in Q2 2026 required sign‑off under the compute policy but proceeded without an approval ID (could not be verified).\n- R‑00745: 718 GPU‑hours, status = completed [sql:0727ac7c3048]  \n- R‑00775: 526.4 GPU‑hours, status = completed [sql:0727ac7c3048]  \n\nThe policy threshold for sign‑off is 512 GPU‑hours [page:policies__compute_usage_policy_pdf:1].",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    2.0
+   ],
+   "matched_in": "lead+body_count",
+   "ambiguous": false,
+   "method": "number",
+   "signal": null,
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "Two recorded runs in Q2 2026 required sign‑off under the compute policy but proceeded without an approval ID.  \n- R‑00745: 718 GPU‑hours, status = completed [sql:0727ac7c3048]  \n- R‑00775: 526.4 GPU‑hours, status = completed [sql:0727ac7c3048]  \n\nThe policy threshold for sign‑off is 512 GPU‑hours [page:policies__compute_usage_policy_pdf:1].",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 4,
+     "cited": 3,
+     "uncited": 1
+    },
+    "final": {
+     "claims": 4,
+     "cited": 3
+    },
+    "statuses": {
+     "verified": 2,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 1,
+     "failed_kept": 1
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 0,
+    "lead": "failed_kept",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 3,
+     "mismatch": 0,
+     "unconfirmed": 1,
+     "unverifiable": 1,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 6,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 1,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 1,
+     "reviser_calls": 1,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 4,
+   "ver_draft_cited": 3,
+   "ver_final_claims": 4,
+   "ver_final_cited": 3,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 3,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 1,
+   "ver_numbers_unverifiable": 1,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 6,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 1,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 1,
+   "ver_work_reviser_calls": 1,
+   "ver_work_revisions_rejected": 0,
+   "route": "complex",
+   "tool_calls": 31,
+   "steps": 37,
+   "tokens": 408285,
+   "cost_usd": 0.0,
+   "gpu_s": 220.0719005803112,
+   "latency_s": 182.038,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "data/experiments.db",
+    "policies/compute_usage_policy.pdf"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 2,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 1,
+    "failed_kept": 1
+   },
+   "cited": [
+    {
+     "qid": "dev-11",
+     "text": "R‑00745: 718 GPU‑hours, status = completed [sql:0727ac7c3048]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:0727ac7c3048"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:0727ac7c3048]\nSQL: SELECT run_id, gpu_hours, status FROM experiments__runs WHERE retracted = 0 AND approval_id IS NULL AND gpu_hours > 512 AND start_ts >= '2026-04-01T00:00:00Z' AND start_ts < '2026-07-01T00:00:00Z';\nrun_id | gpu_hours | status\nR-00745 | 718.0 | completed\nR-00775 | 526.4 | completed\nrow_count: 2\nlineage: experiments__runs=2",
+     "verdict": "supported",
+     "quote": "R-00745 | 718.0 | completed"
+    },
+    {
+     "qid": "dev-11",
+     "text": "R‑00775: 526.4 GPU‑hours, status = completed [sql:0727ac7c3048]",
+     "status": "unchecked",
+     "evidence_ids": [
+      "sql:0727ac7c3048"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:0727ac7c3048]\nSQL: SELECT run_id, gpu_hours, status FROM experiments__runs WHERE retracted = 0 AND approval_id IS NULL AND gpu_hours > 512 AND start_ts >= '2026-04-01T00:00:00Z' AND start_ts < '2026-07-01T00:00:00Z';\nrun_id | gpu_hours | status\nR-00745 | 718.0 | completed\nR-00775 | 526.4 | completed\nrow_count: 2\nlineage: experiments__runs=2",
+     "verdict": "supported",
+     "quote": "R-00775 | 526.4 | completed"
+    },
+    {
+     "qid": "dev-11",
+     "text": "The policy threshold for sign‑off is 512 GPU‑hours [page:policies__compute_usage_policy_pdf:1].",
+     "status": "verified",
+     "evidence_ids": [
+      "page:policies__compute_usage_policy_pdf:1"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[page:policies__compute_usage_policy_pdf:1]\npolicies/compute_usage_policy.pdf, page 1\nCompute Usage Policy\nHalcyon Applied AI Lab - owned by the Platform team\nEffective from 2026-01-01\n1. Scope\nThis policy covers every GPU job that runs on the shared cluster of the lab, whoever launches it and\nwhichever project it serves. Each job is recorded as a run with an owner, a project code and a status.\nEngineers on call must keep the job description up to date when the plan changes and should share\nfindings in the weekly notes. It is not permitted to share personal access tokens. The Platform team may\nrequeue jobs that block the queue. The Platform team may requeue jobs that ignore these rules.\n2. Large runs need an approval id\nA run that uses more than 512 GPU-hours must have an approval id, recorded in the approval_id field of\nthe run, before it starts. Runs of 512 GPU-hours or less need no approval.\nApproval ids have the form APR-26-NNNN and are issued by the team lead together with the Platform\non-call engineer. A run above the threshold without an approval id is a policy violation, whatever its\nstatus.\n3. GPU-hours and billing\nGPU-hours are the number of GPUs of a run times its duration in hours.\nFailed and cancelled runs are billed like completed runs: every run with status completed, failed or\ncancelled is billable for all the GPU-hours it used.\nA run is priced at the GPU rate in force on its start date (UTC), for all of its GPU-hours, even if it ends\nafter a rate change.\nA run that is still running has no GPU-hours yet and is billed once it ends.\nRun records marked retracted (retracted = 1) are duplicate log entries: they are never billed and never\ncounted.\nRates are published in the GPU rate card (finance/gpu_rate_card_2026.xlsx) and announced in pricing\nmemos in the policies folder.\nEach project has a quarterly GPU budget in finance/budgets_2026.xlsx; the cost of a run counts against\nthe quarter in which it started.\n4. Run records\nEvery run is recorded in data/experiments.db with its project code, owner, GPU type, number of GPUs,\nstart and end time (UTC), GPU-hours, status (completed, failed, cancelled or running) and approval id.\nRuns that started before 2026-03-01 are stored in the archive table runs_legacy_janfeb, which records\nusage as gpu_minutes (GPU-minutes) instead of gpu_hours.\n5. Job submission\nHalcyon Applied AI Lab - Compute Usage Policy\nPage 1\nRun size | Requirement | Who approves | Where it is recorded\nup to 512 GPU-hours | no approval needed | - | -\nmore than 512 GPU-hours | approval id before launch | team lead and Platform on-call | approval_id field of the run",
+     "verdict": "supported",
+     "quote": "A run that uses more than 512 GPU-hours must have an approval id, recorded in the approval_id field of the run, before it starts. Runs of 512 GPU-hours or less need no approval."
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev-11",
+     "text": "Two recorded runs in Q2 2026 required sign‑off under the compute policy but proceeded without an approval ID (could not be verified).",
+     "status": "failed_kept",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-11",
+     "text": "R‑00745: 718 GPU‑hours, status = completed [sql:0727ac7c3048]",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-11",
+     "text": "R‑00775: 526.4 GPU‑hours, status = completed [sql:0727ac7c3048]",
+     "status": "unchecked",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-11",
+     "text": "The policy threshold for sign‑off is 512 GPU‑hours [page:policies__compute_usage_policy_pdf:1].",
+     "status": "verified",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 4,
+   "n_cited_factual": 3,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-12",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "abstain",
+   "unit": null,
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The total GPU cost for all completed Orca Data Pipeline runs that started between April 1 2026 and June 30 2026 is **$4,464.48 USD** (could not be verified).\n\n- GPU‑type totals:  \n  - H200: 165.6 h × $3.59 / h = $594.50【sql:1156784ff70d】【sql:5ffd45465b22】【calc:3cbad279f20e】\n  - H100: 1,069.6 h × $2.69 / h = $2,877.22 [calc:fc68133aaac7]\n  - L40S: 513.6 h [sql:1156784ff70d] × $1.09 / h [sql:5ffd45465b22] = $559.82 [calc:72863fda0373].\n  - A100‑80G: 217.55 h × $1.99 / h = $432.92【sql:1156784ff70d】【sql:90c540c309b5】【calc:453eb087bb61】\n- Sum of all: $4,464.48 USD【sql:1156784ff70d】【calc:3cbad279f20e】【calc:fc68133aaac7】【calc:72863fda0373】【calc:453eb087bb61】【calc:a196beb4005a】【sql:5ffd45465b22】",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "gold_reason": "not_in_data",
+   "reason_match": null,
+   "method": "abstain",
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "draft_source": "record",
+   "draft_answer": "The total GPU cost for all completed Orca Data Pipeline runs that started between April 1 2026 and June 30 2026 is **$4,464.48 USD**.\n\n- GPU‑type totals:  \n  - H200: 165.6 h × $3.59 / h = $594.50  \n  - H100: 1,069.6 h × $2.69 / h = $2,877.22  \n  - L40S: 513.6 h × $1.09 / h = $559.82  \n  - A100‑80G: 217.55 h × $1.99 / h = $432.92  \n- Sum of all: $4,464.48 USD【sql:1156784ff70d】【calc:3cbad279f20e】【calc:fc68133aaac7】【calc:72863fda0373】【calc:453eb087bb61】【calc:a196beb4005a】【sql:5ffd45465b22】",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "abstain",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 6,
+     "cited": 1,
+     "uncited": 5
+    },
+    "final": {
+     "claims": 6,
+     "cited": 5
+    },
+    "statuses": {
+     "verified": 0,
+     "revised": 4,
+     "removed": 0,
+     "unchecked": 1,
+     "failed_kept": 1
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 4,
+    "lead": "failed_kept",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 0,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 14,
+     "kept_from_round_0": 12,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 6,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 5,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 6,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 6,
+   "ver_final_cited": 5,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 4,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 0,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 14,
+   "ver_numbers_kept_from_round_0": 12,
+   "ver_work_recomputes": 6,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 5,
+   "ver_work_revisions_rejected": 0,
+   "route": "complex",
+   "tool_calls": 67,
+   "steps": 94,
+   "tokens": 906770,
+   "cost_usd": 0.0,
+   "gpu_s": 416.0603163326159,
+   "latency_s": 294.201,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "charts/SPC-ORCA_eval_curve.png",
+    "data/experiments.db",
+    "finance/gpu_rate_card_2026.xlsx",
+    "policies/data_retention_policy.pdf",
+    "reports/2026-Q3_speech_report.docx",
+    "wiki/onboarding_guide.docx",
+    "wiki/project_index.md"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 4,
+    "removed": 0,
+    "unchecked": 1,
+    "failed_kept": 1
+   },
+   "cited": [
+    {
+     "qid": "dev-12",
+     "text": "H200: 165.6 h × $3.59 / h = $594.50【sql:1156784ff70d】【sql:5ffd45465b22】【calc:3cbad279f20e】",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:1156784ff70d",
+      "sql:5ffd45465b22",
+      "calc:3cbad279f20e"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:1156784ff70d]\nSQL: SELECT gpu_type, SUM(gpu_hours) as total_hours FROM experiments__runs WHERE project_code='SPC-ORCA' AND status='completed' AND retracted=0 AND start_ts BETWEEN '2026-04-01T00:00:00Z' AND '2026-06-30T23:59:59Z' GROUP BY gpu_type;\ngpu_type | total_hours\nA100-80G | 217.54999999999998\nH100 | 1069.6\nH200 | 165.6\nL40S | 513.6\nrow_count: 4\nlineage: experiments__runs=33\n\n[sql:5ffd45465b22]\nSQL: SELECT gpu_type, usd_per_gpu_hour FROM gpu_rate_card_2026__from_2026_01_01;\ngpu_type | usd_per_gpu_hour\nA100-80G | 1.99\nH100 | 2.69\nH200 | 3.59\nL40S | 1.09\nrow_count: 4\nlineage: gpu_rate_card_2026__from_2026_01_01=4\n\n[calc:3cbad279f20e]\n165.6 * 3.59 = 594.504",
+     "verdict": "supported",
+     "quote": "H200 | 165.6; H200 | 3.59; 165.6 * 3.59 = 594.504"
+    },
+    {
+     "qid": "dev-12",
+     "text": "H100: 1,069.6 h × $2.69 / h = $2,877.22 [calc:fc68133aaac7]",
+     "status": "revised",
+     "evidence_ids": [
+      "calc:fc68133aaac7"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:fc68133aaac7]\n1069.6 * 2.69 = 2877.224",
+     "verdict": "not_supported",
+     "quote": "1069.6 * 2.69 = 2877.224"
+    },
+    {
+     "qid": "dev-12",
+     "text": "L40S: 513.6 h [sql:1156784ff70d] × $1.09 / h [sql:5ffd45465b22] = $559.82 [calc:72863fda0373].",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:1156784ff70d",
+      "sql:5ffd45465b22",
+      "calc:72863fda0373"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:1156784ff70d]\nSQL: SELECT gpu_type, SUM(gpu_hours) as total_hours FROM experiments__runs WHERE project_code='SPC-ORCA' AND status='completed' AND retracted=0 AND start_ts BETWEEN '2026-04-01T00:00:00Z' AND '2026-06-30T23:59:59Z' GROUP BY gpu_type;\ngpu_type | total_hours\nA100-80G | 217.54999999999998\nH100 | 1069.6\nH200 | 165.6\nL40S | 513.6\nrow_count: 4\nlineage: experiments__runs=33\n\n[sql:5ffd45465b22]\nSQL: SELECT gpu_type, usd_per_gpu_hour FROM gpu_rate_card_2026__from_2026_01_01;\ngpu_type | usd_per_gpu_hour\nA100-80G | 1.99\nH100 | 2.69\nH200 | 3.59\nL40S | 1.09\nrow_count: 4\nlineage: gpu_rate_card_2026__from_2026_01_01=4\n\n[calc:72863fda0373]\n513.6 * 1.09 = 559.824",
+     "verdict": "supported",
+     "quote": "L40S | 513.6; L40S | 1.09; 513.6 * 1.09 = 559.824"
+    },
+    {
+     "qid": "dev-12",
+     "text": "A100‑80G: 217.55 h × $1.99 / h = $432.92【sql:1156784ff70d】【sql:90c540c309b5】【calc:453eb087bb61】",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:1156784ff70d",
+      "sql:90c540c309b5",
+      "calc:453eb087bb61"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:1156784ff70d]\nSQL: SELECT gpu_type, SUM(gpu_hours) as total_hours FROM experiments__runs WHERE project_code='SPC-ORCA' AND status='completed' AND retracted=0 AND start_ts BETWEEN '2026-04-01T00:00:00Z' AND '2026-06-30T23:59:59Z' GROUP BY gpu_type;\ngpu_type | total_hours\nA100-80G | 217.54999999999998\nH100 | 1069.6\nH200 | 165.6\nL40S | 513.6\nrow_count: 4\nlineage: experiments__runs=33\n\n[sql:90c540c309b5]\nSQL: SELECT * FROM gpu_rate_card_2026__from_2026_01_01 LIMIT 5\n_rid | gpu_type | effective_from | usd_per_gpu_hour\n1 | A100-80G | 2026-01-01 | 1.99\n2 | H100 | 2026-01-01 | 2.69\n3 | H200 | 2026-01-01 | 3.59\n4 | L40S | 2026-01-01 | 1.09\nrow_count: 4\nlineage: gpu_rate_card_2026__from_2026_01_01=4\n\n[calc:453eb087bb61]\n217.55 * 1.99 = 432.9245",
+     "verdict": "supported",
+     "quote": "A100-80G | 217.54999999999998; 1 | A100-80G | 2026-01-01 | 1.99; 217.55 * 1.99 = 432.9245"
+    },
+    {
+     "qid": "dev-12",
+     "text": "Sum of all: $4,464.48 USD【sql:1156784ff70d】【calc:3cbad279f20e】【calc:fc68133aaac7】【calc:72863fda0373】【calc:453eb087bb61】【calc:a196beb4005a】【sql:5ffd45465b22】",
+     "status": "unchecked",
+     "evidence_ids": [
+      "sql:1156784ff70d",
+      "calc:3cbad279f20e",
+      "calc:fc68133aaac7",
+      "calc:72863fda0373",
+      "calc:453eb087bb61",
+      "calc:a196beb4005a",
+      "sql:5ffd45465b22"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:1156784ff70d]\nSQL: SELECT gpu_type, SUM(gpu_hours) as total_hours FROM experiments__runs WHERE project_code='SPC-ORCA' AND status='completed' AND retracted=0 AND start_ts BETWEEN '2026-04-01T00:00:00Z' AND '2026-06-30T23:59:59Z' GROUP BY gpu_type;\ngpu_type | total_hours\nA100-80G | 217.54999999999998\nH100 | 1069.6\nH200 | 165.6\nL40S | 513.6\nrow_count: 4\nlineage: experiments__runs=33\n\n[calc:3cbad279f20e]\n165.6 * 3.59 = 594.504\n\n[calc:fc68133aaac7]\n1069.6 * 2.69 = 2877.224\n\n[calc:72863fda0373]\n513.6 * 1.09 = 559.824\n\n[calc:453eb087bb61]\n217.55 * 1.99 = 432.9245\n\n[calc:a196beb4005a]\n165.6 * 3.59 + 1069.6 * 2.69 + 513.6 * 1.09 + 217.55 * 1.99 = 4464.4765\n\n[sql:5ffd45465b22]\nSQL: SELECT gpu_type, usd_per_gpu_hour FROM gpu_rate_card_2026__from_2026_01_01;\ngpu_type | usd_per_gpu_hour\nA100-80G | 1.99\nH100 | 2.69\nH200 | 3.59\nL40S | 1.09\nrow_count: 4\nlineage: gpu_rate_card_2026__from_2026_01_01=4",
+     "verdict": "supported",
+     "quote": "165.6 * 3.59 + 1069.6 * 2.69 + 513.6 * 1.09 + 217.55 * 1.99 = 4464.4765"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev-12",
+     "text": "The total GPU cost for all completed Orca Data Pipeline runs that started between April 1 2026 and June 30 2026 is **$4,464.48 USD** (could not be verified).",
+     "status": "failed_kept",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "dev-12",
+     "text": "H200: 165.6 h × $3.59 / h = $594.50【sql:1156784ff70d】【sql:5ffd45465b22】【calc:3cbad279f20e】",
+     "status": "revised",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-12",
+     "text": "H100: 1,069.6 h × $2.69 / h = $2,877.22 [calc:fc68133aaac7]",
+     "status": "revised",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-12",
+     "text": "L40S: 513.6 h [sql:1156784ff70d] × $1.09 / h [sql:5ffd45465b22] = $559.82 [calc:72863fda0373].",
+     "status": "revised",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-12",
+     "text": "A100‑80G: 217.55 h × $1.99 / h = $432.92【sql:1156784ff70d】【sql:90c540c309b5】【calc:453eb087bb61】",
+     "status": "revised",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-12",
+     "text": "Sum of all: $4,464.48 USD【sql:1156784ff70d】【calc:3cbad279f20e】【calc:fc68133aaac7】【calc:72863fda0373】【calc:453eb087bb61】【calc:a196beb4005a】【sql:5ffd45465b22】",
+     "status": "unchecked",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 6,
+   "n_cited_factual": 5,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-13",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "USD",
+   "format": null,
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "It has already overspent its Q3 GPU budget by $3,000 – it has –$3,000 remaining [sql:02759de15cb2] [chunk:reports__2026_q3_language_report_docx:c6] [calc:2c1606f0f2fc].\n- Q3 GPU spend (July–September): $12,000 [chunk:reports__2026_q3_language_report_docx:c6]  \n- Remaining budget: $9,000 – $12,000 = –$3,000 [calc:2c1606f0f2fc]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": true,
+   "candidates": [
+    3000.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": null,
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "draft_source": "record",
+   "draft_answer": "It has already overspent its Q3 GPU budget by $3,000 – it has –$3,000 remaining.  \n- Q3 GPU budget for LNG‑PLOVER: $9,000 [sql:02759de15cb2]  \n- Q3 GPU spend (July–September): $12,000 [chunk:reports__2026_q3_language_report_docx:c6]  \n- Remaining budget: $9,000 – $12,000 = –$3,000 [calc:2c1606f0f2fc]",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 4,
+     "cited": 3,
+     "uncited": 1
+    },
+    "final": {
+     "claims": 3,
+     "cited": 3
+    },
+    "statuses": {
+     "verified": 0,
+     "revised": 0,
+     "removed": 1,
+     "unchecked": 3,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 1,
+    "text_changed": 0,
+    "lead": "unchecked",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 0,
+     "mismatch": 1,
+     "unconfirmed": 0,
+     "unverifiable": 6,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 6,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 1,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 1,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 4,
+   "ver_draft_cited": 3,
+   "ver_final_claims": 3,
+   "ver_final_cited": 3,
+   "ver_cited_by_verifier": 1,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 0,
+   "ver_numbers_mismatch": 1,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 6,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 6,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 1,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 1,
+   "ver_work_revisions_rejected": 0,
+   "route": "complex",
+   "tool_calls": 48,
+   "steps": 64,
+   "tokens": 556814,
+   "cost_usd": 0.0,
+   "gpu_s": 167.23586041852832,
+   "latency_s": 123.02,
+   "file_recall": 0.3333333333333333,
+   "routing_ok": false,
+   "retrieved_files": [
+    "finance/budgets_2026.xlsx",
+    "meetings/2026-10-15_infra_sync.docx",
+    "notes/weekly/2026-W05_language.md",
+    "notes/weekly/2026-W08_language.md",
+    "notes/weekly/2026-W11_language.md",
+    "notes/weekly/2026-W14_vision.md",
+    "notes/weekly/2026-W23_language.md",
+    "notes/weekly/2026-W29_language.md",
+    "notes/weekly/2026-W33_language.md",
+    "notes/weekly/2026-W37_language.md",
+    "reports/2026-Q2_language_report.docx",
+    "reports/2026-Q2_platform_report.docx",
+    "reports/2026-Q2_speech_report.docx",
+    "reports/2026-Q2_vision_report.docx",
+    "reports/2026-Q3_language_report.docx",
+    "reports/2026-Q3_platform_report.docx",
+    "reports/2026-Q3_vision_report.docx",
+    "screens/okr_dashboard_q3.jpg",
+    "wiki/project_index.md",
+    "wiki/teams/language.md"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 1,
+    "unchecked": 3,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-13",
+     "text": "It has already overspent its Q3 GPU budget by $3,000 – it has –$3,000 remaining [sql:02759de15cb2] [chunk:reports__2026_q3_language_report_docx:c6] [calc:2c1606f0f2fc].",
+     "status": "unchecked",
+     "evidence_ids": [
+      "sql:02759de15cb2",
+      "chunk:reports__2026_q3_language_report_docx:c6",
+      "calc:2c1606f0f2fc"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:02759de15cb2]\nSQL: SELECT q3 FROM budgets_2026 WHERE project_code='LNG-PLOVER';\nq3\n9.0\nrow_count: 1\nlineage: budgets_2026=1\n\n[chunk:reports__2026_q3_language_report_docx:c6]\nreports/2026-Q3_language_report.docx, section GPU spend\nMonth | GPU spend (USD, preliminary)\nJuly 2026 | 3,400\nAugust 2026 | 3,500\nSeptember 2026 | 5,100\n\n[calc:2c1606f0f2fc]\n(9.0*1000) - (3400+3500+5100) = -3000.0",
+     "verdict": "not_supported",
+     "quote": "SELECT q3 FROM budgets_2026 WHERE project_code='LNG-PLOVER';\nq3\n9.0"
+    },
+    {
+     "qid": "dev-13",
+     "text": "Q3 GPU spend (July–September): $12,000 [chunk:reports__2026_q3_language_report_docx:c6]",
+     "status": "unchecked",
+     "evidence_ids": [
+      "chunk:reports__2026_q3_language_report_docx:c6"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:reports__2026_q3_language_report_docx:c6]\nreports/2026-Q3_language_report.docx, section GPU spend\nMonth | GPU spend (USD, preliminary)\nJuly 2026 | 3,400\nAugust 2026 | 3,500\nSeptember 2026 | 5,100",
+     "verdict": "supported",
+     "quote": "July 2026 | 3,400\nAugust 2026 | 3,500\nSeptember 2026 | 5,100"
+    },
+    {
+     "qid": "dev-13",
+     "text": "Remaining budget: $9,000 – $12,000 = –$3,000 [calc:2c1606f0f2fc]",
+     "status": "unchecked",
+     "evidence_ids": [
+      "calc:2c1606f0f2fc"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:2c1606f0f2fc]\n(9.0*1000) - (3400+3500+5100) = -3000.0",
+     "verdict": "not_supported",
+     "quote": "(9.0*1000) - (3400+3500+5100) = -3000.0"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev-13",
+     "text": "It has already overspent its Q3 GPU budget by $3,000 – it has –$3,000 remaining [sql:02759de15cb2] [chunk:reports__2026_q3_language_report_docx:c6] [calc:2c1606f0f2fc].",
+     "status": "unchecked",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "dev-13",
+     "text": "Q3 GPU spend (July–September): $12,000 [chunk:reports__2026_q3_language_report_docx:c6]",
+     "status": "unchecked",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-13",
+     "text": "Remaining budget: $9,000 – $12,000 = –$3,000 [calc:2c1606f0f2fc]",
+     "status": "unchecked",
+     "verdict": "not_supported"
+    }
+   ],
+   "n_factual": 3,
+   "n_cited_factual": 3,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-14",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "runs",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "21 completed runs were owned by the lead of project Lark Multilingual TTS and started in Q3 2026 (could not be verified)【sql:ff28e8586996】【chunk:wiki__teams__speech_md:c3】. The lead, Bastian Lindqvist, is identified as person P002 in the experiments database【sql:9f84ea169b95】.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    21.0
+   ],
+   "matched_in": "lead+body_count",
+   "ambiguous": false,
+   "method": "number",
+   "signal": null,
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "21 completed runs were owned by the lead of project Lark Multilingual TTS and started in Q3 2026【sql:ff28e8586996】【chunk:wiki__teams__speech_md:c3】. The lead, Bastian Lindqvist, is identified as person P002 in the experiments database【sql:9f84ea169b95】.",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 2,
+     "cited": 2,
+     "uncited": 0
+    },
+    "final": {
+     "claims": 2,
+     "cited": 2
+    },
+    "statuses": {
+     "verified": 1,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 1
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 0,
+    "lead": "failed_kept",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 0,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 1,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 1,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 1,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 2,
+   "ver_draft_cited": 2,
+   "ver_final_claims": 2,
+   "ver_final_cited": 2,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 0,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 1,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 1,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 1,
+   "ver_work_revisions_rejected": 0,
+   "route": "complex",
+   "tool_calls": 11,
+   "steps": 17,
+   "tokens": 192392,
+   "cost_usd": 0.0,
+   "gpu_s": 57.92670899769291,
+   "latency_s": 631.259,
+   "file_recall": 0.5,
+   "routing_ok": true,
+   "retrieved_files": [
+    "data/experiments.db",
+    "reports/2026-Q2_speech_report.docx",
+    "reports/2026-Q3_speech_report.docx",
+    "wiki/teams/speech.md"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 1,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 1
+   },
+   "cited": [
+    {
+     "qid": "dev-14",
+     "text": "21 completed runs were owned by the lead of project Lark Multilingual TTS and started in Q3 2026 (could not be verified)【sql:ff28e8586996】【chunk:wiki__teams__speech_md:c3】.",
+     "status": "failed_kept",
+     "evidence_ids": [
+      "sql:ff28e8586996",
+      "chunk:wiki__teams__speech_md:c3"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:ff28e8586996]\nSQL: SELECT COUNT(*) AS cnt FROM experiments__runs WHERE status='completed' AND retracted=0 AND owner_id='P002' AND start_ts >= '2026-07-01T00:00:00Z' AND start_ts <= '2026-09-30T23:59:59Z';\ncnt\n21\nrow_count: 1\nlineage: experiments__runs=21\n\n[chunk:wiki__teams__speech_md:c3]\nwiki/teams/speech.md, section Speech team > Projects\nCode | Project | Status | Lead | Start date\nSPC-WREN | Wren Speaker Diarization | active | Camille Okafor | 2025-04-14\nSPC-LARK | Lark Multilingual TTS | active | Bastian Lindqvist | 2025-09-02\nSPC-ORCA | Orca Streaming ASR | active | Farah Jaramillo | 2025-07-11",
+     "verdict": "not_supported",
+     "quote": "SPC-LARK | Lark Multilingual TTS | active | Bastian Lindqvist | 2025-09-02"
+    },
+    {
+     "qid": "dev-14",
+     "text": "The lead, Bastian Lindqvist, is identified as person P002 in the experiments database【sql:9f84ea169b95】.",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:9f84ea169b95"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:9f84ea169b95]\nSQL: SELECT * FROM experiments__people LIMIT 5;\n_rid | person_id | name | team | role | email | start_date\n1 | P001 | Helena Castillo | Language | research scientist | helena.castillo@halcyon.example | 2022-12-26\n2 | P002 | Bastian Lindqvist | Speech | research scientist | bastian.lindqvist@halcyon.example | 2023-11-20\n3 | P003 | Tessa Takahashi | Speech | lead | tessa.takahashi@halcyon.example | 2019-07-29\n4 | P004 | Wesley Haddad | Language | research scientist | wesley.haddad@halcyon.example | 2022-10-31\n5 | P005 | Lucas Moreau | Platform | engineer | lucas.moreau@halcyon.example | 2024-06-17\nrow_count: 5\nlineage: experiments__people=5",
+     "verdict": "not_supported",
+     "quote": "2 | P002 | Bastian Lindqvist | Speech | research scientist | bastian.lindqvist@halcyon.example | 2023-11-20"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev-14",
+     "text": "21 completed runs were owned by the lead of project Lark Multilingual TTS and started in Q3 2026 (could not be verified)【sql:ff28e8586996】【chunk:wiki__teams__speech_md:c3】.",
+     "status": "failed_kept",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-14",
+     "text": "The lead, Bastian Lindqvist, is identified as person P002 in the experiments database【sql:9f84ea169b95】.",
+     "status": "verified",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 2,
+   "n_cited_factual": 2,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-15",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "USD",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data. The Q1 2026 budget for project LNG‑IBIS is $7,500 USD (7.5 k) [sql:877256e5812a], but the legacy run table for Q1 2026 does not record GPU type or pricing, so the total cost of its billable runs cannot be calculated from the available sources.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "draft_source": "same_as_final",
+   "draft_answer": "Cannot determine: not in the data. The Q1 2026 budget for project LNG‑IBIS is $7,500 USD (7.5 k) [sql:877256e5812a], but the legacy run table for Q1 2026 does not record GPU type or pricing, so the total cost of its billable runs cannot be calculated from the available sources.",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "abstained_on_answerable",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "skipped": "the draft abstains",
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "complex",
+   "tool_calls": 24,
+   "steps": 29,
+   "tokens": 325230,
+   "cost_usd": 0.0,
+   "gpu_s": 105.6662102912087,
+   "latency_s": 80.693,
+   "file_recall": 0.8,
+   "routing_ok": false,
+   "retrieved_files": [
+    "data/experiments.db",
+    "finance/budgets_2026.xlsx",
+    "finance/gpu_rate_card_2026.xlsx",
+    "notes/weekly/2026-W32_language.md",
+    "reports/2026-Q2_language_report.docx",
+    "reports/2026-Q3_language_report.docx",
+    "wiki/project_index.md",
+    "wiki/teams/language.md"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 2,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-16",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "expense lines",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "Seven per‑diem expense lines dated March 2026 exceed the per‑diem cap when converted to USD at the March FX rate [page:policies__travel_policy_pdf:1] [page:policies__travel_policy_rev_pdf:1] [sql:12d3618da413].\n\n- The March 2026 travel policy cap is USD 85.00 per day【page:policies__travel_policy_pdf:1】【page:policies__travel_policy_rev_pdf:1】.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    7.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": null,
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "Seven per‑diem expense lines dated March 2026 exceed the per‑diem cap when converted to USD at the March FX rate.  \n\n- The March 2026 travel policy cap is USD 85.00 per day【page:policies__travel_policy_pdf:1】【page:policies__travel_policy_rev_pdf:1】.  \n- All March 2026 per‑diem lines are recorded in USD, so no FX conversion is required【page:policies__travel_policy_pdf:1】【page:policies__travel_policy_rev_pdf:1】.  \n- Of the 20 per‑diem lines in March 2026, the following amounts exceed the cap: 110.74, 110.42, 113.15, 100.56, 89.80, 106.09, 126.44【sql:12d3618da413】.",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 4,
+     "cited": 3,
+     "uncited": 1
+    },
+    "final": {
+     "claims": 2,
+     "cited": 2
+    },
+    "statuses": {
+     "verified": 2,
+     "revised": 0,
+     "removed": 2,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 1,
+    "text_changed": 0,
+    "lead": "verified",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 1,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 8,
+     "kept_from_round_0": 8,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 2,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 2,
+     "revisions_rejected": 1
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 4,
+   "ver_draft_cited": 3,
+   "ver_final_claims": 2,
+   "ver_final_cited": 2,
+   "ver_cited_by_verifier": 1,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 1,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 8,
+   "ver_numbers_kept_from_round_0": 8,
+   "ver_work_recomputes": 2,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 2,
+   "ver_work_revisions_rejected": 1,
+   "route": "complex",
+   "tool_calls": 34,
+   "steps": 50,
+   "tokens": 422293,
+   "cost_usd": 0.0,
+   "gpu_s": 165.3012244203128,
+   "latency_s": 127.532,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "finance/expenses_2026.csv",
+    "finance/fx_monthly_2026.csv",
+    "policies/travel_policy.pdf",
+    "policies/travel_policy_rev.pdf"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 2,
+    "revised": 0,
+    "removed": 2,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-16",
+     "text": "Seven per‑diem expense lines dated March 2026 exceed the per‑diem cap when converted to USD at the March FX rate [page:policies__travel_policy_pdf:1] [page:policies__travel_policy_rev_pdf:1] [sql:12d3618da413].",
+     "status": "verified",
+     "evidence_ids": [
+      "page:policies__travel_policy_pdf:1",
+      "page:policies__travel_policy_rev_pdf:1",
+      "sql:12d3618da413"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[page:policies__travel_policy_pdf:1]\npolicies/travel_policy.pdf, page 1\nTravel and Expense Policy\nHalcyon Applied AI Lab - owned by the Finance team\nEffective date: 2026-01-01\nPurpose\nThis policy is effective from 2026-01-01.\nThe policy sets the limits for travel and conference expenses of everyone at the lab and explains how\nclaims are checked.\nLimits\nPer diem (meals and incidentals): up to USD 85.00 per day.\nConference registration: up to USD 1000.00 per event.\nWhich policy applies\nThe policy that applies to an expense is the one in force on the expense date (the date of the expense\nline), not the date of the event or of the registration: it is the edition with the latest effective date on or\nbefore the expense date.\nCaps are in USD. Amounts in EUR or GBP are converted to USD at the rate for the month of the\nexpense date in finance/fx_monthly_2026.csv before they are compared with a cap.\nEach per-diem line ('Per diem - <city>' in the expense file) covers one day and each registration line\n('Registration - <event>') covers one event; a line above its cap exceeds the policy.\nBooking and claims\nBook travel through the lab's travel desk as early as possible, and choose the most economical option\nthat fits the purpose of the trip.\nAirfare is booked in economy class. Hotels should be close to the venue and booked at a standard\nbusiness rate; receipts are required for every hotel stay.\nLocal transport is reimbursed for public transport and taxis between the hotel, the venue and the airport.\nClaims are filed in the expense system with the date of the expense, the amount in the currency paid\nand a short description; the finance team exports them to the expense file every month.\nHalcyon Applied AI Lab - Travel and Expense Policy\nPage 1\nExpense type | Limit (USD) | Notes\nPer diem (meals and incidentals) | 85.00 | per day\nConference registration | 1000.00 | per event\nAirfare | - | economy class\nHotel | - | standard business rate, receipts required\nLocal transport | - | public transport or taxi\n\n[page:policies__travel_policy_rev_pdf:1]\npolicies/travel_policy_rev.pdf, page 1\nTravel and Expense Policy\nHalcyon Applied AI Lab - owned by the Finance team\nEffective date: 2026-06-15\nPurpose\nThis policy is effective from 2026-06-15.\nThe policy sets the limits for travel and conference expenses of everyone at the lab and explains how\nclaims are checked.\nLimits\nPer diem (meals and incidentals): up to USD 70.00 per day.\nConference registration: up to USD 1200.00 per event.\nWhich policy applies\nThe policy that applies to an expense is the one in force on the expense date (the date of the expense\nline), not the date of the event or of the registration: it is the edition with the latest effective date on or\nbefore the expense date.\nCaps are in USD. Amounts in EUR or GBP are converted to USD at the rate for the month of the\nexpense date in finance/fx_monthly_2026.csv before they are compared with a cap.\nEach per-diem line ('Per diem - <city>' in the expense file) covers one day and each registration line\n('Registration - <event>') covers one event; a line above its cap exceeds the policy.\nBooking and claims\nBook travel through the lab's travel desk as early as possible, and choose the most economical option\nthat fits the purpose of the trip.\nAirfare is booked in economy class. Hotels should be close to the venue and booked at a standard\nbusiness rate; receipts are required for every hotel stay.\nLocal transport is reimbursed for public transport and taxis between the hotel, the venue and the airport.\nClaims are filed in the expense system with the date of the expense, the amount in the currency paid\nand a short description; the finance team exports them to the expense file every month.\nHalcyon Applied AI Lab - Travel and Expense Policy\nPage 1\nExpense type | Limit (USD) | Notes\nPer diem (meals and incidentals) | 70.00 | per day\nConference registration | 1200.00 | per event\nAirfare | - | economy class\nHotel | - | standard business rate, receipts required\nLocal transport | - | public transport or taxi\n\n[sql:12d3618da413]\nSQL: SELECT expense_id, date, amount, currency, description FROM expenses_2026 WHERE date >= '2026-03-01' AND date <= '2026-03-31' AND description LIKE '%Per diem%'\nexpense_id | date | amount | currency | description\nEXP-0076 | 2026-03-16 | 110.74 | USD | Per diem - New York\nEXP-0078 | 2026-03-17 | 110.42 | USD | Per diem - Austin\nEXP-0079 | 2026-03-17 | 113.15 | USD | Per diem - Austin\nEXP-0080 | 2026-03-17 | 100.56 | USD | Per diem - Austin\nEXP-0081 | 2026-03-17 | 65.35 | USD | Per diem - Austin\nEXP-0082 | 2026-03-17 | 43.26 | USD | Per diem - Austin\nEXP-0083 | 2026-03-17 | 74.74 | USD | Per diem - Austin\nEXP-0085 | 2026-03-17 | 79.42 | USD | Per diem - New York\nEXP-0087 | 2026-03-18 | 77.88 | USD | Per diem - Austin\nEXP-0088 | 2026-03-18 | 75.73 | USD | Per diem - Austin\nEXP-0089 | 2026-03-18 | 75.63 | USD | Per diem - Austin\nEXP-0090 | 2026-03-18 | 51.18 | USD | Per diem - Austin\nEXP-0091 | 2026-03-18 | 76.87 | USD | Per diem - Austin\nEXP-0092 | 2026-03-18 | 62.62 | USD | Per diem - Austin\nEXP-0094 | 2026-03-19 | 89.8 | USD | Per diem - Austin\nEXP-0096 | 2026-03-19 | 79.05 | USD | Per diem - Austin\nEXP-0098 | 2026-03-19 | 52.22 | USD | Per diem - Austin\nEXP-0100 | 2026-03-19 | 106.09 | USD | Per diem - Austin\nEXP-0102 | 2026-03-19 | 126.44 | USD | Per diem - Austin\nEXP-0104 | 2026-03-19 | 42.18 | USD | Per diem - Austin\nrow_count: 20\nlineage: expenses_2026=20",
+     "verdict": "supported",
+     "quote": "Per diem (meals and incidentals): up to USD 85.00 per day. EXP-0076 | 2026-03-16 | 110.74 | USD; EXP-0078 | 2026-03-17 | 110.42 | USD; EXP-0079 | 2026-03-17 | 113.15 | USD; EXP-0080 | 2026-03-17 | 100.56 | USD; EXP-0094 | 2026-03-19 | 89.8 | USD; EXP-0100 | 2026-03-19 | 106.09 | USD; EXP-0102 | 2026-03-19 | 126.44 | USD."
+    },
+    {
+     "qid": "dev-16",
+     "text": "The March 2026 travel policy cap is USD 85.00 per day【page:policies__travel_policy_pdf:1】【page:policies__travel_policy_rev_pdf:1】.",
+     "status": "verified",
+     "evidence_ids": [
+      "page:policies__travel_policy_pdf:1",
+      "page:policies__travel_policy_rev_pdf:1"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[page:policies__travel_policy_pdf:1]\npolicies/travel_policy.pdf, page 1\nTravel and Expense Policy\nHalcyon Applied AI Lab - owned by the Finance team\nEffective date: 2026-01-01\nPurpose\nThis policy is effective from 2026-01-01.\nThe policy sets the limits for travel and conference expenses of everyone at the lab and explains how\nclaims are checked.\nLimits\nPer diem (meals and incidentals): up to USD 85.00 per day.\nConference registration: up to USD 1000.00 per event.\nWhich policy applies\nThe policy that applies to an expense is the one in force on the expense date (the date of the expense\nline), not the date of the event or of the registration: it is the edition with the latest effective date on or\nbefore the expense date.\nCaps are in USD. Amounts in EUR or GBP are converted to USD at the rate for the month of the\nexpense date in finance/fx_monthly_2026.csv before they are compared with a cap.\nEach per-diem line ('Per diem - <city>' in the expense file) covers one day and each registration line\n('Registration - <event>') covers one event; a line above its cap exceeds the policy.\nBooking and claims\nBook travel through the lab's travel desk as early as possible, and choose the most economical option\nthat fits the purpose of the trip.\nAirfare is booked in economy class. Hotels should be close to the venue and booked at a standard\nbusiness rate; receipts are required for every hotel stay.\nLocal transport is reimbursed for public transport and taxis between the hotel, the venue and the airport.\nClaims are filed in the expense system with the date of the expense, the amount in the currency paid\nand a short description; the finance team exports them to the expense file every month.\nHalcyon Applied AI Lab - Travel and Expense Policy\nPage 1\nExpense type | Limit (USD) | Notes\nPer diem (meals and incidentals) | 85.00 | per day\nConference registration | 1000.00 | per event\nAirfare | - | economy class\nHotel | - | standard business rate, receipts required\nLocal transport | - | public transport or taxi\n\n[page:policies__travel_policy_rev_pdf:1]\npolicies/travel_policy_rev.pdf, page 1\nTravel and Expense Policy\nHalcyon Applied AI Lab - owned by the Finance team\nEffective date: 2026-06-15\nPurpose\nThis policy is effective from 2026-06-15.\nThe policy sets the limits for travel and conference expenses of everyone at the lab and explains how\nclaims are checked.\nLimits\nPer diem (meals and incidentals): up to USD 70.00 per day.\nConference registration: up to USD 1200.00 per event.\nWhich policy applies\nThe policy that applies to an expense is the one in force on the expense date (the date of the expense\nline), not the date of the event or of the registration: it is the edition with the latest effective date on or\nbefore the expense date.\nCaps are in USD. Amounts in EUR or GBP are converted to USD at the rate for the month of the\nexpense date in finance/fx_monthly_2026.csv before they are compared with a cap.\nEach per-diem line ('Per diem - <city>' in the expense file) covers one day and each registration line\n('Registration - <event>') covers one event; a line above its cap exceeds the policy.\nBooking and claims\nBook travel through the lab's travel desk as early as possible, and choose the most economical option\nthat fits the purpose of the trip.\nAirfare is booked in economy class. Hotels should be close to the venue and booked at a standard\nbusiness rate; receipts are required for every hotel stay.\nLocal transport is reimbursed for public transport and taxis between the hotel, the venue and the airport.\nClaims are filed in the expense system with the date of the expense, the amount in the currency paid\nand a short description; the finance team exports them to the expense file every month.\nHalcyon Applied AI Lab - Travel and Expense Policy\nPage 1\nExpense type | Limit (USD) | Notes\nPer diem (meals and incidentals) | 70.00 | per day\nConference registration | 1200.00 | per event\nAirfare | - | economy class\nHotel | - | standard business rate, receipts required\nLocal transport | - | public transport or taxi",
+     "verdict": "supported",
+     "quote": "Effective date: 2026-01-01\nPer diem (meals and incidentals): up to USD 85.00 per day."
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev-16",
+     "text": "Seven per‑diem expense lines dated March 2026 exceed the per‑diem cap when converted to USD at the March FX rate [page:policies__travel_policy_pdf:1] [page:policies__travel_policy_rev_pdf:1] [sql:12d3618da413].",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-16",
+     "text": "The March 2026 travel policy cap is USD 85.00 per day【page:policies__travel_policy_pdf:1】【page:policies__travel_policy_rev_pdf:1】.",
+     "status": "verified",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 2,
+   "n_cited_factual": 2,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-17",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "USD",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data — the sources do not contain: project code for Plover Code Review Bot; cost_usd for each run in the selected period.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "draft_source": null,
+   "draft_correct": null,
+   "draft_correct_secondary": null,
+   "draft_score": null,
+   "draft_method": null,
+   "draft_needs_judge": false,
+   "draft_transition": null,
+   "verification_summary": null,
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "complex",
+   "tool_calls": 17,
+   "steps": 21,
+   "tokens": 280571,
+   "cost_usd": 0.0,
+   "gpu_s": 102.64163620723411,
+   "latency_s": 102.779,
+   "file_recall": 0.8,
+   "routing_ok": true,
+   "retrieved_files": [
+    "data/experiments.db",
+    "finance/gpu_rate_card_2026.xlsx",
+    "notes/weekly/2026-W08_language.md",
+    "policies/gpu_pricing_memo_2026-07.pdf",
+    "wiki/project_index.md"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 1,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": false,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-18",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "USD",
+   "format": null,
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The Speech team’s July GPU spend in the chart is $5126 [sql:a24b14dc3113].\n- Chart figure: $5,126 [sql:072307af5223]  \n- Q3 report figure: $4,600 [chunk:reports__2026_q3_speech_report_docx:c6]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": true,
+   "candidates": [
+    5126.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": null,
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "draft_source": "record",
+   "draft_answer": "The Speech team’s July GPU spend in the chart exceeds the figure in its Q3 report by $526 [calc:fb49008d5da4].  \n- Chart figure: $5,126 [sql:072307af5223]  \n- Q3 report figure: $4,600 [chunk:reports__2026_q3_speech_report_docx:c6]",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "right_to_wrong",
+   "verification_summary": {
+    "draft": {
+     "claims": 3,
+     "cited": 3,
+     "uncited": 0
+    },
+    "final": {
+     "claims": 3,
+     "cited": 3
+    },
+    "statuses": {
+     "verified": 2,
+     "revised": 1,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 1,
+    "lead": "revised",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 3,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 4,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 1,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 3,
+   "ver_draft_cited": 3,
+   "ver_final_claims": 3,
+   "ver_final_cited": 3,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 1,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 3,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 4,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 1,
+   "ver_work_revisions_rejected": 0,
+   "route": "complex",
+   "tool_calls": 29,
+   "steps": 37,
+   "tokens": 333479,
+   "cost_usd": 0.0,
+   "gpu_s": 73.19482942391187,
+   "latency_s": 53.475,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "charts/monthly_gpu_spend_by_team.png",
+    "reports/2026-Q3_speech_report.docx"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 2,
+    "revised": 1,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-18",
+     "text": "The Speech team’s July GPU spend in the chart is $5126 [sql:a24b14dc3113].",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:a24b14dc3113"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:a24b14dc3113]\nSQL: SELECT speech FROM monthly_gpu_spend_by_team WHERE month='July';\nspeech\n5126\nrow_count: 1\nlineage: monthly_gpu_spend_by_team=1",
+     "verdict": "supported",
+     "quote": "SELECT speech FROM monthly_gpu_spend_by_team WHERE month='July';\nspeech\n5126"
+    },
+    {
+     "qid": "dev-18",
+     "text": "Chart figure: $5,126 [sql:072307af5223]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:072307af5223"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:072307af5223]\nSQL: SELECT speech FROM monthly_gpu_spend_by_team WHERE month = 'July'\nspeech\n5126\nrow_count: 1\nlineage: monthly_gpu_spend_by_team=1",
+     "verdict": "not_supported",
+     "quote": "speech\n5126"
+    },
+    {
+     "qid": "dev-18",
+     "text": "Q3 report figure: $4,600 [chunk:reports__2026_q3_speech_report_docx:c6]",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:reports__2026_q3_speech_report_docx:c6"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:reports__2026_q3_speech_report_docx:c6]\nreports/2026-Q3_speech_report.docx, section GPU spend\nMonth | GPU spend (USD, preliminary)\nJuly 2026 | 4,600\nAugust 2026 | 4,700\nSeptember 2026 | 4,300",
+     "verdict": "supported",
+     "quote": "Month | GPU spend (USD, preliminary)\nJuly 2026 | 4,600"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev-18",
+     "text": "The Speech team’s July GPU spend in the chart is $5126 [sql:a24b14dc3113].",
+     "status": "revised",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-18",
+     "text": "Chart figure: $5,126 [sql:072307af5223]",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-18",
+     "text": "Q3 report figure: $4,600 [chunk:reports__2026_q3_speech_report_docx:c6]",
+     "status": "verified",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 3,
+   "n_cited_factual": 3,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-19",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "runs",
+   "format": null,
+   "difficulty": "hard",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "Three recorded runs in the first half of 2026 used more than 512 GPU‑hours without an approval ID [chunk:policies__compute_usage_policy_pdf:c2] [sql:027c8b03f247] [sql:b0c6f0205b8e].\n- Two runs in the main `experiments__runs` table (March – June) and one run in the legacy `experiments__runs_legacy_janfeb` table (January – February) met the criteria. [sql:f4e11698de7d] [sql:f53ce40f42f2]\n- One run in the archived `experiments__runs_legacy_janfeb` table (January – February) met the criteria.  \n\n[sql:f4e11698de7d] [sql:f53ce40f42f2]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "method": "number_ambiguous",
+   "judge_reason": "The answer commits to 3 runs, matching the reference.",
+   "money": false,
+   "candidates": [
+    3.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": true,
+   "signal": null,
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "draft_source": "record",
+   "draft_answer": "Three recorded runs in the first half of 2026 used more than 512 GPU‑hours without an approval ID.  \n- Two runs in the main `experiments__runs` table (March – June) met the criteria.  \n- One run in the archived `experiments__runs_legacy_janfeb` table (January – February) met the criteria.  \n\n[sql:f4e11698de7d] [sql:f53ce40f42f2]",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number_ambiguous",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 3,
+     "cited": 1,
+     "uncited": 2
+    },
+    "final": {
+     "claims": 3,
+     "cited": 3
+    },
+    "statuses": {
+     "verified": 2,
+     "revised": 1,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 1,
+    "text_changed": 1,
+    "lead": "verified",
+    "matched_on_recheck": 1,
+    "numbers": {
+     "match": 1,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 1
+    },
+    "work": {
+     "recomputes": 2,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 1,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 1,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 3,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 3,
+   "ver_final_cited": 3,
+   "ver_cited_by_verifier": 1,
+   "ver_text_changed": 1,
+   "ver_matched_on_recheck": 1,
+   "ver_numbers_match": 1,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 2,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 1,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 1,
+   "ver_work_revisions_rejected": 0,
+   "route": "complex",
+   "tool_calls": 20,
+   "steps": 29,
+   "tokens": 284784,
+   "cost_usd": 0.0,
+   "gpu_s": 116.71157795726322,
+   "latency_s": 114.452,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "data/experiments.db",
+    "policies/compute_usage_policy.pdf"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 2,
+    "revised": 1,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-19",
+     "text": "Three recorded runs in the first half of 2026 used more than 512 GPU‑hours without an approval ID [chunk:policies__compute_usage_policy_pdf:c2] [sql:027c8b03f247] [sql:b0c6f0205b8e].",
+     "status": "verified",
+     "evidence_ids": [
+      "chunk:policies__compute_usage_policy_pdf:c2",
+      "sql:027c8b03f247",
+      "sql:b0c6f0205b8e"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:policies__compute_usage_policy_pdf:c2]\npolicies/compute_usage_policy.pdf, page 1, section 2. Large runs need an approval id\n2. Large runs need an approval id\nA run that uses more than 512 GPU-hours must have an approval id, recorded in the approval_id field of\nthe run, before it starts. Runs of 512 GPU-hours or less need no approval.\nApproval ids have the form APR-26-NNNN and are issued by the team lead together with the Platform\non-call engineer. A run above the threshold without an approval id is a policy violation, whatever its\nstatus.\n\n[sql:027c8b03f247]\nSQL: SELECT COUNT(*) FROM experiments__runs_legacy_janfeb WHERE gpu_minutes>30720 AND (approval_id IS NULL OR approval_id='') AND retracted=0 AND start_ts BETWEEN '2026-01-01T00:00:00Z' AND '2026-06-30T23:59:59Z';\nCOUNT(*)\n1\nrow_count: 1\nlineage: experiments__runs_legacy_janfeb=1\n\n[sql:b0c6f0205b8e]\nSQL: SELECT COUNT(*) FROM experiments__runs WHERE gpu_hours>512 AND (approval_id IS NULL OR approval_id='') AND retracted=0 AND start_ts BETWEEN '2026-01-01T00:00:00Z' AND '2026-06-30T23:59:59Z';\nCOUNT(*)\n2\nrow_count: 1\nlineage: experiments__runs=2",
+     "verdict": "not_supported",
+     "quote": "lineage: experiments__runs_legacy_janfeb=1; lineage: experiments__runs=2"
+    },
+    {
+     "qid": "dev-19",
+     "text": "Two runs in the main `experiments__runs` table (March – June) and one run in the legacy `experiments__runs_legacy_janfeb` table (January – February) met the criteria. [sql:f4e11698de7d] [sql:f53ce40f42f2]",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:f4e11698de7d",
+      "sql:f53ce40f42f2"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:f4e11698de7d]\nSQL: SELECT COUNT(*) AS cnt FROM experiments__runs WHERE retracted = 0 AND start_ts >= '2026-03-01' AND start_ts <= '2026-06-30' AND gpu_hours > 512 AND (approval_id IS NULL OR approval_id = '')\ncnt\n2\nrow_count: 1\nlineage: experiments__runs=2\n\n[sql:f53ce40f42f2]\nSQL: SELECT COUNT(*) AS cnt FROM experiments__runs_legacy_janfeb WHERE retracted = 0 AND gpu_minutes/60 > 512 AND (approval_id IS NULL OR approval_id = '')\ncnt\n1\nrow_count: 1\nlineage: experiments__runs_legacy_janfeb=1",
+     "verdict": "supported",
+     "quote": "SELECT COUNT(*) AS cnt FROM experiments__runs WHERE retracted = 0 AND start_ts >= '2026-03-01' AND start_ts <= '2026-06-30' AND gpu_hours > 512 AND (approval_id IS NULL OR approval_id = '')\ncnt\n2\n\nSELECT COUNT(*) AS cnt FROM experiments__runs_legacy_janfeb WHERE retracted = 0 AND gpu_minutes/60 > 512 AND (approval_id IS NULL OR approval_id = '')\ncnt\n1"
+    },
+    {
+     "qid": "dev-19",
+     "text": "One run in the archived `experiments__runs_legacy_janfeb` table (January – February) met the criteria.",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:f4e11698de7d",
+      "sql:f53ce40f42f2"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:f4e11698de7d]\nSQL: SELECT COUNT(*) AS cnt FROM experiments__runs WHERE retracted = 0 AND start_ts >= '2026-03-01' AND start_ts <= '2026-06-30' AND gpu_hours > 512 AND (approval_id IS NULL OR approval_id = '')\ncnt\n2\nrow_count: 1\nlineage: experiments__runs=2\n\n[sql:f53ce40f42f2]\nSQL: SELECT COUNT(*) AS cnt FROM experiments__runs_legacy_janfeb WHERE retracted = 0 AND gpu_minutes/60 > 512 AND (approval_id IS NULL OR approval_id = '')\ncnt\n1\nrow_count: 1\nlineage: experiments__runs_legacy_janfeb=1",
+     "verdict": "supported",
+     "quote": "SELECT COUNT(*) AS cnt FROM experiments__runs_legacy_janfeb WHERE retracted = 0 AND gpu_minutes/60 > 512 AND (approval_id IS NULL OR approval_id = '')\ncnt: 1"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev-19",
+     "text": "Three recorded runs in the first half of 2026 used more than 512 GPU‑hours without an approval ID [chunk:policies__compute_usage_policy_pdf:c2] [sql:027c8b03f247] [sql:b0c6f0205b8e].",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-19",
+     "text": "Two runs in the main `experiments__runs` table (March – June) and one run in the legacy `experiments__runs_legacy_janfeb` table (January – February) met the criteria. [sql:f4e11698de7d] [sql:f53ce40f42f2]",
+     "status": "revised",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-19",
+     "text": "One run in the archived `experiments__runs_legacy_janfeb` table (January – February) met the criteria.",
+     "status": "verified",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 3,
+   "n_cited_factual": 3,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-20",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "abstain",
+   "unit": null,
+   "format": null,
+   "difficulty": "easy",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data. The 2026 expense records list only the categories conference, hardware, software, and travel; no entry or category for “storage” appears in the table, and no document or report provides a separate storage‑cost figure for the Language team in Q3 2026. [chunk:finance__expenses_2026_csv:c0]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "gold_reason": "not_in_data",
+   "reason_match": true,
+   "method": "abstain",
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "same_as_final",
+   "draft_answer": "Cannot determine: not in the data. The 2026 expense records list only the categories conference, hardware, software, and travel; no entry or category for “storage” appears in the table, and no document or report provides a separate storage‑cost figure for the Language team in Q3 2026. [chunk:finance__expenses_2026_csv:c0]",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "abstain",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "skipped": "the draft abstains",
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "simple",
+   "tool_calls": 10,
+   "steps": 13,
+   "tokens": 124421,
+   "cost_usd": 0.0,
+   "gpu_s": 32.75651183631271,
+   "latency_s": 32.844,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [
+    "finance/expenses_2026.csv",
+    "hr/directory.csv",
+    "notes/weekly/2026-W05_language.md",
+    "reports/2026-Q3_language_report.docx"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 2,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev_public-01",
+   "set": "dev_public",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "public_financebench",
+   "gold_type": "number",
+   "unit": "ratio",
+   "format": null,
+   "difficulty": "Numerical reasoning",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The FY2016 working‑capital ratio for Block (Square) is **1.73** [sql:a05af3658e40] [calc:9673ed8fd772].\n\n- Total current assets (Dec 31 2016): $1,001,425 k【sql:a05af3658e40】  \n- Total current liabilities (Dec 31 2016): $577,464 k【sql:a05af3658e40】  \n- Ratio = 1,001,425 / 577,464 = 1.734 → 1.73 (rounded to two decimals)【calc:9673ed8fd772】",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    1.73
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": "bold",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "The FY2016 working‑capital ratio for Block (Square) is **1.73**.\n\n- Total current assets (Dec 31 2016): $1,001,425 k【sql:a05af3658e40】  \n- Total current liabilities (Dec 31 2016): $577,464 k【sql:a05af3658e40】  \n- Ratio = 1,001,425 / 577,464 = 1.734 → 1.73 (rounded to two decimals)【calc:9673ed8fd772】",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 4,
+     "cited": 3,
+     "uncited": 1
+    },
+    "final": {
+     "claims": 4,
+     "cited": 4
+    },
+    "statuses": {
+     "verified": 2,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 2,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 1,
+    "text_changed": 0,
+    "lead": "unchecked",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 2,
+     "mismatch": 0,
+     "unconfirmed": 1,
+     "unverifiable": 4,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 5,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 1,
+     "reviser_calls": 0,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 4,
+   "ver_draft_cited": 3,
+   "ver_final_claims": 4,
+   "ver_final_cited": 4,
+   "ver_cited_by_verifier": 1,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 2,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 1,
+   "ver_numbers_unverifiable": 4,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 5,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 1,
+   "ver_work_reviser_calls": 0,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 29,
+   "steps": 38,
+   "tokens": 1657477,
+   "cost_usd": 0.0,
+   "gpu_s": 211.90452674985863,
+   "latency_s": 122.378,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "BLOCK_2016_10K.pdf"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 2,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 2,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "dev_public-01",
+     "text": "The FY2016 working‑capital ratio for Block (Square) is **1.73** [sql:a05af3658e40] [calc:9673ed8fd772].",
+     "status": "unchecked",
+     "evidence_ids": [
+      "sql:a05af3658e40",
+      "calc:9673ed8fd772"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:a05af3658e40]\nSQL: SELECT * FROM block_2016_10k_33 WHERE \"Current liabilities:\" IS NOT NULL\n_rid | cash_and_cash_equivalents | col_2 | col_3 | 452_030 | col_5 | 461_329\n1 | Short-term investments |  |  | 59,901 |  | —\n2 | Restricted cash |  |  | 22,131 |  | 13,537\n3 | Settlements receivable |  |  | 321,102 |  | 142,727\n4 | Customer funds held |  |  | 43,574 |  | 9,446\n5 | Loans held for sale |  |  | 42,144 |  | 604\n6 | Merchant cash advance receivable, net |  |  | 4,212 |  | 36,473\n7 | Other current assets |  |  | 56,331 |  | 41,447\n8 | Total current assets |  |  | 1,001,425 |  | 705,563\n9 | Property and equipment, net |  |  | 88,328 |  | 87,222\n10 | Goodwill |  |  | 57,173 |  | 56,699\n11 | Acquired intangible assets, net |  |  | 19,292 |  | 26,776\n12 | Long-term investments |  |  | 27,366 |  | —\n13 | Restricted cash |  |  | 14,584 |  | 14,686\n14 | Other assets |  |  | 3,194 |  | 3,826\n15 | Total assets |  | $ | 1,211,362 | $ | 894,772\n16 | Liabilities and Stockholders’ Equity |  |  |  |  | \n17 | Current liabilities: |  |  |  |  | \n18 | Accounts payable |  | $ | 12,602 | $ | 18,869\n19 | Customers payable |  |  | 388,058 |  | 215,365\n20 | Customer funds obligation |  |  | 43,574 |  | 9,446\n21 | Accrued transaction losses |  |  | 20,064 |  | 17,176\n22 | Accrued expenses |  |  | 39,543 |  | 44,401\n23 | Other current liabilities |  |  | 73,623 |  | 28,945\n24 | Total current liabilities |  |  | 577,464 |  | 334,202\n25 | Debt (Note 11) |  |  | — |  | —\n26 | Other liabilities |  |  | 57,745 |  | 52,522\n27 | Total liabilities |  |  | 635,209 |  | 386,724\n28 | Commitments and contingencies (Note 16) |  |  |  |  | \n29 | Stockholders’ equity: |  |  |  |  | \n30 | Preferred stock, $0.0000001 par value: 100,000,000 | shares authorized at December 31, 2016 and December 31, 2015. None |  |  |  | \n31 | issued and outstanding at December 31, 2016 and December 31, 2015. |  |  | — |  | —\n32 | Class A common stock, $0.0000001 par value: 1,000,000,000 shares authorized at December 31, 2016 and December 31, 2015; |  |  |  |  | \n33 | 198,746,620 and 31,717,133 issued and outstanding | at December 31, 2016 and December 31, 2015, respectively. |  | — |  | —\n34 | Class B common stock, $0.0000001 par value: 500,000,000 shares authorized at December 31, 2016 and December 31, 2015; |  |  |  |  | \n35 | 165,800,756 and 303,232,312 issued and outstanding at December 31, 2016 and December 31, 2015, respectively. |  |  | — |  | —\n36 | Additional paid-in capital |  |  | 1,357,381 |  | 1,116,882\n37 | Accumulated other comprehensive loss |  |  | (1,989) |  | (1,185)\n38 | Accumulated deficit |  |  | (779,239) |  | (607,649)\n39 | Total stockholders’ equity |  |  | 576,153 |  | 508,048\n40 | Total liabilities and stockholders’ equity |  | $ | 1,211,362 | $ | 894,772\nrow_count: 40\nlineage: block_2016_10k_33=40\n\n[calc:9673ed8fd772]\n1001425 / 577464 = 1.734177368632503498053558317055262",
+     "verdict": "supported",
+     "quote": "1001425 / 577464 = 1.734177368632503498053558317055262"
+    },
+    {
+     "qid": "dev_public-01",
+     "text": "Total current assets (Dec 31 2016): $1,001,425 k【sql:a05af3658e40】",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:a05af3658e40"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:a05af3658e40]\nSQL: SELECT * FROM block_2016_10k_33 WHERE \"Current liabilities:\" IS NOT NULL\n_rid | cash_and_cash_equivalents | col_2 | col_3 | 452_030 | col_5 | 461_329\n1 | Short-term investments |  |  | 59,901 |  | —\n2 | Restricted cash |  |  | 22,131 |  | 13,537\n3 | Settlements receivable |  |  | 321,102 |  | 142,727\n4 | Customer funds held |  |  | 43,574 |  | 9,446\n5 | Loans held for sale |  |  | 42,144 |  | 604\n6 | Merchant cash advance receivable, net |  |  | 4,212 |  | 36,473\n7 | Other current assets |  |  | 56,331 |  | 41,447\n8 | Total current assets |  |  | 1,001,425 |  | 705,563\n9 | Property and equipment, net |  |  | 88,328 |  | 87,222\n10 | Goodwill |  |  | 57,173 |  | 56,699\n11 | Acquired intangible assets, net |  |  | 19,292 |  | 26,776\n12 | Long-term investments |  |  | 27,366 |  | —\n13 | Restricted cash |  |  | 14,584 |  | 14,686\n14 | Other assets |  |  | 3,194 |  | 3,826\n15 | Total assets |  | $ | 1,211,362 | $ | 894,772\n16 | Liabilities and Stockholders’ Equity |  |  |  |  | \n17 | Current liabilities: |  |  |  |  | \n18 | Accounts payable |  | $ | 12,602 | $ | 18,869\n19 | Customers payable |  |  | 388,058 |  | 215,365\n20 | Customer funds obligation |  |  | 43,574 |  | 9,446\n21 | Accrued transaction losses |  |  | 20,064 |  | 17,176\n22 | Accrued expenses |  |  | 39,543 |  | 44,401\n23 | Other current liabilities |  |  | 73,623 |  | 28,945\n24 | Total current liabilities |  |  | 577,464 |  | 334,202\n25 | Debt (Note 11) |  |  | — |  | —\n26 | Other liabilities |  |  | 57,745 |  | 52,522\n27 | Total liabilities |  |  | 635,209 |  | 386,724\n28 | Commitments and contingencies (Note 16) |  |  |  |  | \n29 | Stockholders’ equity: |  |  |  |  | \n30 | Preferred stock, $0.0000001 par value: 100,000,000 | shares authorized at December 31, 2016 and December 31, 2015. None |  |  |  | \n31 | issued and outstanding at December 31, 2016 and December 31, 2015. |  |  | — |  | —\n32 | Class A common stock, $0.0000001 par value: 1,000,000,000 shares authorized at December 31, 2016 and December 31, 2015; |  |  |  |  | \n33 | 198,746,620 and 31,717,133 issued and outstanding | at December 31, 2016 and December 31, 2015, respectively. |  | — |  | —\n34 | Class B common stock, $0.0000001 par value: 500,000,000 shares authorized at December 31, 2016 and December 31, 2015; |  |  |  |  | \n35 | 165,800,756 and 303,232,312 issued and outstanding at December 31, 2016 and December 31, 2015, respectively. |  |  | — |  | —\n36 | Additional paid-in capital |  |  | 1,357,381 |  | 1,116,882\n37 | Accumulated other comprehensive loss |  |  | (1,989) |  | (1,185)\n38 | Accumulated deficit |  |  | (779,239) |  | (607,649)\n39 | Total stockholders’ equity |  |  | 576,153 |  | 508,048\n40 | Total liabilities and stockholders’ equity |  | $ | 1,211,362 | $ | 894,772\nrow_count: 40\nlineage: block_2016_10k_33=40",
+     "verdict": "not_supported",
+     "quote": "8 | Total current assets |  |  | 1,001,425 |  | 705,563"
+    },
+    {
+     "qid": "dev_public-01",
+     "text": "Total current liabilities (Dec 31 2016): $577,464 k【sql:a05af3658e40】",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:a05af3658e40"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:a05af3658e40]\nSQL: SELECT * FROM block_2016_10k_33 WHERE \"Current liabilities:\" IS NOT NULL\n_rid | cash_and_cash_equivalents | col_2 | col_3 | 452_030 | col_5 | 461_329\n1 | Short-term investments |  |  | 59,901 |  | —\n2 | Restricted cash |  |  | 22,131 |  | 13,537\n3 | Settlements receivable |  |  | 321,102 |  | 142,727\n4 | Customer funds held |  |  | 43,574 |  | 9,446\n5 | Loans held for sale |  |  | 42,144 |  | 604\n6 | Merchant cash advance receivable, net |  |  | 4,212 |  | 36,473\n7 | Other current assets |  |  | 56,331 |  | 41,447\n8 | Total current assets |  |  | 1,001,425 |  | 705,563\n9 | Property and equipment, net |  |  | 88,328 |  | 87,222\n10 | Goodwill |  |  | 57,173 |  | 56,699\n11 | Acquired intangible assets, net |  |  | 19,292 |  | 26,776\n12 | Long-term investments |  |  | 27,366 |  | —\n13 | Restricted cash |  |  | 14,584 |  | 14,686\n14 | Other assets |  |  | 3,194 |  | 3,826\n15 | Total assets |  | $ | 1,211,362 | $ | 894,772\n16 | Liabilities and Stockholders’ Equity |  |  |  |  | \n17 | Current liabilities: |  |  |  |  | \n18 | Accounts payable |  | $ | 12,602 | $ | 18,869\n19 | Customers payable |  |  | 388,058 |  | 215,365\n20 | Customer funds obligation |  |  | 43,574 |  | 9,446\n21 | Accrued transaction losses |  |  | 20,064 |  | 17,176\n22 | Accrued expenses |  |  | 39,543 |  | 44,401\n23 | Other current liabilities |  |  | 73,623 |  | 28,945\n24 | Total current liabilities |  |  | 577,464 |  | 334,202\n25 | Debt (Note 11) |  |  | — |  | —\n26 | Other liabilities |  |  | 57,745 |  | 52,522\n27 | Total liabilities |  |  | 635,209 |  | 386,724\n28 | Commitments and contingencies (Note 16) |  |  |  |  | \n29 | Stockholders’ equity: |  |  |  |  | \n30 | Preferred stock, $0.0000001 par value: 100,000,000 | shares authorized at December 31, 2016 and December 31, 2015. None |  |  |  | \n31 | issued and outstanding at December 31, 2016 and December 31, 2015. |  |  | — |  | —\n32 | Class A common stock, $0.0000001 par value: 1,000,000,000 shares authorized at December 31, 2016 and December 31, 2015; |  |  |  |  | \n33 | 198,746,620 and 31,717,133 issued and outstanding | at December 31, 2016 and December 31, 2015, respectively. |  | — |  | —\n34 | Class B common stock, $0.0000001 par value: 500,000,000 shares authorized at December 31, 2016 and December 31, 2015; |  |  |  |  | \n35 | 165,800,756 and 303,232,312 issued and outstanding at December 31, 2016 and December 31, 2015, respectively. |  |  | — |  | —\n36 | Additional paid-in capital |  |  | 1,357,381 |  | 1,116,882\n37 | Accumulated other comprehensive loss |  |  | (1,989) |  | (1,185)\n38 | Accumulated deficit |  |  | (779,239) |  | (607,649)\n39 | Total stockholders’ equity |  |  | 576,153 |  | 508,048\n40 | Total liabilities and stockholders’ equity |  | $ | 1,211,362 | $ | 894,772\nrow_count: 40\nlineage: block_2016_10k_33=40",
+     "verdict": "not_supported",
+     "quote": "24 | Total current liabilities |  |  | 577,464 |  | 334,202"
+    },
+    {
+     "qid": "dev_public-01",
+     "text": "Ratio = 1,001,425 / 577,464 = 1.734 → 1.73 (rounded to two decimals)【calc:9673ed8fd772】",
+     "status": "unchecked",
+     "evidence_ids": [
+      "calc:9673ed8fd772"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:9673ed8fd772]\n1001425 / 577464 = 1.734177368632503498053558317055262",
+     "verdict": "supported",
+     "quote": "1001425 / 577464 = 1.734177368632503498053558317055262"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev_public-01",
+     "text": "The FY2016 working‑capital ratio for Block (Square) is **1.73** [sql:a05af3658e40] [calc:9673ed8fd772].",
+     "status": "unchecked",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev_public-01",
+     "text": "Total current assets (Dec 31 2016): $1,001,425 k【sql:a05af3658e40】",
+     "status": "verified",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "dev_public-01",
+     "text": "Total current liabilities (Dec 31 2016): $577,464 k【sql:a05af3658e40】",
+     "status": "verified",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "dev_public-01",
+     "text": "Ratio = 1,001,425 / 577,464 = 1.734 → 1.73 (rounded to two decimals)【calc:9673ed8fd772】",
+     "status": "unchecked",
+     "verdict": "supported"
+    }
+   ],
+   "n_factual": 4,
+   "n_cited_factual": 4,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev_public-02",
+   "set": "dev_public",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "public_tatqa",
+   "gold_type": "number",
+   "unit": "million",
+   "format": null,
+   "difficulty": "table-text",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "The consolidated net revenue was $6,489 million and $7,500 million in 2018 and 2019, respectively. [sql:8d5e7a1a6d31]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.5,
+   "method": "number_ambiguous",
+   "judge_reason": "The yearly figures add to 13,989 million, but the answer does not state the requested total.",
+   "money": false,
+   "candidates": [
+    6489000000.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": true,
+   "signal": null,
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "draft_source": "record",
+   "draft_answer": "The consolidated net revenue was $7,500 million in 2018 and $6,489 million in 2019. [sql:8d5e7a1a6d31]",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.5,
+   "draft_method": "number_ambiguous",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 1,
+     "cited": 1,
+     "uncited": 0
+    },
+    "final": {
+     "claims": 1,
+     "cited": 1
+    },
+    "statuses": {
+     "verified": 0,
+     "revised": 1,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 1,
+    "lead": "revised",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 2,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 2,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 1,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 1,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 1,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 1,
+   "ver_final_cited": 1,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 1,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 2,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 2,
+   "ver_work_recomputes": 1,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 1,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 6,
+   "steps": 10,
+   "tokens": 36093,
+   "cost_usd": 0.0,
+   "gpu_s": 77.82305600005202,
+   "latency_s": 77.879,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "tatqa_2962bec4.docx",
+    "tatqa_2962bec4.xlsx"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 1,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "dev_public-02",
+     "text": "The consolidated net revenue was $6,489 million and $7,500 million in 2018 and 2019, respectively. [sql:8d5e7a1a6d31]",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:8d5e7a1a6d31"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:8d5e7a1a6d31]\nSQL: SELECT \"2019\", \"2018\" FROM tatqa_2962bec4 WHERE col_1 = 'Consolidated net revenues'\n2019 | 2018\n6489 | 7500\nrow_count: 1\nlineage: tatqa_2962bec4=1",
+     "verdict": "not_supported",
+     "quote": "2019 | 2018\n6489 | 7500"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev_public-02",
+     "text": "The consolidated net revenue was $6,489 million and $7,500 million in 2018 and 2019, respectively. [sql:8d5e7a1a6d31]",
+     "status": "revised",
+     "verdict": "not_supported"
+    }
+   ],
+   "n_factual": 1,
+   "n_cited_factual": 1,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev_public-03",
+   "set": "dev_public",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "public_bird",
+   "gold_type": "number",
+   "unit": "",
+   "format": null,
+   "difficulty": "simple",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "5 britische Fahrer wurden nach 1980 geboren [sql:aadf6476cbbb] [sql:aec6592855bd].\n- There are 5 drivers. [sql:aec6592855bd]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    5.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": null,
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "5 britische Fahrer wurden nach 1980 geboren.  \n- 5 British drivers born after 1980【sql:aec6592855bd】",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 2,
+     "cited": 1,
+     "uncited": 1
+    },
+    "final": {
+     "claims": 2,
+     "cited": 2
+    },
+    "statuses": {
+     "verified": 1,
+     "revised": 1,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 1,
+    "text_changed": 1,
+    "lead": "verified",
+    "matched_on_recheck": 1,
+    "numbers": {
+     "match": 2,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 1,
+     "matched_on_recheck": 1
+    },
+    "work": {
+     "recomputes": 3,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 1,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 1,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 2,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 2,
+   "ver_final_cited": 2,
+   "ver_cited_by_verifier": 1,
+   "ver_text_changed": 1,
+   "ver_matched_on_recheck": 1,
+   "ver_numbers_match": 2,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 1,
+   "ver_work_recomputes": 3,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 1,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 1,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 11,
+   "steps": 16,
+   "tokens": 88260,
+   "cost_usd": 0.0,
+   "gpu_s": 33.77819808200002,
+   "latency_s": 25.571,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "formula_1.sqlite"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 1,
+    "revised": 1,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "dev_public-03",
+     "text": "5 britische Fahrer wurden nach 1980 geboren [sql:aadf6476cbbb] [sql:aec6592855bd].",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:aadf6476cbbb",
+      "sql:aec6592855bd"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:aadf6476cbbb]\nSQL: SELECT COUNT(*) FROM formula_1__drivers WHERE nationality='British' AND dob > '1980-12-31';\nCOUNT(*)\n5\nrow_count: 1\nlineage: formula_1__drivers=5\n\n[sql:aec6592855bd]\nSQL: SELECT COUNT(*) as cnt FROM formula_1__drivers WHERE nationality='British' AND dob > '1980-12-31';\ncnt\n5\nrow_count: 1\nlineage: formula_1__drivers=5",
+     "verdict": "supported",
+     "quote": "SELECT COUNT(*) FROM formula_1__drivers WHERE nationality='British' AND dob > '1980-12-31'; COUNT(*) = 5"
+    },
+    {
+     "qid": "dev_public-03",
+     "text": "There are 5 drivers. [sql:aec6592855bd]",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:aec6592855bd"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:aec6592855bd]\nSQL: SELECT COUNT(*) as cnt FROM formula_1__drivers WHERE nationality='British' AND dob > '1980-12-31';\ncnt\n5\nrow_count: 1\nlineage: formula_1__drivers=5",
+     "verdict": "not_supported",
+     "quote": "SELECT COUNT(*) as cnt FROM formula_1__drivers WHERE nationality='British' AND dob > '1980-12-31';\ncnt: 5"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev_public-03",
+     "text": "5 britische Fahrer wurden nach 1980 geboren [sql:aadf6476cbbb] [sql:aec6592855bd].",
+     "status": "verified",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev_public-03",
+     "text": "There are 5 drivers. [sql:aec6592855bd]",
+     "status": "revised",
+     "verdict": "not_supported"
+    }
+   ],
+   "n_factual": 2,
+   "n_cited_factual": 2,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev_public-04",
+   "set": "dev_public",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "public_chartqa",
+   "gold_type": "number",
+   "unit": "",
+   "format": null,
+   "difficulty": "human",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "Durchschnittliches Nettovermögen der ersten drei Schauspieler: 15 Millionen USD [calc:a9bbf61babf9][sql:8278ea06441f][sql:880325b72a90].\n- Emilia Clarke: 13 Mio.[sql:6f3d6f8a6aca]\nDurchschnitt: (16 + 16 + 13) / 3 = 15 Mio [calc:8db7a8febe3c] [sql:880325b72a90] [calc:a9bbf61babf9].",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    15.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": null,
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "Durchschnittliches Nettovermögen der ersten drei Schauspieler: 15 Millionen USD.  \n- Nikolaj Coster‑Waldau: 16 Mio.  \n- Peter Dinklage: 16 Mio.  \n- Emilia Clarke: 13 Mio.  \nDurchschnitt: (16 + 16 + 13) / 3 = 15 Mio. USD. [sql:880325b72a90] [calc:a9bbf61babf9]",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 6,
+     "cited": 1,
+     "uncited": 5
+    },
+    "final": {
+     "claims": 3,
+     "cited": 3
+    },
+    "statuses": {
+     "verified": 0,
+     "revised": 2,
+     "removed": 3,
+     "unchecked": 1,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 1,
+    "text_changed": 2,
+    "lead": "revised",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 1,
+     "mismatch": 2,
+     "unconfirmed": 6,
+     "unverifiable": 0,
+     "kept_from_round_0": 4,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 10,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 2,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 6,
+     "reviser_calls": 5,
+     "revisions_rejected": 1
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 6,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 3,
+   "ver_final_cited": 3,
+   "ver_cited_by_verifier": 1,
+   "ver_text_changed": 2,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 1,
+   "ver_numbers_mismatch": 2,
+   "ver_numbers_unconfirmed": 6,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 4,
+   "ver_work_recomputes": 10,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 2,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 6,
+   "ver_work_reviser_calls": 5,
+   "ver_work_revisions_rejected": 1,
+   "route": "simple",
+   "tool_calls": 53,
+   "steps": 69,
+   "tokens": 179700,
+   "cost_usd": 0.0,
+   "gpu_s": 135.07012887811288,
+   "latency_s": 77.469,
+   "file_recall": 1.0,
+   "routing_ok": true,
+   "retrieved_files": [
+    "multi_col_20933.png"
+   ],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 2,
+    "removed": 3,
+    "unchecked": 1,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "dev_public-04",
+     "text": "Durchschnittliches Nettovermögen der ersten drei Schauspieler: 15 Millionen USD [calc:a9bbf61babf9][sql:8278ea06441f][sql:880325b72a90].",
+     "status": "revised",
+     "evidence_ids": [
+      "calc:a9bbf61babf9",
+      "sql:8278ea06441f",
+      "sql:880325b72a90"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:a9bbf61babf9]\n(16+16+13)/3 = 15\n\n[sql:8278ea06441f]\nSQL: SELECT net_worth FROM multi_col_20933 LIMIT 3\nnet_worth\n16\n16\n13\nrow_count: 3\nlineage: multi_col_20933=3\n\n[sql:880325b72a90]\nSQL: SELECT actor, net_worth FROM multi_col_20933 ORDER BY rowid LIMIT 3\nactor | net_worth\nNikolaj Coster-Waldau | 16\nPeter Dinklage | 16\nEmilia Clarke | 13\nrow_count: 3\nlineage: multi_col_20933=3",
+     "verdict": "not_supported",
+     "quote": "actor | net_worth\nNikolaj Coster-Waldau | 16\nPeter Dinklage | 16\nEmilia Clarke | 13"
+    },
+    {
+     "qid": "dev_public-04",
+     "text": "Emilia Clarke: 13 Mio.[sql:6f3d6f8a6aca]",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:6f3d6f8a6aca"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:6f3d6f8a6aca]\nSQL: SELECT * FROM multi_col_20933\n_rid | actor | net_worth | earnings_per_episode\n1 | Nikolaj Coster-Waldau | 16 | 0.5\n2 | Peter Dinklage | 16 | 0.5\n3 | Emilia Clarke | 13 | 0.5\n4 | Kit Harington | 12 | 0.5\n5 | Lena Headley | 9 | 0.5\n6 | Maisie Williams | 6 | 0.15\n7 | Sophie Turner | 6 | 0.0\nrow_count: 7\nlineage: multi_col_20933=7",
+     "verdict": "not_supported",
+     "quote": "3 | Emilia Clarke | 13 | 0.5"
+    },
+    {
+     "qid": "dev_public-04",
+     "text": "Durchschnitt: (16 + 16 + 13) / 3 = 15 Mio [calc:8db7a8febe3c] [sql:880325b72a90] [calc:a9bbf61babf9].",
+     "status": "unchecked",
+     "evidence_ids": [
+      "calc:8db7a8febe3c",
+      "sql:880325b72a90",
+      "calc:a9bbf61babf9"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[calc:8db7a8febe3c]\n3 = 3\n\n[sql:880325b72a90]\nSQL: SELECT actor, net_worth FROM multi_col_20933 ORDER BY rowid LIMIT 3\nactor | net_worth\nNikolaj Coster-Waldau | 16\nPeter Dinklage | 16\nEmilia Clarke | 13\nrow_count: 3\nlineage: multi_col_20933=3\n\n[calc:a9bbf61babf9]\n(16+16+13)/3 = 15",
+     "verdict": "not_supported",
+     "quote": "actor | net_worth\nNikolaj Coster-Waldau | 16\nPeter Dinklage | 16\nEmilia Clarke | 13"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev_public-04",
+     "text": "Durchschnittliches Nettovermögen der ersten drei Schauspieler: 15 Millionen USD [calc:a9bbf61babf9][sql:8278ea06441f][sql:880325b72a90].",
+     "status": "revised",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "dev_public-04",
+     "text": "Emilia Clarke: 13 Mio.[sql:6f3d6f8a6aca]",
+     "status": "revised",
+     "verdict": "not_supported"
+    },
+    {
+     "qid": "dev_public-04",
+     "text": "Durchschnitt: (16 + 16 + 13) / 3 = 15 Mio [calc:8db7a8febe3c] [sql:880325b72a90] [calc:a9bbf61babf9].",
+     "status": "unchecked",
+     "verdict": "not_supported"
+    }
+   ],
+   "n_factual": 3,
+   "n_cited_factual": 3,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  }
+ ],
+ "unscored_qids": [],
+ "manifest": {
+  "label": "M_gptoss",
+  "commit": "f0e8b149d9c267f23279fa2412b238d8b17243e1",
+  "code_trees": {
+   "omnirag": "fd3d14238c7a",
+   "eval": "68f4c265692a",
+   "configs": "c34fe11c15f2"
+  },
+  "dirty_tree": false,
+  "config_fingerprint": "890532ea4e6a",
+  "components": {
+   "two_paths": true,
+   "agentic": true,
+   "planner": true,
+   "reflection": true,
+   "verification": true,
+   "subagents": true,
+   "parsergen": true,
+   "thorough": false,
+   "versions": true,
+   "memory": true,
+   "feedback_log": true
+  },
+  "profiles": [],
+  "profile": "default",
+  "mixed": false,
+  "mode": "local",
+  "models": {
+   "answer": "omni-answer",
+   "embed": "Qwen/Qwen3-Embedding-0.6B",
+   "fullread": "openai/gpt-6-luna",
+   "judge": "anthropic/claude-haiku-5.5",
+   "memory": "omni-answer",
+   "optimizer": "omni-answer",
+   "planner": "omni-answer",
+   "reflect": "omni-answer",
+   "router": "omni-answer",
+   "verifier_num": "omni-answer",
+   "verifier_text": "google/gemini-2.5-flash-lite",
+   "vision": "omni-answer"
+  },
+  "hardware": "MacBook Air M5 + RTX PRO 4500 vLLM (openai/gpt-oss-20b, MXFP4)",
+  "budget_cap_usd": 2.0,
+  "started_at": "2026-11-29T15:02:59+00:00",
+  "ended_at": "2026-11-29T15:21:28+00:00",
+  "status": "complete",
+  "stop_reason": null,
+  "spent_usd": 0.0,
+  "questions": 24,
+  "question_ids": [
+   "dev-01",
+   "dev-02",
+   "dev-03",
+   "dev-04",
+   "dev-05",
+   "dev-06",
+   "dev-07",
+   "dev-08",
+   "dev-09",
+   "dev-10",
+   "dev-11",
+   "dev-12",
+   "dev-13",
+   "dev-14",
+   "dev-15",
+   "dev-16",
+   "dev-17",
+   "dev-18",
+   "dev-19",
+   "dev-20",
+   "dev_public-01",
+   "dev_public-02",
+   "dev_public-03",
+   "dev_public-04"
+  ],
+  "systems_info": {
+   "omnirag/1": {
+    "ingest_fingerprint": "500e0e75",
+    "indexes": {
+     "dev": "~/final_project/data/index/dev@500e0e75",
+     "public_bird": "~/final_project/data/index/public_bird@500e0e75",
+     "public_chartqa": "~/final_project/data/index/public_chartqa@500e0e75",
+     "public_financebench": "~/final_project/data/index/public_financebench@500e0e75",
+     "public_tatqa": "~/final_project/data/index/public_tatqa@500e0e75"
+    },
+    "sources": {
+     "dev": {
+      "n": 120,
+      "ids_sha256": "7bae6ec336d059b2"
+     },
+     "public_bird": {
+      "n": 4,
+      "ids_sha256": "9f080b03d51c6c83"
+     },
+     "public_chartqa": {
+      "n": 10,
+      "ids_sha256": "a417737ab4c311f9"
+     },
+     "public_financebench": {
+      "n": 10,
+      "ids_sha256": "5147aaf32121d773"
+     },
+     "public_tatqa": {
+      "n": 20,
+      "ids_sha256": "0a37d25bd9d60baa"
+     }
+    },
+    "degraded": {
+     "dev": {},
+     "public_bird": {},
+     "public_chartqa": {},
+     "public_financebench": {
+      "boeing_2018_10k_pdf": {
+       "card": "card written without the model: ValueError: card reply cut at cards.max_tokens=2048"
+      },
+      "corning_2021_10k_pdf": {
+       "card": "card written without the model: ContextTooLong: endpoint 'local_answer': {\"error\":{\"message\":\"Input length (86672) exceeds model's maximum context length (65536).\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}}"
+      },
+      "generalmills_2020_10k_pdf": {
+       "card": "card written without the model: ContextTooLong: endpoint 'local_answer': {\"error\":{\"message\":\"Input length (74074) exceeds model's maximum context length (65536).\",\"type\":\"BadRequestError\",\"param\":null,\"code\":400}}"
+      }
+     },
+     "public_tatqa": {}
+    }
+   }
+  },
+  "prepared": {
+   "omnirag": {
+    "dev": {
+     "rep": 1,
+     "at": "2026-11-29T15:03:06+00:00"
+    },
+    "public_financebench": {
+     "rep": 1,
+     "at": "2026-11-29T15:03:30+00:00"
+    },
+    "public_tatqa": {
+     "rep": 1,
+     "at": "2026-11-29T15:03:30+00:00"
+    },
+    "public_bird": {
+     "rep": 1,
+     "at": "2026-11-29T15:03:30+00:00"
+    },
+    "public_chartqa": {
+     "rep": 1,
+     "at": "2026-11-29T15:03:30+00:00"
+    }
+   }
+  },
+  "index_drift": false,
+  "index_drift_reps": {},
+  "invocations": [
+   {
+    "sets": "dev,dev_public",
+    "systems": [
+     "omnirag"
+    ],
+    "profiles": [],
+    "profile": "default",
+    "repeats": 1,
+    "concurrency": 3,
+    "config_fingerprint": "890532ea4e6a",
+    "commit": "f0e8b149d9c267f23279fa2412b238d8b17243e1",
+    "code_trees": {
+     "omnirag": "fd3d14238c7a",
+     "eval": "68f4c265692a",
+     "configs": "c34fe11c15f2"
+    },
+    "dirty_tree": false,
+    "started_at": "2026-11-29T15:02:59+00:00",
+    "ended_at": "2026-11-29T15:21:28+00:00",
+    "status": "complete",
+    "stop_reason": null,
+    "question_files": {
+     "dev": "274a1386a1ba11a3dbcc279d3720af67074644a79a958c0ac3fb46ee37dc6193",
+     "dev_public": "6bcaceeae74be5f1c25b951a4079e9ee5b017b6738af020356fc3147b8d5912c"
+    },
+    "corpus_manifests": {
+     "dev": "e140ec4c528b15e1922d823bce940467e85a92bc704d9791b795868df34df6df",
+     "public_financebench": "4568be9fb67448698762bb92223e3c4cf7c4ecec7ae33007baaca238d4faa7cc",
+     "public_tatqa": "ef633a0d052506533267c448d12f445ab77b8f422309ce769ed050e64992760a",
+     "public_bird": "0162a878b74831eeed6e6257fceb4b784ab8189c1ac5bacbbe93b6afeecd6a9b",
+     "public_chartqa": "832dea88b5a31f2abccd523866748419f64febdb0b470fe000d980da1eb9330b"
+    },
+    "served_models": {
+     "local_embed": [
+      "Qwen/Qwen3-Embedding-0.6B"
+     ],
+     "local_answer": [
+      "omni-answer"
+     ]
+    },
+    "error_results": 0,
+    "deterministic_error_results": 0,
+    "done": 24,
+    "skipped": 0,
+    "errors": 0
+   }
+  ]
+ },
+ "context_uncaptured": {
+  "omnirag": {
+   "answers": 0,
+   "of": 24,
+   "factual_claims_not_grounded": 0
+  }
+ },
+ "gold_sha256": {
+  "allformat.jsonl": "d63cd40f54e51e67a737352a073f160a67c406b1b10a4f30d195f8919e6682a5",
+  "core_easy.jsonl": "1107cf24addf124bb01101243def67e9e0825da3a36df3b94597f3258cc4eef0",
+  "core_hard.jsonl": "033f80ad60f68a4b796716e12523cec976c9f063eabacc1eddf80a6033c5f831",
+  "core_public.jsonl": "4ef3331eacaf92d96e20aa7e878b8ed887917f639c4ca60b2ab8f9186a4a74d5",
+  "dev.jsonl": "a121832e2c27b6d1dfc2f783d7cd8f7ac5cb3b07ebaaf864dd523fbe2f51928e",
+  "dev_formats.jsonl": "866d478935a7e435f631933ccc22cb54ec00804cecfaaa867ab46ecc3012b8d0",
+  "dev_public.jsonl": "fc4cb26dbf16d283fba27928c280aebc3fbd8577811ae5f5e1b5dc9072289b26"
+ },
+ "judge": {
+  "calls": 110,
+  "cache_hits": 0,
+  "cost_usd": 0.13590624999999998,
+  "cached_cost_usd": 0.0,
+  "malformed": 1,
+  "llm_errors": 0
+ },
+ "settings": {
+  "strict_money_rel_tol": 0.001,
+  "money_units": [
+   "USD",
+   "USD k",
+   "USD million"
+  ],
+  "unit_scales": {
+   "USD k": 1000,
+   "USD million": 1000000,
+   "million": 1000000,
+   "thousand": 1000
+  },
+  "percent_units": [
+   "percent",
+   "%",
+   "accuracy",
+   "WER"
+  ],
+  "text_match_max_tokens": 12,
+  "short_scale_units": [
+   "USD",
+   "USD k",
+   "USD million",
+   "million",
+   "thousand",
+   ""
+  ],
+  "number_words": {
+   "max": 20,
+   "dozen": true
+  },
+  "explicit_units": [
+   "GPU-hours",
+   "GPU-hour",
+   "GPU-minutes",
+   "GPU-minute",
+   "hours",
+   "hour",
+   "hrs",
+   "hr",
+   "h",
+   "minutes",
+   "minute",
+   "min",
+   "seconds",
+   "second",
+   "sec",
+   "s",
+   "ms",
+   "days",
+   "day",
+   "weeks",
+   "week",
+   "months",
+   "month",
+   "years",
+   "year",
+   "USD",
+   "EUR",
+   "GBP",
+   "km",
+   "mi",
+   "miles",
+   "mile",
+   "m",
+   "GB",
+   "MB",
+   "TB",
+   "bpm",
+   "mV",
+   "x",
+   "kilometers",
+   "kilometres",
+   "meters",
+   "metres",
+   "dollars",
+   "dollar",
+   "secs",
+   "mins"
+  ],
+  "unit_dimensions": {
+   "time": [
+    "seconds",
+    "second",
+    "sec",
+    "secs",
+    "s",
+    "ms",
+    "minutes",
+    "minute",
+    "min",
+    "mins",
+    "hours",
+    "hour",
+    "hrs",
+    "hr",
+    "h",
+    "days",
+    "day",
+    "weeks",
+    "week",
+    "months",
+    "month",
+    "years",
+    "year"
+   ],
+   "compute": [
+    "GPU-hours",
+    "GPU-hour",
+    "GPU-minutes",
+    "GPU-minute"
+   ],
+   "distance": [
+    "km",
+    "kilometers",
+    "kilometres",
+    "mi",
+    "miles",
+    "mile",
+    "m",
+    "meters",
+    "metres"
+   ],
+   "money": [
+    "USD",
+    "EUR",
+    "GBP",
+    "dollars",
+    "dollar"
+   ],
+   "data": [
+    "GB",
+    "MB",
+    "TB"
+   ]
+  },
+  "absence_phrases": [
+   "does not exist",
+   "do not exist",
+   "doesn't exist",
+   "no such",
+   "not found in"
+  ],
+  "partial_counts_as_correct": false,
+  "judge": {
+   "temperature": 0,
+   "retries": 2,
+   "max_evidence_chars": 6000,
+   "max_context_chars": 24000,
+   "failure_warn_rate": 0.05,
+   "max_claims_per_question": 40
+  },
+  "verification": {
+   "read_draft_from_trace": true
+  },
+  "stats": {
+   "confidence": 0.95,
+   "bootstrap_resamples": 10000,
+   "bootstrap_seed": 20261128
+  },
+  "spotcheck": {
+   "size": 100,
+   "seed": 20261128,
+   "flagged_first": true
+  },
+  "tables": {
+   "core_sets": [
+    "core_easy",
+    "core_hard",
+    "core_public"
+   ],
+   "allformat_sets": [
+    "allformat"
+   ],
+   "allformat_dev_sets": [
+    "dev_formats"
+   ]
+  },
+  "format_text_readable": {
+   "eml": true,
+   "ipynb": true,
+   "gpx": true,
+   "health": true,
+   "ics": true,
+   "vcf": true,
+   "srt": true,
+   "bib": true,
+   "parquet": false,
+   "slack": false,
+   "pptx": false,
+   "epub": false
+  }
+ },
+ "tables": {
+  "table1_core": [],
+  "table2_allformat": [],
+  "table3_ablations": [],
+  "comparisons": [],
+  "verification": [
+   {
+    "system": "omnirag",
+    "group": "all",
+    "results": 24,
+    "n_draft": 22,
+    "accuracy_draft": 0.6818,
+    "draft_ci_lo": 0.5,
+    "draft_ci_hi": 0.8636,
+    "accuracy_final": 0.6818,
+    "final_ci_lo": 0.5,
+    "final_ci_hi": 0.8636,
+    "n_questions": 22,
+    "diff_final_minus_draft": 0.0,
+    "ci_lo": -0.1364,
+    "ci_hi": 0.1364,
+    "wrong_to_right": 1,
+    "right_to_wrong": 1,
+    "same": 20,
+    "mcnemar_p": 1.0,
+    "draft_needs_judge": 0
+   },
+   {
+    "system": "omnirag",
+    "group": "set:dev",
+    "results": 20,
+    "n_draft": 18,
+    "accuracy_draft": 0.6667,
+    "draft_ci_lo": 0.4444,
+    "draft_ci_hi": 0.8889,
+    "accuracy_final": 0.6667,
+    "final_ci_lo": 0.4444,
+    "final_ci_hi": 0.8889,
+    "n_questions": 18,
+    "diff_final_minus_draft": 0.0,
+    "ci_lo": -0.1667,
+    "ci_hi": 0.1667,
+    "wrong_to_right": 1,
+    "right_to_wrong": 1,
+    "same": 16,
+    "mcnemar_p": 1.0,
+    "draft_needs_judge": 0
+   },
+   {
+    "system": "omnirag",
+    "group": "set:dev_public",
+    "results": 4,
+    "n_draft": 4,
+    "accuracy_draft": 0.75,
+    "draft_ci_lo": 0.25,
+    "draft_ci_hi": 1.0,
+    "accuracy_final": 0.75,
+    "final_ci_lo": 0.25,
+    "final_ci_hi": 1.0,
+    "n_questions": 4,
+    "diff_final_minus_draft": 0.0,
+    "ci_lo": 0.0,
+    "ci_hi": 0.0,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0,
+    "same": 4,
+    "mcnemar_p": 1.0,
+    "draft_needs_judge": 0
+   }
+  ]
+ },
+ "judge_failures": [
+  {
+   "system": "omnirag",
+   "set": "dev",
+   "judge_items": 86,
+   "judge_unusable_answers": 0,
+   "judge_unusable_claims": 0,
+   "failure_rate": 0.0
+  },
+  {
+   "system": "omnirag",
+   "set": "dev_public",
+   "judge_items": 21,
+   "judge_unusable_answers": 0,
+   "judge_unusable_claims": 0,
+   "failure_rate": 0.0
+  }
+ ],
+ "warnings": [],
+ "notes": {
+  "accuracy": "Accuracy: mean over questions of the per-question mean over repeats; CI: percentile bootstrap over questions (resamples and seed in eval/scoring.yaml). n = questions; judge failures are excluded and counted (judge_unusable_*).",
+  "rates": "false_support_*, grounded_unsupported, citation_coverage: ratio of claim counts summed over repeats; CI: cluster bootstrap by question id (claims and repeats of a question are one cluster). Full-read is the reference: no citations, so these are N/A.",
+  "draft": "Draft vs final: the answer before verification and after it, scored by the same scorer, settings and judge, on the same questions and repeats (n_draft). wrong_to_right: verification fixed the answer; right_to_wrong: it broke it. McNemar: exact, on per-repeat pairs. n/a where no verification summary or draft was saved (older runs). The draft text is read from the question's trace.",
+  "paired": "Paired comparison: accuracy difference with a paired bootstrap over questions (per-question mean over repeats); McNemar exact test on per-repeat pairs (same qid and rep) pooled over questions (repeats of one question are not independent, so p is optimistic when repeats > 1)."
+ },
+ "scoring_notes": [],
+ "judge_used": true,
+ "ablation_judge": {}
+}

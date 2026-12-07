@@ -1,0 +1,166 @@
+{
+ "ragflow": {
+  "dataset_id": "0c99bd0b1ffe49f3b2e31c7f80961a40",
+  "chat_id": "9cb317a43433405890817c0bd9a3b7f6",
+  "mode": "naive",
+  "unsupported_mode": "record"
+ },
+ "unsupported_files": [
+  {
+   "file": "data/experiments.db",
+   "stage": "upload",
+   "reason": "500: data__experiments.db: This type of file has not been supported yet!"
+  }
+ ],
+ "converted_files": [],
+ "evidence_texts": {
+  "466b31e52aecef16": {
+   "ref": 0,
+   "doc": "policies__travel_policy_rev.pdf",
+   "document_id": "28103adb105a407baf46c38d335692a4",
+   "file": "policies/travel_policy_rev.pdf",
+   "text": "<table>\n<tr><th>Expense type</th><th>Limit (USD)</th><th>Notes</th></tr>\n<tr><td>Per diem (meals and incidentals)</td><td>60.00</td><td>per day</td></tr>\n<tr><td>Conference registration</td><td>1300.00</td><td>per event</td></tr>\n<tr><td>Airfare</td><td>-</td><td>economy class</td></tr>\n<tr><td>Hotel</td><td>-</td><td>standard business rate, receipts required</td></tr>\n<tr><td>Local transport</td><td>-</td><td>public transport or taxi</td></tr>\n</table>\n",
+   "cited": true,
+   "converted": false
+  },
+  "ed4f7572df8295ad": {
+   "ref": 1,
+   "doc": "policies__travel_policy.pdf",
+   "document_id": "6a4cb8c96cca41229d9619a36af1cc1d",
+   "file": "policies/travel_policy.pdf",
+   "text": "<table>\n<tr><th>Expense type</th><th>Limit (USD)</th><th>Notes</th></tr>\n<tr><td>Per diem (meals and incidentals)</td><td>75.00</td><td>per day</td></tr>\n<tr><td>Conference registration</td><td>1100.00</td><td>per event</td></tr>\n<tr><td>Airfare</td><td>-</td><td>economy class</td></tr>\n<tr><td>Hotel</td><td>-</td><td>standard business rate, receipts required</td></tr>\n<tr><td>Local transport</td><td>-</td><td>public transport or taxi</td></tr>\n</table>\n",
+   "cited": true,
+   "converted": false
+  },
+  "73f912e843d032d3": {
+   "ref": 2,
+   "doc": "finance__expenses_2026.csv",
+   "document_id": "88b92de903a3459990858bcb232fed04",
+   "file": "finance/expenses_2026.csv",
+   "text": "<table><caption>Data</caption>\n<tr><th>expense_id</th><th>person_id</th><th>date</th><th>category</th><th>amount</th><th>currency</th><th>description</th></tr>\n<tr><td>EXP-0041</td><td>P026</td><td>2026-02-11</td><td>hardware</td><td>334.52</td><td>USD</td><td>NVMe SSD (4 TB)</td></tr>\n<tr><td>EXP-0042</td><td>P001</td><td>2026-02-12</td><td>conference</td><td>692.37</td><td>USD</td><td>Registration - MLSys Practitioners Meetup 2026</td></tr>\n<tr><td>EXP-0043</td><td>P014</td><td>2026-02-12</td><td>conference</td><td>1216.37</td><td>USD</td><td>Registration - MLSys Practitioners Meetup 2026</td></tr>\n<tr><td>EXP-0044</td><td>P013</td><td>2026-02-12</td><td>hardware</td><td>117.82</td><td>GBP</td><td>Docking station</td></tr>\n<tr><td>EXP-0045</td><td>P001</td><td>2026-02-14</td><td>travel</td><td>646.20</td><td>USD</td><td>Airfare - Boston to Austin (round trip)</td></tr>\n<tr><td>EXP-0046</td><td>P008</td><td>2026-02-17</td><td>software</td><td>164.85</td><td>USD</td><td>IDE licence (annual)</td></tr>\n<tr><td>EXP-0047</td><td>P004</td><td>2026-02-18</td><td>conference</td><td>1372.40</td><td>USD</td><td>Registration - MLSys Practitioners Meetup 2026</td></tr>\n<tr><td>EXP-0048</td><td>P014</td><td>2026-02-19</td><td>hardware</td><td>379.21</td><td>GBP</td><td>NVMe SSD (4 TB)</td></tr>\n</table>\n",
+   "cited": true,
+   "converted": false
+  },
+  "9d014e146bfc8bb2": {
+   "ref": 3,
+   "doc": "policies__travel_policy_rev.pdf",
+   "document_id": "28103adb105a407baf46c38d335692a4",
+   "file": "policies/travel_policy_rev.pdf",
+   "text": "Which policy applies\nThe policy that applies to an expense is the one in force on the expense date (the date of the expense line), not the date of the event or of the registration: it is the edition with the latest effective date on or before the expense date.\nCaps are in USD. Amounts in EUR or GBP are converted to USD at the rate for the month of the expense date in finance/fx_monthly_2026.csv before they are compared with a cap.\ne\nEach per-diem line ('Per diem - <city>' in the expense file) covers one day and each registration lin\ny.\n('Registration - <event>') covers one event; a line above its cap exceeds the polic\nBooking and claims\nBook travel through the lab's travel desk as early as possible, and choose the most economical option\nthat fits the purpose of the trip.\nAirfare is booked in economy class. Hotels should be close to the venue and booked at a standard\nbusiness rate; receipts are required for every hotel stay.\nLocal transport is reimbursed for public transport and taxis between the hotel, the venue and the airport.\nClaims are filed in the expense system with the date of the expense, the amount in the currency paid\nand a short description; the finance team exports them to the expense file every month.",
+   "cited": false,
+   "converted": false
+  },
+  "ce06d8b3fda9434c": {
+   "ref": 4,
+   "doc": "policies__travel_policy.pdf",
+   "document_id": "6a4cb8c96cca41229d9619a36af1cc1d",
+   "file": "policies/travel_policy.pdf",
+   "text": "Which policy applies\nThe policy that applies to an expense is the one in force on the expense date (the date of the expense line), not the date of the event or of the registration: it is the edition with the latest effective date on or before the expense date.\nCaps are in USD. Amounts in EUR or GBP are converted to USD at the rate for the month of the expense date in finance/fx_monthly_2026.csv before they are compared with a cap.\ne\nEach per-diem line ('Per diem - <city>' in the expense file) covers one day and each registration lin\ny.\n('Registration - <event>') covers one event; a line above its cap exceeds the polic\nBooking and claims\nBook travel through the lab's travel desk as early as possible, and choose the most economical option that fits the purpose of the trip.\nAirfare is booked in economy class. Hotels should be close to the venue and booked at a standard\nbusiness rate; receipts are required for every hotel stay.\nLocal transport is reimbursed for public transport and taxis between the hotel, the venue and the airport.\nClaims are filed in the expense system with the date of the expense, the amount in the currency paid\nand a short description; the finance team exports them to the expense file every month.",
+   "cited": false,
+   "converted": false
+  },
+  "5b5fea5d16e77ec9": {
+   "ref": 5,
+   "doc": "finance__expenses_2026.csv",
+   "document_id": "88b92de903a3459990858bcb232fed04",
+   "file": "finance/expenses_2026.csv",
+   "text": "<table><caption>Data</caption>\n<tr><th>expense_id</th><th>person_id</th><th>date</th><th>category</th><th>amount</th><th>currency</th><th>description</th></tr>\n<tr><td>EXP-0281</td><td>P003</td><td>2026-07-28</td><td>software</td><td>536.92</td><td>USD</td><td>Experiment tracking seats (monthly)</td></tr>\n<tr><td>EXP-0282</td><td>P003</td><td>2026-07-30</td><td>software</td><td>961.55</td><td>EUR</td><td>Profiler licence (annual)</td></tr>\n<tr><td>EXP-0283</td><td>P002</td><td>2026-07-30</td><td>hardware</td><td>249.88</td><td>GBP</td><td>Docking station</td></tr>\n<tr><td>EXP-0284</td><td>P024</td><td>2026-08-02</td><td>travel</td><td>645.77</td><td>USD</td><td>Airfare - Boston to Dublin (round trip)</td></tr>\n<tr><td>EXP-0285</td><td>P016</td><td>2026-08-03</td><td>conference</td><td>984.54</td><td>EUR</td><td>Registration - Speech and Audio Week 2026</td></tr>\n<tr><td>EXP-0286</td><td>P019</td><td>2026-08-03</td><td>conference</td><td>1652.81</td><td>EUR</td><td>Registration - Speech and Audio Week 2026</td></tr>\n<tr><td>EXP-0287</td><td>P006</td><td>2026-08-06</td><td>software</td><td>676.61</td><td>USD</td><td>Profiler licence (annual)</td></tr>\n<tr><td>EXP-0288</td><td>P024</td><td>2026-08-07</td><td>conference</td><td>647.71</td><td>EUR</td><td>Registration - Speech and Audio Week 2026</td></tr>\n</table>\n",
+   "cited": false,
+   "converted": false
+  }
+ },
+ "retrieved": [
+  {
+   "chunk_id": "466b31e52aecef16",
+   "relpath": "policies/travel_policy_rev.pdf",
+   "score": 0.29118800644727355,
+   "cited": true
+  },
+  {
+   "chunk_id": "ed4f7572df8295ad",
+   "relpath": "policies/travel_policy.pdf",
+   "score": 0.29035032844727354,
+   "cited": true
+  },
+  {
+   "chunk_id": "73f912e843d032d3",
+   "relpath": "finance/expenses_2026.csv",
+   "score": 0.2795329323705102,
+   "cited": true
+  },
+  {
+   "chunk_id": "9d014e146bfc8bb2",
+   "relpath": "policies/travel_policy_rev.pdf",
+   "score": 0.2787315905665145,
+   "cited": false
+  },
+  {
+   "chunk_id": "ce06d8b3fda9434c",
+   "relpath": "policies/travel_policy.pdf",
+   "score": 0.2783911205665145,
+   "cited": false
+  },
+  {
+   "chunk_id": "5b5fea5d16e77ec9",
+   "relpath": "finance/expenses_2026.csv",
+   "score": 0.2775094023705102,
+   "cited": false
+  }
+ ],
+ "unresolved_markers": [],
+ "context_captured": true,
+ "usage_note": "tokens: the model usage RAGFlow recorded for the turn (all agent steps); gpu_s: the request's wall clock (retrieval included), an upper bound",
+ "raw_answer": "\n\nThe conference registrations that exceeded the registration cap are EXP-0043 and EXP-0047 [ID:2]. \n- **EXP-0043** (1216.37 USD) and **EXP-0047** (1372.40 USD) exceed the 1100.00 USD cap [ID:1].\n- **EXP-0047** (1372.40 USD) also exceeds the 1300.00 USD cap [ID:0] if the revised policy applies.\n- Note: Only February expenses are present in the dataset, and specific effective dates for the policy versions are not provided to definitively determine which cap was in force on the expense dates.",
+ "answer": "The conference registrations that exceeded the registration cap are EXP-0043 and EXP-0047. \n- **EXP-0043** (1216.37 USD) and **EXP-0047** (1372.40 USD) exceed the 1100.00 USD cap.\n- **EXP-0047** (1372.40 USD) also exceeds the 1300.00 USD cap if the revised policy applies.\n- Note: Only February expenses are present in the dataset, and specific effective dates for the policy versions are not provided to definitively determine which cap was in force on the expense dates.",
+ "claims": [
+  {
+   "text": "The conference registrations that exceeded the registration cap are EXP-0043 and EXP-0047.",
+   "evidence_ids": [
+    "73f912e843d032d3"
+   ],
+   "status": "unchecked"
+  },
+  {
+   "text": "**EXP-0043** (1216.37 USD) and **EXP-0047** (1372.40 USD) exceed the 1100.00 USD cap.",
+   "evidence_ids": [
+    "ed4f7572df8295ad"
+   ],
+   "status": "unchecked"
+  },
+  {
+   "text": "**EXP-0047** (1372.40 USD) also exceeds the 1300.00 USD cap if the revised policy applies.",
+   "evidence_ids": [
+    "466b31e52aecef16"
+   ],
+   "status": "unchecked"
+  },
+  {
+   "text": "Note: Only February expenses are present in the dataset, and specific effective dates for the policy versions are not provided to definitively determine which cap was in force on the expense dates.",
+   "evidence_ids": [],
+   "status": "unchecked"
+  }
+ ],
+ "abstained": false,
+ "abstain_reason": null,
+ "evidence_ids": [
+  "73f912e843d032d3",
+  "ed4f7572df8295ad",
+  "466b31e52aecef16"
+ ],
+ "usage": {
+  "prompt_tokens": 2431,
+  "completion_tokens": 139,
+  "cost_usd": 0.0,
+  "gpu_s": 33.345
+ },
+ "latency_s": 33.345,
+ "trace_path": "/Users/kxia/fp/wt/freeze1/runs/F_core_ragflow/ragflow/1/trace.jsonl",
+ "error": null,
+ "qid": "core_hard-02",
+ "set": "core_hard",
+ "corpus": "core_hard",
+ "question": "Which conference registrations paid from January through February cost more than the registration cap in force at the time? Give their expense ids.",
+ "system": "ragflow",
+ "rep": 1,
+ "label": "F_core_ragflow"
+}

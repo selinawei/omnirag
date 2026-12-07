@@ -1,0 +1,60 @@
+{"id": "core_large-01", "set": "core_large", "corpus": "core_large", "question": "How many completed runs, on any project, did the lead of the frame segmenter (started in September 2025) own in Q3 2026?"}
+{"id": "core_large-02", "set": "core_large", "corpus": "core_large", "question": "When did the cluster scheduler kick off?"}
+{"id": "core_large-03", "set": "core_large", "corpus": "core_large", "question": "By how much does the Vision team's August GPU spend in the chart exceed the figure in its Q3 report?"}
+{"id": "core_large-04", "set": "core_large", "corpus": "core_large", "question": "How many kWh did the contract summaries work use for its training runs in Q3?"}
+{"id": "core_large-05", "set": "core_large", "corpus": "core_large", "question": "How much did the Language team spend on software licences and subscriptions from April through August, in US dollars?"}
+{"id": "core_large-06", "set": "core_large", "corpus": "core_large", "question": "What was the GPU cost of the frame segmenter for its runs that completed successfully from April through October?"}
+{"id": "core_large-07", "set": "core_large", "corpus": "core_large", "question": "How much of its Q1 GPU budget does the customer-support LLM have left?"}
+{"id": "core_large-08", "set": "core_large", "corpus": "core_large", "question": "How many runs, on any project, owned by people on the team behind the video segmentation project completed in Q3?"}
+{"id": "core_large-09", "set": "core_large", "corpus": "core_large", "question": "How many conference registrations paid from May through August cost more than the registration cap in force at the time?"}
+{"id": "core_large-10", "set": "core_large", "corpus": "core_large", "question": "In Q3, how many recorded runs needed sign-off under the compute policy but went ahead without an approval id?"}
+{"id": "core_large-11", "set": "core_large", "corpus": "core_large", "question": "What was the GPU cost of the legal summarization project for its runs that completed successfully from March through October?"}
+{"id": "core_large-12", "set": "core_large", "corpus": "core_large", "question": "How many per-diem claims from March through June went over the cap that applied at the time?"}
+{"id": "core_large-13", "set": "core_large", "corpus": "core_large", "question": "How much did the Vision team spend on travel (flights, hotels, per diems and local transport) from May through August, in US dollars?"}
+{"id": "core_large-14", "set": "core_large", "corpus": "core_large", "question": "How much CO2 did the Language team's training runs emit in Q3?"}
+{"id": "core_large-15", "set": "core_large", "corpus": "core_large", "question": "How much of its Q2 GPU budget does the video segmentation project have left?"}
+{"id": "core_large-16", "set": "core_large", "corpus": "core_large", "question": "How much does Keiko Petrov earn per year?"}
+{"id": "core_large-17", "set": "core_large", "corpus": "core_large", "question": "What was the average GPU utilisation of the completed runs of the voice synthesis effort in August?"}
+{"id": "core_large-18", "set": "core_large", "corpus": "core_large", "question": "How much did the Language team spend on hardware from June through October, in US dollars?"}
+{"id": "core_large-19", "set": "core_large", "corpus": "core_large", "question": "What mAP did the checkpoint picked for the OCR project at the June model review reach on the benchmark it was picked on?"}
+{"id": "core_large-20", "set": "core_large", "corpus": "core_large", "question": "When did the text-to-speech project kick off?"}
+{"id": "core_large-21", "set": "core_large", "corpus": "core_large", "question": "What did an hour on an H100 GPU cost in the last month of 2025?"}
+{"id": "core_large-22", "set": "core_large", "corpus": "core_large", "question": "How much did the Language team spend on travel (flights, hotels, per diems and local transport) from May through October, in US dollars?"}
+{"id": "core_large-23", "set": "core_large", "corpus": "core_large", "question": "How many completed runs, on any project, did the lead of the video segmentation project (started in September 2025) own in Q1 2026?"}
+{"id": "core_large-24", "set": "core_large", "corpus": "core_large", "question": "How much of its Q3 GPU budget does the customer-support LLM have left?"}
+{"id": "core_large-25", "set": "core_large", "corpus": "core_large", "question": "What was the GPU cost of on-device keyword spotting for its runs that completed successfully from February through October?"}
+{"id": "core_large-26", "set": "core_large", "corpus": "core_large", "question": "How much did the Language team pay for data storage in Q3?"}
+{"id": "core_large-27", "set": "core_large", "corpus": "core_large", "question": "How much did the Platform team spend on hardware from April through September, in US dollars?"}
+{"id": "core_large-28", "set": "core_large", "corpus": "core_large", "question": "How many runs, on any project, owned by people on the team behind the benchmark runner completed in Q2?"}
+{"id": "core_large-29", "set": "core_large", "corpus": "core_large", "question": "By how much does the Speech team's May GPU spend in the chart exceed the figure in its Q2 report?"}
+{"id": "core_large-30", "set": "core_large", "corpus": "core_large", "question": "How many completed runs, on any project, did the lead of the project codenamed PLOVER (started in September 2025) own in Q2 2026?"}
+{"id": "core_large-31", "set": "core_large", "corpus": "core_large", "question": "How many runs, on any project, owned by people on the team behind the job scheduler completed in Q1?"}
+{"id": "core_large-32", "set": "core_large", "corpus": "core_large", "question": "How many people is the Language team approved to have next year?"}
+{"id": "core_large-33", "set": "core_large", "corpus": "core_large", "question": "How many runs, on any project, owned by people on the team behind the job scheduler completed in Q3?"}
+{"id": "core_large-34", "set": "core_large", "corpus": "core_large", "question": "What GBP-to-dollar rate applied to expenses in the month after the last recorded run?"}
+{"id": "core_large-35", "set": "core_large", "corpus": "core_large", "question": "What did an hour on an H100 GPU cost in the month before the first recorded run?"}
+{"id": "core_large-36", "set": "core_large", "corpus": "core_large", "question": "How many runs, on any project, owned by people on the team behind the code review assistant completed in Q1?"}
+{"id": "core_large-37", "set": "core_large", "corpus": "core_large", "question": "What GBP-to-dollar rate applied to expenses in the last month of 2025?"}
+{"id": "core_large-38", "set": "core_large", "corpus": "core_large", "question": "By how much does the Language team's September GPU spend in the chart exceed the figure in its Q3 report?"}
+{"id": "core_large-39", "set": "core_large", "corpus": "core_large", "question": "In Q2, how many recorded runs needed sign-off under the compute policy but went ahead without an approval id?"}
+{"id": "core_large-40", "set": "core_large", "corpus": "core_large", "question": "Which recorded runs needed sign-off under the compute policy but have no approval id? Give their run ids."}
+{"id": "core_large-41", "set": "core_large", "corpus": "core_large", "question": "What was the GPU cost of the evaluation harness for its runs that completed successfully from March through September?"}
+{"id": "core_large-42", "set": "core_large", "corpus": "core_large", "question": "How many completed runs, on any project, did the lead of the project codenamed HERON (started in April 2025) own in Q3 2026?"}
+{"id": "core_large-43", "set": "core_large", "corpus": "core_large", "question": "How many completed runs, on any project, did the lead of the project codenamed MOTH (started in February 2025) own in Q1 2026?"}
+{"id": "core_large-44", "set": "core_large", "corpus": "core_large", "question": "By how much does the Platform team's August GPU spend in the chart exceed the figure in its Q3 report?"}
+{"id": "core_large-45", "set": "core_large", "corpus": "core_large", "question": "What latency (ms) did the checkpoint picked for the cluster scheduler at the June model review reach on the benchmark it was picked on?"}
+{"id": "core_large-46", "set": "core_large", "corpus": "core_large", "question": "By how much does the Platform team's April GPU spend in the chart exceed the figure in its Q2 report?"}
+{"id": "core_large-47", "set": "core_large", "corpus": "core_large", "question": "How much did the Kite Data Pipeline project spend on GPUs in Q2?"}
+{"id": "core_large-48", "set": "core_large", "corpus": "core_large", "question": "What was the GPU cost of the cluster scheduler for its runs that completed successfully from February through September?"}
+{"id": "core_large-49", "set": "core_large", "corpus": "core_large", "question": "What did the Vision team spend on GPUs in the month after the last recorded run?"}
+{"id": "core_large-50", "set": "core_large", "corpus": "core_large", "question": "How many people is the Vision team approved to have next year?"}
+{"id": "core_large-51", "set": "core_large", "corpus": "core_large", "question": "What GPU budget does the contract summaries work have for the quarter after the last quarter with any recorded runs?"}
+{"id": "core_large-52", "set": "core_large", "corpus": "core_large", "question": "Since July, how many recorded runs needed sign-off under the compute policy but went ahead without an approval id?"}
+{"id": "core_large-53", "set": "core_large", "corpus": "core_large", "question": "How many per-diem claims from May through July went over the cap that applied at the time?"}
+{"id": "core_large-54", "set": "core_large", "corpus": "core_large", "question": "What accuracy did the checkpoint picked for the factory inspection model at the September model review reach on the benchmark it was picked on?"}
+{"id": "core_large-55", "set": "core_large", "corpus": "core_large", "question": "How many recorded runs were big enough to need sign-off under the compute policy but have no approval id?"}
+{"id": "core_large-56", "set": "core_large", "corpus": "core_large", "question": "How much of its Q3 GPU budget does the wake-word project have left?"}
+{"id": "core_large-57", "set": "core_large", "corpus": "core_large", "question": "How many per-diem claims from July through September went over the cap that applied at the time?"}
+{"id": "core_large-58", "set": "core_large", "corpus": "core_large", "question": "What latency (ms) did the checkpoint picked for the cluster scheduler at the September model review reach on the benchmark it was picked on?"}
+{"id": "core_large-59", "set": "core_large", "corpus": "core_large", "question": "Which per-diem claims from April through May went over the cap that applied at the time? Give their expense ids."}
+{"id": "core_large-60", "set": "core_large", "corpus": "core_large", "question": "How much of its Q2 GPU budget does the voice synthesis effort have left?"}

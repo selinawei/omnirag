@@ -1,0 +1,30 @@
+{"id": "core_hard-01", "set": "core_hard", "corpus": "core_hard", "question": "What accuracy did the checkpoint picked for the OCR project at the June model review reach on the benchmark it was picked on?"}
+{"id": "core_hard-02", "set": "core_hard", "corpus": "core_hard", "question": "Which conference registrations paid from January through February cost more than the registration cap in force at the time? Give their expense ids."}
+{"id": "core_hard-03", "set": "core_hard", "corpus": "core_hard", "question": "Which per-diem claims in August went over the cap that applied at the time? Give their expense ids."}
+{"id": "core_hard-04", "set": "core_hard", "corpus": "core_hard", "question": "What was the GPU cost of the defect detector for its runs that completed successfully from May through September?"}
+{"id": "core_hard-05", "set": "core_hard", "corpus": "core_hard", "question": "How much did the Language team spend on hardware from March through April, in US dollars?"}
+{"id": "core_hard-06", "set": "core_hard", "corpus": "core_hard", "question": "What did the Vision team spend on GPUs over the two months after the last recorded run?"}
+{"id": "core_hard-07", "set": "core_hard", "corpus": "core_hard", "question": "How much did the Swift Prompt Library project spend on GPUs in Q2?"}
+{"id": "core_hard-08", "set": "core_hard", "corpus": "core_hard", "question": "When did the PR bot kick off?"}
+{"id": "core_hard-09", "set": "core_hard", "corpus": "core_hard", "question": "How many people is the Platform team approved to have next year?"}
+{"id": "core_hard-10", "set": "core_hard", "corpus": "core_hard", "question": "How many runs, on any project, owned by people on the team behind the factory inspection model completed in Q2?"}
+{"id": "core_hard-11", "set": "core_hard", "corpus": "core_hard", "question": "How much of its Q3 GPU budget does the benchmark runner have left?"}
+{"id": "core_hard-12", "set": "core_hard", "corpus": "core_hard", "question": "What was the average GPU utilisation of the completed runs of the OCR project in August?"}
+{"id": "core_hard-13", "set": "core_hard", "corpus": "core_hard", "question": "By how much does the Vision team's September GPU spend in the chart exceed the figure in its Q3 report?"}
+{"id": "core_hard-14", "set": "core_hard", "corpus": "core_hard", "question": "How many runs, on any project, owned by people on the team behind the customer-support LLM failed in Q1?"}
+{"id": "core_hard-15", "set": "core_hard", "corpus": "core_hard", "question": "How many runs, on any project, owned by people on the team behind real-time ASR were cancelled in Q3?"}
+{"id": "core_hard-16", "set": "core_hard", "corpus": "core_hard", "question": "Which recorded runs needed sign-off under the compute policy but have no approval id? Give their run ids."}
+{"id": "core_hard-17", "set": "core_hard", "corpus": "core_hard", "question": "How many conference registrations paid from May through June cost more than the registration cap in force at the time?"}
+{"id": "core_hard-18", "set": "core_hard", "corpus": "core_hard", "question": "How many completed runs, on any project, did the lead of the project codenamed HERON (started in July 2025) own in Q1 2026?"}
+{"id": "core_hard-19", "set": "core_hard", "corpus": "core_hard", "question": "By how much does the Speech team's May GPU spend in the chart exceed the figure in its Q2 report?"}
+{"id": "core_hard-20", "set": "core_hard", "corpus": "core_hard", "question": "What EUR-to-dollar rate applied to expenses in the month after the last recorded run?"}
+{"id": "core_hard-21", "set": "core_hard", "corpus": "core_hard", "question": "In Q2, how many recorded runs needed sign-off under the compute policy but went ahead without an approval id?"}
+{"id": "core_hard-22", "set": "core_hard", "corpus": "core_hard", "question": "What GPU budget does the evaluation harness have for the quarter after the last quarter with any recorded runs?"}
+{"id": "core_hard-23", "set": "core_hard", "corpus": "core_hard", "question": "How much of its Q1 GPU budget does the PR bot have left?"}
+{"id": "core_hard-24", "set": "core_hard", "corpus": "core_hard", "question": "How much did the Platform team spend on software licences and subscriptions from July through September, in US dollars?"}
+{"id": "core_hard-25", "set": "core_hard", "corpus": "core_hard", "question": "How much did the Vision team spend on travel (flights, hotels, per diems and local transport) from January through March, in US dollars?"}
+{"id": "core_hard-26", "set": "core_hard", "corpus": "core_hard", "question": "How much of its Q2 GPU budget does the shared embeddings cache have left?"}
+{"id": "core_hard-27", "set": "core_hard", "corpus": "core_hard", "question": "How much CO2 did the Platform team's training runs emit in Q3?"}
+{"id": "core_hard-28", "set": "core_hard", "corpus": "core_hard", "question": "How many completed runs, on any project, did the lead of the defect detector (started in February 2025) own in Q2 2026?"}
+{"id": "core_hard-29", "set": "core_hard", "corpus": "core_hard", "question": "What accuracy did the checkpoint picked for the PR bot at the September model review reach on the benchmark it was picked on?"}
+{"id": "core_hard-30", "set": "core_hard", "corpus": "core_hard", "question": "What was the GPU cost of the customer-support LLM for its runs that completed successfully from July through September?"}

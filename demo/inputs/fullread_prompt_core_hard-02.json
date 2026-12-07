@@ -1,0 +1,666 @@
+{
+ "total_chars": 760647,
+ "instructions_chars": 1244,
+ "files": [
+  {
+   "file": "charts/LNG-EGRET_eval_curve.png",
+   "start": 1244,
+   "chars": 122
+  },
+  {
+   "file": "charts/LNG-PLOVER_eval_curve.png",
+   "start": 1366,
+   "chars": 123
+  },
+  {
+   "file": "charts/PLT-OSPREY_eval_curve.png",
+   "start": 1489,
+   "chars": 123
+  },
+  {
+   "file": "charts/SPC-ORCA_eval_curve.png",
+   "start": 1612,
+   "chars": 121
+  },
+  {
+   "file": "charts/SPC-TERN_eval_curve.png",
+   "start": 1733,
+   "chars": 121
+  },
+  {
+   "file": "charts/monthly_gpu_spend_by_team.png",
+   "start": 1854,
+   "chars": 127
+  },
+  {
+   "file": "data/experiments.db",
+   "start": 1981,
+   "chars": 223877
+  },
+  {
+   "file": "finance/budgets_2026.xlsx",
+   "start": 225858,
+   "chars": 633
+  },
+  {
+   "file": "finance/expenses_2026.csv",
+   "start": 226491,
+   "chars": 28143
+  },
+  {
+   "file": "finance/fx_monthly_2026.csv",
+   "start": 254634,
+   "chars": 450
+  },
+  {
+   "file": "finance/gpu_rate_card_2026.xlsx",
+   "start": 255084,
+   "chars": 356
+  },
+  {
+   "file": "hr/directory.csv",
+   "start": 255440,
+   "chars": 1722
+  },
+  {
+   "file": "meetings/2026-02-12_infra_sync.docx",
+   "start": 257162,
+   "chars": 4429
+  },
+  {
+   "file": "meetings/2026-03-26_lab_all_hands.docx",
+   "start": 261591,
+   "chars": 4350
+  },
+  {
+   "file": "meetings/2026-05-14_data_governance.docx",
+   "start": 265941,
+   "chars": 4496
+  },
+  {
+   "file": "meetings/2026-06-18_model_review.docx",
+   "start": 270437,
+   "chars": 3161
+  },
+  {
+   "file": "meetings/2026-07-09_security_review.docx",
+   "start": 273598,
+   "chars": 4453
+  },
+  {
+   "file": "meetings/2026-08-27_lab_all_hands.docx",
+   "start": 278051,
+   "chars": 4124
+  },
+  {
+   "file": "meetings/2026-09-18_model_review.docx",
+   "start": 282175,
+   "chars": 3087
+  },
+  {
+   "file": "meetings/2026-10-15_infra_sync.docx",
+   "start": 285262,
+   "chars": 3906
+  },
+  {
+   "file": "notes/weekly/2026-W02_platform.md",
+   "start": 289168,
+   "chars": 4985
+  },
+  {
+   "file": "notes/weekly/2026-W02_speech.md",
+   "start": 294153,
+   "chars": 5578
+  },
+  {
+   "file": "notes/weekly/2026-W03_language.md",
+   "start": 299731,
+   "chars": 5445
+  },
+  {
+   "file": "notes/weekly/2026-W03_platform.md",
+   "start": 305176,
+   "chars": 4801
+  },
+  {
+   "file": "notes/weekly/2026-W04_platform.md",
+   "start": 309977,
+   "chars": 4679
+  },
+  {
+   "file": "notes/weekly/2026-W04_speech.md",
+   "start": 314656,
+   "chars": 5026
+  },
+  {
+   "file": "notes/weekly/2026-W05_language.md",
+   "start": 319682,
+   "chars": 5002
+  },
+  {
+   "file": "notes/weekly/2026-W05_platform.md",
+   "start": 324684,
+   "chars": 4764
+  },
+  {
+   "file": "notes/weekly/2026-W05_speech.md",
+   "start": 329448,
+   "chars": 5565
+  },
+  {
+   "file": "notes/weekly/2026-W06_platform.md",
+   "start": 335013,
+   "chars": 5133
+  },
+  {
+   "file": "notes/weekly/2026-W07_language.md",
+   "start": 340146,
+   "chars": 4891
+  },
+  {
+   "file": "notes/weekly/2026-W07_vision.md",
+   "start": 345037,
+   "chars": 5546
+  },
+  {
+   "file": "notes/weekly/2026-W08_vision.md",
+   "start": 350583,
+   "chars": 5369
+  },
+  {
+   "file": "notes/weekly/2026-W09_speech.md",
+   "start": 355952,
+   "chars": 5052
+  },
+  {
+   "file": "notes/weekly/2026-W09_vision.md",
+   "start": 361004,
+   "chars": 5740
+  },
+  {
+   "file": "notes/weekly/2026-W11_language.md",
+   "start": 366744,
+   "chars": 5254
+  },
+  {
+   "file": "notes/weekly/2026-W11_platform.md",
+   "start": 371998,
+   "chars": 4344
+  },
+  {
+   "file": "notes/weekly/2026-W12_language.md",
+   "start": 376342,
+   "chars": 5235
+  },
+  {
+   "file": "notes/weekly/2026-W12_speech.md",
+   "start": 381577,
+   "chars": 5398
+  },
+  {
+   "file": "notes/weekly/2026-W12_vision.md",
+   "start": 386975,
+   "chars": 5532
+  },
+  {
+   "file": "notes/weekly/2026-W13_language.md",
+   "start": 392507,
+   "chars": 5443
+  },
+  {
+   "file": "notes/weekly/2026-W13_platform.md",
+   "start": 397950,
+   "chars": 5065
+  },
+  {
+   "file": "notes/weekly/2026-W14_language.md",
+   "start": 403015,
+   "chars": 5458
+  },
+  {
+   "file": "notes/weekly/2026-W14_speech.md",
+   "start": 408473,
+   "chars": 5272
+  },
+  {
+   "file": "notes/weekly/2026-W15_vision.md",
+   "start": 413745,
+   "chars": 5430
+  },
+  {
+   "file": "notes/weekly/2026-W16_platform.md",
+   "start": 419175,
+   "chars": 5116
+  },
+  {
+   "file": "notes/weekly/2026-W17_vision.md",
+   "start": 424291,
+   "chars": 5281
+  },
+  {
+   "file": "notes/weekly/2026-W18_language.md",
+   "start": 429572,
+   "chars": 5134
+  },
+  {
+   "file": "notes/weekly/2026-W18_vision.md",
+   "start": 434706,
+   "chars": 5239
+  },
+  {
+   "file": "notes/weekly/2026-W19_language.md",
+   "start": 439945,
+   "chars": 4955
+  },
+  {
+   "file": "notes/weekly/2026-W19_speech.md",
+   "start": 444900,
+   "chars": 5024
+  },
+  {
+   "file": "notes/weekly/2026-W20_platform.md",
+   "start": 449924,
+   "chars": 4908
+  },
+  {
+   "file": "notes/weekly/2026-W21_language.md",
+   "start": 454832,
+   "chars": 4986
+  },
+  {
+   "file": "notes/weekly/2026-W21_speech.md",
+   "start": 459818,
+   "chars": 5409
+  },
+  {
+   "file": "notes/weekly/2026-W23_platform.md",
+   "start": 465227,
+   "chars": 5414
+  },
+  {
+   "file": "notes/weekly/2026-W24_speech.md",
+   "start": 470641,
+   "chars": 6131
+  },
+  {
+   "file": "notes/weekly/2026-W24_vision.md",
+   "start": 476772,
+   "chars": 5966
+  },
+  {
+   "file": "notes/weekly/2026-W25_platform.md",
+   "start": 482738,
+   "chars": 5210
+  },
+  {
+   "file": "notes/weekly/2026-W25_vision.md",
+   "start": 487948,
+   "chars": 5380
+  },
+  {
+   "file": "notes/weekly/2026-W26_platform.md",
+   "start": 493328,
+   "chars": 5149
+  },
+  {
+   "file": "notes/weekly/2026-W28_language.md",
+   "start": 498477,
+   "chars": 4552
+  },
+  {
+   "file": "notes/weekly/2026-W28_platform.md",
+   "start": 503029,
+   "chars": 5455
+  },
+  {
+   "file": "notes/weekly/2026-W28_speech.md",
+   "start": 508484,
+   "chars": 5483
+  },
+  {
+   "file": "notes/weekly/2026-W29_language.md",
+   "start": 513967,
+   "chars": 5016
+  },
+  {
+   "file": "notes/weekly/2026-W30_platform.md",
+   "start": 518983,
+   "chars": 5046
+  },
+  {
+   "file": "notes/weekly/2026-W30_speech.md",
+   "start": 524029,
+   "chars": 5373
+  },
+  {
+   "file": "notes/weekly/2026-W30_vision.md",
+   "start": 529402,
+   "chars": 5115
+  },
+  {
+   "file": "notes/weekly/2026-W31_speech.md",
+   "start": 534517,
+   "chars": 5266
+  },
+  {
+   "file": "notes/weekly/2026-W32_language.md",
+   "start": 539783,
+   "chars": 5456
+  },
+  {
+   "file": "notes/weekly/2026-W32_vision.md",
+   "start": 545239,
+   "chars": 5048
+  },
+  {
+   "file": "notes/weekly/2026-W33_platform.md",
+   "start": 550287,
+   "chars": 4886
+  },
+  {
+   "file": "notes/weekly/2026-W33_speech.md",
+   "start": 555173,
+   "chars": 5724
+  },
+  {
+   "file": "notes/weekly/2026-W33_vision.md",
+   "start": 560897,
+   "chars": 4826
+  },
+  {
+   "file": "notes/weekly/2026-W34_platform.md",
+   "start": 565723,
+   "chars": 5525
+  },
+  {
+   "file": "notes/weekly/2026-W34_speech.md",
+   "start": 571248,
+   "chars": 5389
+  },
+  {
+   "file": "notes/weekly/2026-W34_vision.md",
+   "start": 576637,
+   "chars": 5609
+  },
+  {
+   "file": "notes/weekly/2026-W35_vision.md",
+   "start": 582246,
+   "chars": 5177
+  },
+  {
+   "file": "notes/weekly/2026-W36_language.md",
+   "start": 587423,
+   "chars": 4563
+  },
+  {
+   "file": "notes/weekly/2026-W36_platform.md",
+   "start": 591986,
+   "chars": 4868
+  },
+  {
+   "file": "notes/weekly/2026-W36_speech.md",
+   "start": 596854,
+   "chars": 5502
+  },
+  {
+   "file": "notes/weekly/2026-W37_language.md",
+   "start": 602356,
+   "chars": 5271
+  },
+  {
+   "file": "notes/weekly/2026-W37_vision.md",
+   "start": 607627,
+   "chars": 5097
+  },
+  {
+   "file": "notes/weekly/2026-W38_language.md",
+   "start": 612724,
+   "chars": 5656
+  },
+  {
+   "file": "notes/weekly/2026-W39_platform.md",
+   "start": 618380,
+   "chars": 4737
+  },
+  {
+   "file": "notes/weekly/2026-W39_vision.md",
+   "start": 623117,
+   "chars": 5972
+  },
+  {
+   "file": "notes/weekly/2026-W40_language.md",
+   "start": 629089,
+   "chars": 5189
+  },
+  {
+   "file": "notes/weekly/2026-W40_speech.md",
+   "start": 634278,
+   "chars": 5562
+  },
+  {
+   "file": "notes/weekly/2026-W41_speech.md",
+   "start": 639840,
+   "chars": 5195
+  },
+  {
+   "file": "notes/weekly/2026-W42_language.md",
+   "start": 645035,
+   "chars": 4938
+  },
+  {
+   "file": "notes/weekly/2026-W42_speech.md",
+   "start": 649973,
+   "chars": 5434
+  },
+  {
+   "file": "notes/weekly/2026-W42_vision.md",
+   "start": 655407,
+   "chars": 5115
+  },
+  {
+   "file": "notes/weekly/2026-W44_vision.md",
+   "start": 660522,
+   "chars": 5216
+  },
+  {
+   "file": "policies/compute_usage_policy.pdf",
+   "start": 665738,
+   "chars": 7933
+  },
+  {
+   "file": "policies/data_retention_policy.pdf",
+   "start": 673671,
+   "chars": 5281
+  },
+  {
+   "file": "policies/gpu_pricing_memo_2026-07.pdf",
+   "start": 678952,
+   "chars": 1207
+  },
+  {
+   "file": "policies/travel_policy.pdf",
+   "start": 680159,
+   "chars": 1964
+  },
+  {
+   "file": "policies/travel_policy_rev.pdf",
+   "start": 682123,
+   "chars": 1968
+  },
+  {
+   "file": "reports/2026-Q2_language_report.docx",
+   "start": 684091,
+   "chars": 2687
+  },
+  {
+   "file": "reports/2026-Q2_platform_report.docx",
+   "start": 686778,
+   "chars": 2645
+  },
+  {
+   "file": "reports/2026-Q2_speech_report.docx",
+   "start": 689423,
+   "chars": 2914
+  },
+  {
+   "file": "reports/2026-Q2_vision_report.docx",
+   "start": 692337,
+   "chars": 2746
+  },
+  {
+   "file": "reports/2026-Q3_language_report.docx",
+   "start": 695083,
+   "chars": 3092
+  },
+  {
+   "file": "reports/2026-Q3_platform_report.docx",
+   "start": 698175,
+   "chars": 2748
+  },
+  {
+   "file": "reports/2026-Q3_speech_report.docx",
+   "start": 700923,
+   "chars": 2873
+  },
+  {
+   "file": "reports/2026-Q3_vision_report.docx",
+   "start": 703796,
+   "chars": 2653
+  },
+  {
+   "file": "runbooks/checkpoint_management.md",
+   "start": 706449,
+   "chars": 4254
+  },
+  {
+   "file": "runbooks/cluster_maintenance.md",
+   "start": 710703,
+   "chars": 4130
+  },
+  {
+   "file": "runbooks/dataset_access.md",
+   "start": 714833,
+   "chars": 4491
+  },
+  {
+   "file": "runbooks/experiment_database.md",
+   "start": 719324,
+   "chars": 5571
+  },
+  {
+   "file": "runbooks/gpu_job_submission.md",
+   "start": 724895,
+   "chars": 4171
+  },
+  {
+   "file": "runbooks/incident_response.md",
+   "start": 729066,
+   "chars": 4408
+  },
+  {
+   "file": "runbooks/model_release_checklist.md",
+   "start": 733474,
+   "chars": 4322
+  },
+  {
+   "file": "runbooks/oncall_handbook.md",
+   "start": 737796,
+   "chars": 4475
+  },
+  {
+   "file": "screens/okr_dashboard_q3.jpg",
+   "start": 742271,
+   "chars": 119
+  },
+  {
+   "file": "wiki/onboarding_guide.docx",
+   "start": 742390,
+   "chars": 3965
+  },
+  {
+   "file": "wiki/project_index.md",
+   "start": 746355,
+   "chars": 1600
+  },
+  {
+   "file": "wiki/teams/language.md",
+   "start": 747955,
+   "chars": 3061
+  },
+  {
+   "file": "wiki/teams/platform.md",
+   "start": 751016,
+   "chars": 3098
+  },
+  {
+   "file": "wiki/teams/speech.md",
+   "start": 754114,
+   "chars": 3439
+  },
+  {
+   "file": "wiki/teams/vision.md",
+   "start": 757553,
+   "chars": 3094
+  }
+ ],
+ "images": [
+  "charts/LNG-EGRET_eval_curve.png",
+  "charts/LNG-PLOVER_eval_curve.png",
+  "charts/PLT-OSPREY_eval_curve.png",
+  "charts/SPC-ORCA_eval_curve.png",
+  "charts/SPC-TERN_eval_curve.png",
+  "charts/monthly_gpu_spend_by_team.png",
+  "screens/okr_dashboard_q3.jpg"
+ ],
+ "keys": [
+  {
+   "key": "EXP-0038",
+   "offset": 229224,
+   "pct": 30.1,
+   "file": "finance/expenses_2026.csv",
+   "line": "EXP-0038,P018,2026-02-10,conference,857.11,USD,Registration - MLSys Practitioners Meetup 2026"
+  },
+  {
+   "key": "EXP-0042",
+   "offset": 229517,
+   "pct": 30.2,
+   "file": "finance/expenses_2026.csv",
+   "line": "EXP-0042,P001,2026-02-12,conference,692.37,USD,Registration - MLSys Practitioners Meetup 2026"
+  },
+  {
+   "key": "EXP-0043",
+   "offset": 229611,
+   "pct": 30.2,
+   "file": "finance/expenses_2026.csv",
+   "line": "EXP-0043,P014,2026-02-12,conference,1216.37,USD,Registration - MLSys Practitioners Meetup 2026"
+  },
+  {
+   "key": "EXP-0047 (missed)",
+   "offset": 229916,
+   "pct": 30.2,
+   "file": "finance/expenses_2026.csv",
+   "line": "EXP-0047,P004,2026-02-18,conference,1372.40,USD,Registration - MLSys Practitioners Meetup 2026"
+  },
+  {
+   "key": "EXP-0057",
+   "offset": 230686,
+   "pct": 30.3,
+   "file": "finance/expenses_2026.csv",
+   "line": "EXP-0057,P019,2026-02-24,conference,1037.25,EUR,Registration - EuroSpeech Forum 2026"
+  },
+  {
+   "key": "Feb EUR rate",
+   "offset": 254741,
+   "pct": 33.5,
+   "file": "finance/fx_monthly_2026.csv",
+   "line": "2026-02,EUR,1.1163"
+  },
+  {
+   "key": "registration cap",
+   "offset": 680541,
+   "pct": 89.5,
+   "file": "policies/travel_policy.pdf",
+   "line": "Conference registration: up to USD 1100.00 per event."
+  }
+ ]
+}

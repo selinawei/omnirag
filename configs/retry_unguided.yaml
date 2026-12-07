@@ -1,0 +1,4 @@
+# Compute-matched control of freeze-8 F4: the retry re-runs the agent once without the verifier's hint (same trigger,
+# same acceptance rule). Overlay on default.yaml.
+verify:
+  retry_hint: unguided

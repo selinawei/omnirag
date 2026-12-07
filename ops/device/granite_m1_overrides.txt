@@ -1,0 +1,19 @@
+# eval.run --override lines for D_granite42_8b_m1 (RUNS.md "On a laptop"); one per line, read by the M1 run command.
+endpoints.openrouter_answer.base_url=http://127.0.0.1:8095/v1
+endpoints.openrouter_answer.model=granite-device
+endpoints.openrouter_answer.api_key_env=OMNIRAG_LOCAL_KEY
+endpoints.openrouter_answer.family=ibm
+endpoints.openrouter_answer.kind=local
+endpoints.openrouter_answer.max_concurrency=1
+endpoints.openrouter_answer.timeout_s=3600
+endpoints.openrouter_answer.price_in_per_m=0
+endpoints.openrouter_answer.price_out_per_m=0
+endpoints.openrouter_answer.price_cached_in_per_m=0
+endpoints.openrouter_answer.extra_body={temperature: 1.0, top_p: 0.95}
+roles.local.answer=openrouter_answer
+roles.local.router=openrouter_answer
+roles.local.planner=openrouter_answer
+roles.local.reflect=openrouter_answer
+roles.local.verifier_num=openrouter_answer
+roles.local.memory=openrouter_answer
+paths.index_dir=data/index_device

@@ -1,0 +1,5 @@
+system,group,results,n_draft,accuracy_draft,accuracy_final,diff_final_minus_draft,ci_lo,ci_hi,wrong_to_right,right_to_wrong,same,mcnemar_p,draft_needs_judge
+bm25rag,all,300,0,,,,,,0,0,0,,0
+bm25rag,set:core_easy,90,0,,,,,,0,0,0,,0
+bm25rag,set:core_hard,90,0,,,,,,0,0,0,,0
+bm25rag,set:core_public,120,0,,,,,,0,0,0,,0

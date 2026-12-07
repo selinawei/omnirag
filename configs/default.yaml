@@ -1,0 +1,370 @@
+# OmniRAG default configuration. Every model, limit and parameter lives here (ledger P2.2); experiments and
+# ablations change configuration only (overlay profiles in configs/, or --set key=value).
+mode: local
+
+components:
+  two_paths: true
+  agentic: true
+  planner: true
+  reflection: true
+  verification: true
+  subagents: true
+  parsergen: true
+  thorough: false
+  versions: true            # keep earlier versions of changed/removed files; compare_versions (omnirag/versions.py)
+  memory: true              # confirmed memory: proposals after interactive answers, stored only on confirmation (omnirag/memory.py)
+  feedback_log: true        # ranking feedback per answer: <run_dir>/feedback.jsonl + QAResult.retrieval_feedback (recording only; omnirag/feedback.py)
+
+limits:
+  main_turns: 10            # Fireworks base layer; E6 checks 6 / 10 / 14
+  subagent_steps: 6
+  max_research_calls: 6
+  research_max_words: 300   # research sub-agent findings cap (stated in its prompt, enforced)
+  verifier_steps: 6         # E1 dev: 31 of 108 verifier loops ran to the 8-step budget (ANALYSIS §4)
+  reflection_rounds: 2
+  plan_concurrency: 2       # low-concurrency RAG (ledger P2.1)
+  node_steps: 6             # tool turns of one planner node
+  card_concurrency: 4       # source cards written in parallel at ingestion (each is one model call)
+  max_history_messages: 8
+  show_budget: 1
+  no_progress_turns: 2      # consecutive stale tool turns before the forced final answer
+  sql_timeout_s: 10
+  sql_max_rows_model: 50
+
+retrieval:
+  chunk_words: 300
+  overlap_words: 60
+  embed_max_chars: 7500     # longer embed inputs are cut before the call (the stored chunk stays whole); safety net below the embed server's 8000
+  top_k: 6
+  rrf_k: 60
+  w_bm25: 1.0
+  w_dense: 1.0
+  result_style: table
+  query_instruction: "Instruct: Given a question about a team's documents and records, retrieve passages that answer it\nQuery: "
+
+llm:                        # LLM client: an endpoint that stops answering fails fast instead of every call retrying
+  down_after_failures: 3    # consecutive calls that ran out of their whole retry budget (not on a 429), process-wide ...
+  down_cooldown_s: 60       # ... mark an endpoint down for this long: new calls fail at once (LLMError), then it is tried again
+
+budget:
+  run_usd_cap: 2.0          # per run; external API keys are user-paid (ledger I0.2, D2.12)
+
+trace:
+  keep_records: false       # span records go to trace.jsonl only; token/cost totals are running sums (bounded memory)
+
+ingest:
+  vision_max_side: 1536     # px; images with a longer side are downscaled before the vision call
+  max_degraded_retries: 2   # automatic re-processings of a degraded source (omnirag/ingest/degraded.py); then only
+                            # `omnirag ingest --retry-degraded` retries it (not in the ingestion fingerprint)
+  table_headers: multirow   # freeze-8: report-table headers (blank corner, year row, spanning title, unit rows,
+                            # multi-row) keep every data row; legacy = freeze-7 (same fingerprint as freeze-7 indexes)
+  union_views: true         # freeze-9 L1: same-schema tables of several files get a SQL view all_<name> (with
+                            # source_file); the source list names the views and related tables (same kind of record
+                            # under other headers), with a key-overlap count against double counting.
+                            # false = freeze-8 (same fingerprint as freeze-8 indexes)
+  record_dates: true        # freeze-9 F1: date coverage only from record date columns; dates in a prose document's
+                            # tables (signing dates, short lists) are incidental and never drive out-of-range.
+                            # false = freeze-8 (same fingerprint as freeze-8 indexes)
+  record_date_min_rows: 20  # a prose document's table needs this many dated rows to give (uncertain) coverage
+
+vision:                     # image reading at ingestion (omnirag/ingest/vision.py, role vision)
+  thinking: false           # vision call: thinking off (structured JSON); null = model default
+  max_tokens: 4096          # per vision call; a reply cut at it (finish_reason=length) is a failed image (degraded)
+
+agent:
+  read_source_max_chars: 6000   # read_source output cap; the truncation note tells the model how to narrow
+  card_max_chars: 16000         # read_source_card window; longer cards (a 10-K with 100+ extracted tables) come in parts
+  tool_result_max_chars: 24000  # any tool result is cut here before it enters the conversation (F_core: context overflow)
+  search_max_k: 10
+  calc_max_expressions: 20
+  thinking: null                # answer and research loops: null = model default (Qwen3: on); E1 sets true/false
+  max_tokens: 16384             # per answer-loop call (bounded: a runaway reply stops); null = server default
+  max_parallel_tools: 8         # tool calls of one turn run in parallel threads
+  evidence_chars: 2000          # rendered evidence per cited id in a QAResult
+  history_chars: 500            # earlier user turns shown to reflection and verification, each cut at this length
+  direct_read: true             # freeze-8 R4: small inputs (<= direct_max_sources named files or a collection that small,
+  direct_max_sources: 2         # each <= direct_max_source_tokens by the loop's estimate_tokens, and no table of the
+  direct_max_source_tokens: 8000  # collection over direct_max_table_rows rows) are read whole in one answer call
+  direct_max_table_rows: 50     # instead of the tool path; false = freeze-7
+  direct_images: true           # the image of an image source goes into that call too
+
+prompts:
+  variant: default              # omnirag/agent/prompts.py VARIANTS: default | minimal
+
+verify:                     # answer verification (proposal 5.4, ALGORITHM 3.2; omnirag/verify)
+  rel_tol: 0.005            # numbers match within this relative tolerance after unit/scale normalisation
+  count_rel_tol: 0.0        # counts are compared exactly (at the precision the answer wrote them)
+  max_revise_rounds: 1      # one revision per failed claim, then removed if it still fails
+  max_parallel: 6           # claims checked concurrently; F_core profile: numeric checks were 57% of LLM time at 2
+  max_numeric_claims: 12    # claims recomputed per answer (cost cap); later numbers stay unchecked
+  loop_thinking: false      # verifier_num tool loop: thinking off (E1 dev: length hits); null = model default
+  json_thinking: false      # verifier_num final structured answer: thinking off
+  text_thinking: false      # verifier_text calls: thinking off
+  evidence_chars: 3000      # rendered evidence per id shown to the text verifier and the reviser
+  max_tokens: 8192          # per verification call (loop, JSON, text check, revise); null = server default
+  draft_context: neighbors  # none | neighbors (heading + previous sentence) | full: draft shown to verifier_num
+  text_fallback_role: answer  # role for the text check when verifier_text's API key is unset (reported); null = ConfigError
+  require_agreement: true   # a numeric mismatch fails a claim only when a 2nd recompute agrees (or the replay confirms)
+  max_recomputes: 3         # recomputes per claim, the first included; the 3rd (freeze-8 F3) is a tie-break that runs
+                            # only when the first two disagree with each other (majority of 3); 2 = freeze-7
+  tiebreak_scope: lead      # lead | all: claims that get the tie-break recompute
+  tie_aware_lists: true     # freeze-8 F6: a list entry recomputed as another row tied with its own at the list boundary
+                            # (cited sql: result) is a match; false = freeze-7
+  retry_hint: guided        # freeze-8 F4: lead number an unconfirmed mismatch -> re-run the agent once (guided: told
+                            # only that the lead could not be confirmed; unguided: a neutral re-check line, the
+                            # compute-matched control; off: freeze-7); kept only if its lead then matches a fresh
+                            # recompute and differs from the first draft's
+  replay: true              # confirm a value mismatch from the stored results of the draft's own cited sql:/calc: ids
+  lead_failure: flag        # flag (keep the lead with "(could not be verified)") | abstain (agreeing recomputes contradict it)
+  min_revision_overlap: 0.5 # a revision sharing fewer of its content words with the original is rejected
+  revise_thinking: false    # reviser call: thinking off (an edit task)
+  max_attached_ids: 6       # ids attached to an uncited claim the verifier confirmed (note cited_by_verifier)
+  dedupe_recomputes: true   # the same masked statement + context is recomputed once per answer
+  joint_max_statements: 1   # 1 = off. >1 recomputes a section's numeric claims in one loop, but a value swapped between two
+                            # placeholders (draft and verifier both swapping rows) can pass as a match (round-6 review I2)
+  text_guard: true          # freeze-8 R3/F1: a `contradicted` text verdict acts only when confirmed (code comparison of
+                            # extracted values for most/least/more-than claims over a multi-row sql: result, else a 2nd
+                            # text check agrees); never rewrites a number the recompute did not contradict, never on cut
+                            # evidence; unconfirmed -> kept, flagged. false = freeze-7
+  text_confirm_role: null   # role of the 2nd text check (null = the first check's role)
+  flag_style: footer        # freeze-8 F2: footer (claims[].status + a "Verification notes:" line after the answer) |
+                            # inline ("(could not be verified)" in the sentence: freeze-7)
+
+parsergen:                  # parser generation for unseen formats (proposal 5.5, ledger D2.8; ops/sandbox/README.md)
+  role: answer              # LLM role that writes the parsers
+  sandbox: docker           # docker (M1 Pro, OrbStack) | local (subprocess; tests and dev only, NOT a security boundary)
+  docker_image: omnirag-sandbox:1   # docker build -t omnirag-sandbox:1 ops/sandbox
+  docker_bin: docker
+  timeout_s: 60             # wall clock per sandbox run (one parse of one file)
+  startup_grace_s: 30       # extra host-side wait for the container to start
+  memory_mb: 2048
+  cpus: 2
+  max_output_mb: 64         # cap on a parser's JSON result
+  min_coverage: 0.9         # share of the file's numbers, dates and capitalised words found in the result
+  max_attempts: 3           # writer attempts; each retry gets the previous code and the check report
+  roundtrip_samples: 20     # sampled cell values / text passages that must all be found in the file
+  coverage_max_tokens: 2000
+  truncate_fraction: 0.5    # malformed-input check: a copy cut to this share of the bytes (lenient: no raising on text)
+  sample_bytes: 6000        # probe sample shown to the writer
+  dump_max_chars: 20000000  # cap on a file's raw text dump used by the checks
+  max_tokens: 8192          # writer reply budget
+  thinking: false           # writer call: thinking off; null = model default
+  seed: 0
+  max_generations_per_format: 3    # generations per format signature per run while no parser is registered
+  max_regenerations_per_format: 2  # regenerations of a registered parser per signature per run
+  regression_row_tol: 0     # a regenerated parser must give the files the old one parsed the same row counts (+- this)
+  salvage: true             # best attempt failed only on coverage: keep its tables and the file's plain text (partial)
+  salvage_min_coverage: 0.6
+  max_skip_share: 0.1       # warnings (skipped records) over this share of rows + text blocks + them: fail
+  empty_column_min_rows: 5  # empty-columns check: tables with at least this many rows ...
+  empty_column_label_share: 0.5  # ... fail on a column empty in every row whose name occurs >= max(3, share x rows) times in the file
+
+reflect:                    # sufficiency reflection (proposal 5.3, ALGORITHM 3.3, H1; omnirag/agent/reflect.py)
+  thinking: false           # reflect call: thinking off (reasoning fine-tuning lowers abstention); null = model default
+  evidence_chars: 1500      # rendered text per cited evidence id in the reflect prompt
+  max_evidence_chars: 12000 # all cited evidence in the prompt; further cited ids are listed only
+  full_sql_evidence: true   # freeze-8 R2: sql: results shown header first (row_count, lineage), rows up to
+                            # sql_evidence_chars, the rest elided "for display only" (row_count authoritative); false = freeze-7
+  sql_evidence_chars: 8000
+  conflict_rel_tol: 0.01    # conflict rule: cited values for the same quantity differ by more than this (relative)
+  max_tokens: 4096          # reflect call output cap; null = server default
+  recheck_abstentions: false  # drafts that already abstain are kept as they are (true: reflect on them too)
+
+planner:                    # router + task DAG (proposal 5.3; omnirag/agent/planner.py)
+  thinking: false           # router and planner calls: thinking off; null = model default
+  max_nodes: 5
+  node_words: 300           # findings cap of a node
+  max_tokens: 4096          # router and planner call output cap; null = server default
+  node_max_tokens: 8192     # per call of a node's agent loop (E1 dev: node reasoning was a latency tail); null = default
+
+cards:                      # source cards (omnirag/ingest/cards.py), one structured call per source at ingestion
+  role: planner             # LLM role that writes a card's description, caveats and example queries
+  max_tokens: 2048          # a truncated reply gives the deterministic fallback card (re-tried on the next ingest)
+  thinking: false
+  max_doc_rules: 5          # corpus sentences naming a table/column of the source, copied into its caveats; 0 = off
+  doc_rule_chars: 300       # a copied sentence is cut at this length
+  doc_excerpt_chars: 1200   # start of a source's text shown to the card model (text-only sources look empty without it); 0 = off
+  doc_rule_listing_share: 0.3  # sentences that are mostly identifiers (schema listings) are skipped ...
+  doc_rule_listing_min_words: 6  # ... when they have at least this many words
+  flag_caveats: true        # caveat on two-valued flag columns (0/1, yes/no) not named by a copied rule (needs doc text)
+
+versions:                   # continuous update and version comparison (components.versions; omnirag/versions.py)
+  rewrite_min_ratio: 0.5    # a deleted + an inserted paragraph at least this similar (difflib ratio) are `modified`
+  max_diff_chars: 4000      # changes sent to the card model for a new version (the card is updated, not rewritten)
+  max_changes: 20           # changes compare_versions shows by default ...
+  max_changes_cap: 100      # ... and at most per call
+  change_chars: 300         # old/new text per change shown by compare_versions
+  watch_interval_s: 5       # `omnirag watch` poll interval; a file must keep its size/mtime this long to be ingested
+
+memory:                     # confirmed memory (components.memory; omnirag/memory.py, role memory); interactive entries only
+  max_proposals: 3          # items proposed after one answer (each needs a verbatim quote from a user turn)
+  conflict_k: 5             # related chunks from memory and from the corpus checked for a conflict before storing
+  max_tokens: 1024          # proposal / conflict call output cap; null = server default
+  thinking: false           # proposal and conflict calls: thinking off (structured JSON)
+  dedupe_overlap: 0.9       # word overlap with a stored item at or above which a proposal counts as already remembered
+  min_quote_chars: 12       # a shorter supporting quote does not count (proposals, and again on confirm)
+  turn_chars: 2000          # each user turn shown to the proposal call is cut here
+
+feedback:                   # ranking feedback (components.feedback_log; omnirag/feedback.py): relevance = cited by a verified claim
+  k: 5                      # cutoff of hit@k and nDCG@k (fixed, so configurations with another retrieval.top_k compare)
+  max_lineage_ids: 50       # row ids of one run_sql call's lineage written to feedback.jsonl
+  max_missed: 20            # verified ids a search call missed, ranked per call (full-corpus rank; no model call)
+
+optimizer:                  # dev-set optimizer (eval/optimize.py, role optimizer; search space eval/optimize_space.yaml)
+  max_tokens: 2048          # proposal call output cap; null = server default
+  thinking: false           # proposal call: thinking off (structured JSON)
+  max_failed_questions: 12  # failed dev questions summarised in the prompt (question, answer, statuses; never gold)
+  answer_chars: 400         # each failed question's final answer is cut at this length
+
+fullread:                   # full-context baseline (eval/systems/fullread.py)
+  max_output_tokens: 16000  # completion cap; a truncated answer is kept and flagged
+  max_input_tokens: 1000000 # estimated prompt size (chars / 4) above which no call is made: error context_overflow
+  retry_effort: low         # an empty reply cut at the cap (all reasoning) is asked once more at this reasoning_effort
+
+judge:                      # evaluation judge (eval/judge.py; prompts and retries in eval/scoring.yaml)
+  max_parallel: 4           # results scored concurrently (judge calls in a thread pool)
+  usd_cap: 5.0              # judge spend per scoring run; reaching it stops the scoring (replies so far are cached)
+  max_tokens: 600
+
+baselines:                  # single-call baselines (eval/systems): same answer rules as OmniRAG, no tools, no citations
+  bm25_top_k: 5
+  fullread_prompt: "You answer questions about a team's files. The files are given in full below, and the question follows them. Answer using ONLY these files.\n\n{answer_format}"
+  bm25_prompt: "You answer questions about a team's files. The user message gives excerpts labelled [P1], [P2], ... retrieved for the question, then the question. Answer using ONLY these excerpts. Cite every fact inline with the label of the excerpt it comes from, in square brackets, e.g. [P1]; several as [P1] [P2]. Cite only labels that appear in the excerpts.\n\n{answer_format}"
+  ragflow:                  # Baseline 1, RAGFlow v1.0.0 on the M1 Pro (eval/systems/ragflow.py, ops/m1_ragflow.sh, ledger D2.6);
+                            # systems: ragflow (naive, Figure 1) and ragflow_agentic (reasoning level 5, secondary row)
+    base_url: http://127.0.0.1:9380
+    api_key_env: RAGFLOW_API_KEY            # export RAGFLOW_API_KEY=$(cat ~/fp/ragflow/api_key) on the M1 Pro
+    chat_model: omni-answer@omni-chat@OpenAI-API-Compatible           # same local Qwen as OmniRAG (bootstrap.py)
+    embedding_model: Qwen/Qwen3-Embedding-0.6B@omni-embed@OpenAI-API-Compatible  # same embedding endpoint
+    parser_id: general                      # RAGFlow's default built-in parser/chunker
+    language: English
+    unsupported: record                     # record | convert (also upload our text conversion of rejected files)
+    endpoint: native                        # native (real model usage per turn) | openai (usage = question + answer only)
+    naive_prompt: "You are an intelligent assistant. Please summarize the content of the dataset to answer the question. Answers need to consider chat history.\n      Here is the knowledge base:\n      {knowledge}\n      The above is the knowledge base.\n\n{answer_format}"
+    agentic_rules: "\n\n### Answer format for this evaluation\nThese rules come on top of the ones above. Provenance stays mandatory: end every sentence that states a fact from the corpus with the handle of the passage it comes from, written exactly as [ID:n] where n is the ref number printed with that passage (for example [ID:3]; several as [ID:3] [ID:7]).\n{answer_format}"
+    empty_response: "Cannot determine: not in the data. Nothing relevant was retrieved from the files."
+    allow_thinking_mismatch: false          # agent.thinking set -> refuse to run (RAGFlow cannot pass enable_thinking)
+    temperature: 0.0                        # decoding parity with OmniRAG (the agentic template's pinned 0.5 is patched to 0.0)
+    top_p: 1.0
+    presence_penalty: 0.0
+    frequency_penalty: 0.0
+    similarity_threshold: 0.2               # retrieval: RAGFlow's defaults
+    keywords_similarity_weight: 0.7
+    top_n: 6
+    top_k: 1024
+    dataset_prefix: omnirag
+    parse_timeout_s: 7200.0
+    poll_interval_s: 5.0
+    request_timeout_s: 900.0
+  llamaindex:               # LlamaIndex baselines (eval/systems/llamaindex_rag.py; uv sync --extra llamaindex):
+                            # llamaindex_vector (VectorStoreIndex) and llamaindex_sql (NLSQLTableQueryEngine + vector, routed)
+    chunk_size: 512         # SentenceSplitter
+    chunk_overlap: 64
+    top_k: 5                # similarity_top_k (same passage count as bm25_top_k)
+    context_window: null    # null = endpoints.<answer>.context_tokens (65536)
+    answer_rules: "{answer_format}"   # appended to LlamaIndex's synthesis system prompt
+  lightrag:                 # LightRAG baseline (eval/systems/lightrag_rag.py; uv sync --extra lightrag); one graph per corpus
+    mode: hybrid            # QueryParam.mode
+    chunk_token_size: 1200  # LightRAG's classic chunking (tiktoken tokens)
+    chunk_overlap_token_size: 100
+    ingest_thinking: false  # extraction / summary calls at ingest: thinking off (structured output); null = model default
+    max_async: null         # llm_model_max_async; null = endpoints.<answer>.max_concurrency
+    llm_timeout_s: 900      # LightRAG's per-call timeout (its default 240 s is below the client's retry budget)
+    embedding_timeout_s: 300
+    answer_rules: "{answer_format}"   # LightRAG's user_prompt ("Additional Instructions" of its answer prompt)
+
+endpoints:
+  local_answer:             # GPU job via SSH tunnel (ops/gpu.sh); model chosen in E1 (ledger D2.1)
+    base_url: http://127.0.0.1:30000/v1
+    model: omni-answer
+    api_key_env: OMNIRAG_LOCAL_KEY
+    family: qwen
+    kind: local
+    max_concurrency: 8      # = vLLM --max-num-seqs (ops/serve/qwen36_vllm.env); the client caps calls per host at this
+    timeout_s: 600
+    context_tokens: 65536   # = vLLM --max-model-len: the agent loop shortens old tool results to stay under it
+  local_embed:              # Qwen3-Embedding-0.6B on the M1 Pro CPU/MPS (ledger D2.3, ops/m1_embed.sh)
+    base_url: http://127.0.0.1:30010/v1
+    model: Qwen/Qwen3-Embedding-0.6B
+    api_key_env: OMNIRAG_EMBED_KEY
+    family: qwen
+    kind: local
+    max_concurrency: 4
+  openrouter_answer:        # API mode answer model (ledger D2.12)
+    base_url: https://openrouter.ai/api/v1
+    model: openai/gpt-6-luna
+    api_key_env: OPENROUTER_API_KEY
+    family: openai
+    kind: api
+    max_concurrency: 8
+    price_in_per_m: 0.10
+    price_out_per_m: 0.50
+    price_cached_in_per_m: 0.01
+  openrouter_verifier:      # text-claim verifier (different family from the answer model)
+    base_url: https://openrouter.ai/api/v1
+    model: google/gemini-2.5-flash-lite
+    api_key_env: OPENROUTER_API_KEY
+    family: google
+    kind: api
+    max_concurrency: 8
+    price_in_per_m: 0.10
+    price_out_per_m: 0.40
+    price_cached_in_per_m: 0.01
+  openrouter_judge:         # evaluation judge: non-Qwen, different vendor from the full-read reference
+    base_url: https://openrouter.ai/api/v1
+    model: anthropic/claude-haiku-5.5
+    api_key_env: OPENROUTER_API_KEY
+    family: anthropic
+    kind: api
+    max_concurrency: 8
+    price_in_per_m: 0.10
+    price_out_per_m: 0.50
+    price_cached_in_per_m: 0.01
+  openrouter_fullread:      # full-context reference (closed long-context model)
+    base_url: https://openrouter.ai/api/v1
+    model: openai/gpt-6-luna
+    api_key_env: OPENROUTER_API_KEY
+    family: openai
+    kind: api
+    max_concurrency: 8
+    price_in_per_m: 0.10
+    price_out_per_m: 0.50
+    price_cached_in_per_m: 0.01
+    timeout_s: 900
+  course_api:               # course API (self-deployed models; down since 2026-11-27, $1 budget) — not used by default
+    base_url: https://api.cs2680.com/v1
+    model: standard
+    api_key_env: CS2680_API_KEY
+    family: unknown
+    kind: api
+    max_concurrency: 8
+    price_in_per_m: 0.08
+    price_out_per_m: 0.28
+
+roles:
+  local:
+    answer: local_answer
+    router: local_answer
+    planner: local_answer
+    reflect: local_answer
+    verifier_num: local_answer
+    vision: local_answer
+    embed: local_embed
+    verifier_text: openrouter_verifier   # E-verify decides whether a local non-Qwen checker replaces it
+    judge: openrouter_judge
+    fullread: openrouter_fullread
+    memory: local_answer                 # memory proposals and conflict checks (thinking off, bounded max_tokens)
+    optimizer: local_answer              # eval/optimize.py patch proposals (dev set only)
+  api:
+    answer: openrouter_answer
+    router: openrouter_answer
+    planner: openrouter_answer
+    reflect: openrouter_answer
+    verifier_num: openrouter_answer
+    vision: openrouter_verifier
+    embed: local_embed
+    verifier_text: openrouter_verifier
+    judge: openrouter_judge
+    fullread: openrouter_fullread
+    memory: openrouter_answer
+    optimizer: openrouter_answer

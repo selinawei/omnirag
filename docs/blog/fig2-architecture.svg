@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="Helvetica, Arial, sans-serif" font-size="11" role="img" aria-label="OmniRAG architecture: files are ingested once into a unified store of SQL tables, a text index and source cards; at question time an agent queries only that store; a separate verifier recomputes every number from the same store.">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect width="960" height="400" fill="#ffffff"/>
+  <g font-weight="bold" font-size="13" fill="#111">
+    <text x="70" y="28" text-anchor="middle">Files</text>
+    <text x="235" y="28" text-anchor="middle">1  Ingest (once)</text>
+    <text x="445" y="28" text-anchor="middle">Unified store</text>
+    <text x="660" y="28" text-anchor="middle">2-3  Plan and answer</text>
+    <text x="865" y="28" text-anchor="middle">4  Verify</text>
+  </g>
+  <g fill="#f3f3f3" stroke="#888">
+    <rect x="15" y="50" width="110" height="46" rx="5"/>
+    <rect x="15" y="106" width="110" height="46" rx="5"/>
+    <rect x="15" y="162" width="110" height="46" rx="5"/>
+    <rect x="15" y="218" width="110" height="60" rx="5" stroke-dasharray="4 3"/>
+  </g>
+  <g fill="#222" text-anchor="middle">
+    <text x="70" y="70">SQLite, csv, xlsx</text><text x="70" y="86" fill="#555">tables</text>
+    <text x="70" y="126">PDF, docx, md</text><text x="70" y="142" fill="#555">text and tables</text>
+    <text x="70" y="182">png, jpg charts</text><text x="70" y="198" fill="#555">images</text>
+    <text x="70" y="240">unseen formats</text><text x="70" y="256" fill="#555">pptx, eml, parquet,</text><text x="70" y="270" fill="#555">zip exports ...</text>
+  </g>
+  <g fill="#e8eef7" stroke="#1d4e89">
+    <rect x="160" y="50" width="150" height="46" rx="5"/>
+    <rect x="160" y="106" width="150" height="46" rx="5"/>
+    <rect x="160" y="162" width="150" height="46" rx="5"/>
+    <rect x="160" y="218" width="150" height="60" rx="5"/>
+  </g>
+  <g fill="#222" text-anchor="middle">
+    <text x="235" y="70">table reader</text><text x="235" y="86" fill="#555">keeps headers, types</text>
+    <text x="235" y="126">document reader</text><text x="235" y="142" fill="#555">page chunks; tables to SQL</text>
+    <text x="235" y="182">vision model, read once</text><text x="235" y="198" fill="#555">caption + data table</text>
+    <text x="235" y="238">model writes a parser</text><text x="235" y="254" fill="#555">sandboxed, checked,</text><text x="235" y="268" fill="#555">rewritten up to 3 times</text>
+  </g>
+  <g stroke="#333" stroke-width="1.3" marker-end="url(#a)">
+    <line x1="125" y1="73" x2="158" y2="73"/><line x1="125" y1="129" x2="158" y2="129"/>
+    <line x1="125" y1="185" x2="158" y2="185"/><line x1="125" y1="248" x2="158" y2="248"/>
+    <line x1="310" y1="150" x2="358" y2="150"/>
+  </g>
+  <rect x="360" y="45" width="170" height="240" rx="8" fill="#1d4e89" fill-opacity="0.08" stroke="#1d4e89" stroke-width="2"/>
+  <g fill="#ffffff" stroke="#1d4e89">
+    <rect x="375" y="60" width="140" height="58" rx="5"/>
+    <rect x="375" y="132" width="140" height="58" rx="5"/>
+    <rect x="375" y="204" width="140" height="58" rx="5"/>
+  </g>
+  <g text-anchor="middle" fill="#222">
+    <text x="445" y="82" font-weight="bold">SQL tables</text><text x="445" y="100" fill="#555">records, chart data</text>
+    <text x="445" y="154" font-weight="bold">text index</text><text x="445" y="172" fill="#555">BM25 + embeddings</text>
+    <text x="445" y="226" font-weight="bold">source cards</text><text x="445" y="244" fill="#555">rows, ranges, dates</text>
+    <text x="445" y="278" fill="#1d4e89" font-size="11">every result gets an evidence ID</text>
+  </g>
+  <g fill="#fff4e8" stroke="#b5651d">
+    <rect x="580" y="50" width="160" height="50" rx="5"/>
+    <rect x="580" y="118" width="160" height="96" rx="5"/>
+    <rect x="580" y="232" width="160" height="46" rx="5"/>
+  </g>
+  <g text-anchor="middle" fill="#222">
+    <text x="660" y="70">router + planner</text><text x="660" y="87" fill="#555">small input: read it whole</text>
+    <text x="660" y="138" font-weight="bold">agent loop</text>
+    <text x="660" y="156" fill="#555">run_sql · search · calculate</text><text x="660" y="172" fill="#555">read_source · source cards</text>
+    <text x="660" y="188" fill="#555">evidence enough?</text><text x="660" y="205" fill="#555">if not, query again</text>
+    <text x="660" y="252">draft answer</text><text x="660" y="268" fill="#555">each sentence cites IDs</text>
+  </g>
+  <g stroke="#333" stroke-width="1.3" marker-end="url(#a)">
+    <line x1="660" y1="100" x2="660" y2="116"/><line x1="660" y1="214" x2="660" y2="230"/>
+  </g>
+  <path d="M740,255 C 765,255 760,88 788,88" fill="none" stroke="#333" stroke-width="1.3" marker-end="url(#a)"/>
+  <g stroke="#333" stroke-width="1.3" fill="none">
+    <path d="M578,166 L534,166" marker-end="url(#a)"/>
+    <path d="M534,180 L578,180" marker-end="url(#a)"/>
+  </g>
+  <text x="556" y="160" font-size="10" text-anchor="middle" fill="#555">query</text>
+  <text x="556" y="196" font-size="10" text-anchor="middle" fill="#555">rows + ID</text>
+  <g fill="#eef6ea" stroke="#3f7a2c">
+    <rect x="790" y="50" width="155" height="76" rx="5"/>
+    <rect x="790" y="140" width="155" height="76" rx="5"/>
+    <rect x="790" y="232" width="155" height="46" rx="5"/>
+  </g>
+  <g text-anchor="middle" fill="#222">
+    <text x="867" y="70">numbers masked</text><text x="867" y="86" fill="#555">"total is &lt;N1&gt; USD"</text>
+    <text x="867" y="102" fill="#555">draft SQL hidden</text>
+    <text x="867" y="160">fresh agent recomputes</text><text x="867" y="176" fill="#555">same tools, same store</text>
+    <text x="867" y="192" fill="#555">mismatch: recheck, fix,</text><text x="867" y="208" fill="#555">or mark "unverified"</text>
+    <text x="867" y="252" font-weight="bold">final answer</text><text x="867" y="268" fill="#555">every number traceable</text>
+  </g>
+  <g stroke="#333" stroke-width="1.3" marker-end="url(#a)">
+    <line x1="867" y1="126" x2="867" y2="138"/>
+    <line x1="867" y1="216" x2="867" y2="230"/>
+  </g>
+  <path d="M790,178 C 700,330 520,330 470,288" fill="none" stroke="#3f7a2c" stroke-width="1.3" stroke-dasharray="5 3" marker-end="url(#a)"/>
+  <text x="640" y="320" font-size="10.5" fill="#3f7a2c" text-anchor="middle">re-queries the same store, never the draft</text>
+  <text x="480" y="372" font-size="12" fill="#333" text-anchor="middle">Everything runs on one local GPU (Qwen3.6-35B-A3B); files never leave the machine.</text>
+</svg>

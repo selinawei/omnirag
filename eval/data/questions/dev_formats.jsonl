@@ -1,0 +1,8 @@
+{"id": "devformat-ics-01", "set": "dev_formats", "corpus": "devformat_ics", "question": "In the Platform Team calendar (team_calendar.ics), how many hours of events took place in Room 4B in March 2026?"}
+{"id": "devformat-ics-02", "set": "dev_formats", "corpus": "devformat_ics", "question": "How many events in April 2026 in the Platform Team calendar (team_calendar.ics) list Dana Whitfield as an attendee (not as the organizer)?"}
+{"id": "devformat-vcf-01", "set": "dev_formats", "corpus": "devformat_vcf", "question": "How many contacts in vendors.vcf work for Lumen Freight?"}
+{"id": "devformat-vcf-02", "set": "dev_formats", "corpus": "devformat_vcf", "question": "How many contacts in team_contacts.vcf have their birthday in March?"}
+{"id": "devformat-srt-01", "set": "dev_formats", "corpus": "devformat_srt", "question": "How many subtitle cues in pilot_episode.srt are spoken by MARA (the cue text starts with 'MARA:')?"}
+{"id": "devformat-srt-02", "set": "dev_formats", "corpus": "devformat_srt", "question": "What is the total on-screen time, in seconds, of the subtitle cues in episode_02.srt that start at or after 00:10:00 and before 00:20:00?"}
+{"id": "devformat-bib-01", "set": "dev_formats", "corpus": "devformat_bib", "question": "How many @inproceedings entries in references.bib were published in 2021 or later?"}
+{"id": "devformat-bib-02", "set": "dev_formats", "corpus": "devformat_bib", "question": "Which conference (booktitle) appears most often among the @inproceedings entries of references.bib?"}

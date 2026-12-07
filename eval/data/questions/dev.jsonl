@@ -1,0 +1,20 @@
+{"id": "dev-01", "set": "dev", "corpus": "dev", "question": "At the Q3 model review (September 2026) a run was selected as the release checkpoint of project Osprey Feature Store. What latency (ms) did that run reach on serve-bench-p95?"}
+{"id": "dev-02", "set": "dev", "corpus": "dev", "question": "How many people is the Language team approved to have next year?"}
+{"id": "dev-03", "set": "dev", "corpus": "dev", "question": "How many runs owned by members of the team that owns project Moth Document OCR (counted by the team of the run owner, whatever the project of the run) have status failed among the runs that started in Q2 2026 (April to June)?"}
+{"id": "dev-04", "set": "dev", "corpus": "dev", "question": "How many runs with status completed, on any project, were owned by the lead of project Kite Video Segmentation (started in May 2025), counting the runs that started in Q2 2026 (April to June)?"}
+{"id": "dev-05", "set": "dev", "corpus": "dev", "question": "At the Q2 model review (June 2026) a run was selected as the release checkpoint of project Lark Multilingual TTS. What WER did that run reach on librispeech-test-clean?"}
+{"id": "dev-06", "set": "dev", "corpus": "dev", "question": "What EUR-to-dollar rate applied to expenses in the last month of 2025?"}
+{"id": "dev-07", "set": "dev", "corpus": "dev", "question": "How much did the Speech team spend on conference registrations from January through March, in US dollars?"}
+{"id": "dev-08", "set": "dev", "corpus": "dev", "question": "Which conference registrations paid from February through March cost more than the registration cap in force at the time? Give their expense ids."}
+{"id": "dev-09", "set": "dev", "corpus": "dev", "question": "By how much does the Vision team's June GPU spend in the chart exceed the figure in its Q2 report?"}
+{"id": "dev-10", "set": "dev", "corpus": "dev", "question": "What did the Vision team spend on GPUs over the two months after the last recorded run?"}
+{"id": "dev-11", "set": "dev", "corpus": "dev", "question": "In Q2, how many recorded runs needed sign-off under the compute policy but went ahead without an approval id?"}
+{"id": "dev-12", "set": "dev", "corpus": "dev", "question": "What is the total GPU cost in USD of the completed runs of project Orca Data Pipeline that started in Q2 2026 (April to June)?"}
+{"id": "dev-13", "set": "dev", "corpus": "dev", "question": "How much of its Q3 GPU budget does the code review assistant have left?"}
+{"id": "dev-14", "set": "dev", "corpus": "dev", "question": "How many runs with status completed, on any project, were owned by the lead of project Lark Multilingual TTS (started in September 2025), counting the runs that started in Q3 2026 (July to September)?"}
+{"id": "dev-15", "set": "dev", "corpus": "dev", "question": "How much of its Q1 2026 GPU budget does project Ibis Contract Summarizer have left, that is, its Q1 budget minus the cost of all its billable runs (status completed, failed or cancelled) that started in Q1 2026, in USD?"}
+{"id": "dev-16", "set": "dev", "corpus": "dev", "question": "Applying the travel policy edition in force on each expense date, how many per-diem expense lines dated in March 2026 exceed the per-diem cap once converted to USD at the FX rate of the expense month?"}
+{"id": "dev-17", "set": "dev", "corpus": "dev", "question": "What is the total GPU cost in USD of the runs of project Plover Code Review Bot with status completed that started from July through September 2026?"}
+{"id": "dev-18", "set": "dev", "corpus": "dev", "question": "By how much does the Speech team's July GPU spend in the chart exceed the figure in its Q3 report?"}
+{"id": "dev-19", "set": "dev", "corpus": "dev", "question": "In the first half of the year, how many recorded runs needed sign-off under the compute policy but went ahead without an approval id?"}
+{"id": "dev-20", "set": "dev", "corpus": "dev", "question": "What were the data storage costs of the Language team in Q3 2026 (July to September)?"}

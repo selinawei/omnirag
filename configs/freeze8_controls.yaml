@@ -1,0 +1,6 @@
+# Control: the freeze-9 system fixes switched off (freeze-8 behaviour); overlay on default.yaml.
+# Both switches are ingest-time and leave the ingestion fingerprint at the freeze-8 value when off, so freeze-8
+# indexes are reused. Single-fix ablations flip one line (e.g. --set ingest.union_views=false).
+ingest:
+  union_views: false        # L1 cross-file union views + related-table notes (omnirag/store/unions.py)
+  record_dates: false       # F1 date coverage only from record date columns (omnirag/ingest/cards.py)

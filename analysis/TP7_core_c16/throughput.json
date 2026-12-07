@@ -1,0 +1,68 @@
+{
+ "label": "TP7_core_c16",
+ "process_started_at": "2026-12-05T22:08:28+00:00",
+ "process_ended_at": "2026-12-05T23:02:28+00:00",
+ "process_wall_s": 3240.0,
+ "answering_started_at": "2026-12-05T22:08:34+00:00",
+ "window_s": 3234.5,
+ "results_span_s": 3234.5,
+ "questions_answered": 99,
+ "errors": 1,
+ "skipped_already_done": 0,
+ "questions_per_hour": 110.19,
+ "questions_per_hour_results_span": 110.19,
+ "run_status": "complete_with_errors",
+ "concurrency_recorded": 16,
+ "llm_slots_recorded": {
+  "127.0.0.1:30010": 4,
+  "127.0.0.1:30000": 16
+ },
+ "config_fingerprint": "cc83755beedb",
+ "commit": "unknown",
+ "set": "core",
+ "concurrency": 16,
+ "llm_slots": 16,
+ "max_num_seqs": 16,
+ "exit_code": 1,
+ "tokens_per_question": {
+  "prompt_tokens": 394813.1,
+  "generation_tokens": 14489.6
+ },
+ "vllm": {
+  "interval_s": 3235.324,
+  "restarted": false,
+  "counters": {
+   "prefix_cache_queries": 39086493.0,
+   "prefix_cache_hits": 21132672.0,
+   "prompt_tokens": 39086493.0,
+   "generation_tokens": 1434472.0,
+   "num_preemptions": 0.0,
+   "request_success": 4115.0
+  },
+  "prefix_cache_hit_rate": 0.5407,
+  "gauges_after": {
+   "num_requests_running": 0.0,
+   "num_requests_waiting": 0.0,
+   "kv_cache_usage": 0.0
+  },
+  "samples": {
+   "num_requests_running": {
+    "mean": 14.868,
+    "max": 16.0,
+    "n": 599
+   },
+   "num_requests_waiting": {
+    "mean": 7.012,
+    "max": 16.0,
+    "n": 599
+   },
+   "kv_cache_usage": {
+    "mean": 0.506,
+    "max": 0.7041666666666666,
+    "n": 599
+   }
+  },
+  "warnings": []
+ },
+ "saturated": true
+}

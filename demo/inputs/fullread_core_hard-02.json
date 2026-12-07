@@ -1,0 +1,62 @@
+{
+ "corpus_chars": 759394,
+ "skipped_files": [],
+ "raw_text_files": [],
+ "images": 7,
+ "model": "claude-haiku-5.5",
+ "finish_reason": "stop",
+ "cached_tokens": 322561,
+ "truncated": false,
+ "answer": "**Two Jan–Feb 2026 conference registrations exceeded the USD 1,100 cap: EXP-0043 and EXP-0057.**\n\n- **EXP-0043** (P014, 2026-02-12): USD 1,216.37 against a 1,100 cap.\n- **EXP-0057** (P019, 2026-02-24): EUR 1,037.25, which is about USD 1,157.9 at the February rate of 1.1163 from `fx_monthly_2026.csv`. That is over the cap.\n\nThe cap is the January edition of the travel policy (USD 1,100 per event). The June 2026 revision, which lowers conference registrations to USD 1,300, is not in force on these dates, so it does not apply. The other two registrations in the period, EXP-0038 (USD 857.11) and EXP-0042 (USD 692.37), are within the cap.",
+ "claims": [
+  {
+   "text": "**EXP-0043** (P014, 2026-02-12): USD 1,216.37 against a 1,100 cap.",
+   "evidence_ids": [],
+   "status": "unchecked"
+  },
+  {
+   "text": "**EXP-0057** (P019, 2026-02-24): EUR 1,037.25, which is about USD 1,157.9 at the February rate of 1.1163 from `fx_monthly_2026.csv`.",
+   "evidence_ids": [],
+   "status": "unchecked"
+  },
+  {
+   "text": "That is over the cap.",
+   "evidence_ids": [],
+   "status": "unchecked"
+  },
+  {
+   "text": "The cap is the January edition of the travel policy (USD 1,100 per event).",
+   "evidence_ids": [],
+   "status": "unchecked"
+  },
+  {
+   "text": "The June 2026 revision, which lowers conference registrations to USD 1,300, is not in force on these dates, so it does not apply.",
+   "evidence_ids": [],
+   "status": "unchecked"
+  },
+  {
+   "text": "The other two registrations in the period, EXP-0038 (USD 857.11) and EXP-0042 (USD 692.37), are within the cap.",
+   "evidence_ids": [],
+   "status": "unchecked"
+  }
+ ],
+ "abstained": false,
+ "abstain_reason": null,
+ "evidence_ids": [],
+ "usage": {
+  "prompt_tokens": 332676,
+  "completion_tokens": 711,
+  "cost_usd": 0.004845485000000001,
+  "gpu_s": 0.0
+ },
+ "latency_s": 6.701,
+ "trace_path": "~/final_project/runs/F_core_fullread_haiku/fullread/1/trace.jsonl",
+ "error": null,
+ "qid": "core_hard-02",
+ "set": "core_hard",
+ "corpus": "core_hard",
+ "question": "Which conference registrations paid from January through February cost more than the registration cap in force at the time? Give their expense ids.",
+ "system": "fullread",
+ "rep": 1,
+ "label": "F_core_fullread_haiku"
+}

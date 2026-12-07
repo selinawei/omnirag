@@ -1,0 +1,1035 @@
+{
+ "label": "D_granite42_8b_m1",
+ "records": [
+  {
+   "qid": "dev-01",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "latency_ms",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data. The Q3 model review (September 2026) selected run R‑01218 as the release checkpoint for Osprey Feature Store ([chunk:reports__2026_q3_platform_report_docx:c4]), but no source provides the exact serve‑bench‑p95 latency (ms) for that run. The PLT‑OSPREY evaluation curve image caption describes a general downward trend (e.g., 120.0 ms at R‑00004 to 100.0 ms at R‑01229) and lists checkpoint latency values such as R‑00898 ≈ 111.7 ms and R‑01229 ≈ 110 ms ([chunk:charts__plt_osprey_eval_curve_png:c0]), but it does not state the precise latency for R‑01218. Therefore, the exact latency (ms) for the release checkpoint run cannot be determined from the available evidence.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "correct": false,
+   "correct_secondary": false,
+   "score": 0.0,
+   "method": "abstained_on_answerable",
+   "draft_source": "same_as_final",
+   "draft_answer": "Cannot determine: not in the data. The Q3 model review (September 2026) selected run R‑01218 as the release checkpoint for Osprey Feature Store ([chunk:reports__2026_q3_platform_report_docx:c4]), but no source provides the exact serve‑bench‑p95 latency (ms) for that run. The PLT‑OSPREY evaluation curve image caption describes a general downward trend (e.g., 120.0 ms at R‑00004 to 100.0 ms at R‑01229) and lists checkpoint latency values such as R‑00898 ≈ 111.7 ms and R‑01229 ≈ 110 ms ([chunk:charts__plt_osprey_eval_curve_png:c0]), but it does not state the precise latency for R‑01218. Therefore, the exact latency (ms) for the release checkpoint run cannot be determined from the available evidence.",
+   "draft_correct": false,
+   "draft_correct_secondary": false,
+   "draft_score": 0.0,
+   "draft_method": "abstained_on_answerable",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "skipped": "the draft abstains",
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "simple",
+   "tool_calls": 10,
+   "steps": 15,
+   "tokens": 143509,
+   "cost_usd": 0.0,
+   "gpu_s": 1043.7479999158531,
+   "latency_s": 1043.807,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 4,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-02",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "abstain",
+   "unit": null,
+   "format": null,
+   "difficulty": "hard",
+   "abstained": true,
+   "abstain_reason": "not_in_data",
+   "error": null,
+   "answer": "Cannot determine: not in the data\n\nThe sources provide two different statements for the Language team's approved headcount for 2027:\n\n- The Language team wiki (section > Headcount) states: “Approved headcount for 2027: 9.” [sec:wiki__teams__language_md:4]  \n- The Q3 2026 Language team report (Team section) states: “Approved headcount for 2027: 8.” [sec:reports__2026_q3_language_report_docx:2]\n\nNo other policy, report, or document was found that specifies a single, definitive approved headcount value for the Language team for 2027. The compute usage policy, travel policy, data retention policy, and other policy documents do not mention headcount approvals for teams. Therefore the approved headcount for the Language team for next year (2027) is not uniquely defined by the available evidence.",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "gold_reason": "conflict",
+   "reason_match": false,
+   "method": "abstain",
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "same_as_final",
+   "draft_answer": "Cannot determine: not in the data\n\nThe sources provide two different statements for the Language team's approved headcount for 2027:\n\n- The Language team wiki (section > Headcount) states: “Approved headcount for 2027: 9.” [sec:wiki__teams__language_md:4]  \n- The Q3 2026 Language team report (Team section) states: “Approved headcount for 2027: 8.” [sec:reports__2026_q3_language_report_docx:2]\n\nNo other policy, report, or document was found that specifies a single, definitive approved headcount value for the Language team for 2027. The compute usage policy, travel policy, data retention policy, and other policy documents do not mention headcount approvals for teams. Therefore the approved headcount for the Language team for next year (2027) is not uniquely defined by the available evidence.",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "abstain",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "skipped": "the draft abstains",
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": null,
+   "ver_draft_cited": null,
+   "ver_final_claims": null,
+   "ver_final_cited": null,
+   "ver_cited_by_verifier": null,
+   "ver_text_changed": null,
+   "ver_matched_on_recheck": null,
+   "route": "complex",
+   "tool_calls": 16,
+   "steps": 20,
+   "tokens": 200682,
+   "cost_usd": 0.0,
+   "gpu_s": 712.856302623637,
+   "latency_s": 712.925,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 6,
+    "failed_kept": 0
+   },
+   "cited": [],
+   "grounded": [],
+   "n_factual": 0,
+   "n_cited_factual": 0,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-03",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "runs",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "21 runs with status failed owned by Vision team members started in Q2 2026 [sql:ed4a03f1c1d7]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    21.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": "counted_noun",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "21 failed runs owned by Vision team members started in Q2 2026 [sql:ed4a03f1c1d7] [chunk:reports__2026_q2_vision_report_docx:c4]",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 1,
+     "cited": 1,
+     "uncited": 0
+    },
+    "final": {
+     "claims": 1,
+     "cited": 1
+    },
+    "statuses": {
+     "verified": 0,
+     "revised": 1,
+     "removed": 0,
+     "unchecked": 0,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 1,
+    "lead": "revised",
+    "matched_on_recheck": 1,
+    "numbers": {
+     "match": 1,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 0,
+     "kept_from_round_0": 1,
+     "matched_on_recheck": 1
+    },
+    "work": {
+     "recomputes": 2,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 1,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 1,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 1,
+   "ver_draft_cited": 1,
+   "ver_final_claims": 1,
+   "ver_final_cited": 1,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 1,
+   "ver_matched_on_recheck": 1,
+   "ver_numbers_match": 1,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 1,
+   "ver_work_recomputes": 2,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 1,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 1,
+   "ver_work_revisions_rejected": 0,
+   "route": "complex",
+   "tool_calls": 27,
+   "steps": 33,
+   "tokens": 404044,
+   "cost_usd": 0.0,
+   "gpu_s": 1272.745400373824,
+   "latency_s": 1272.924,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 1,
+    "removed": 0,
+    "unchecked": 0,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-03",
+     "text": "21 runs with status failed owned by Vision team members started in Q2 2026 [sql:ed4a03f1c1d7]",
+     "status": "revised",
+     "evidence_ids": [
+      "sql:ed4a03f1c1d7"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:ed4a03f1c1d7]\nSQL: SELECT COUNT(*) FROM experiments__runs r JOIN experiments__people p ON r.owner_id = p.person_id WHERE r.status = 'failed' AND r.retracted = 0 AND date(r.start_ts) BETWEEN '2026-04-01' AND '2026-06-30' AND p.team = 'Vision'\nCOUNT(*)\n21\nrow_count: 1\nlineage: experiments__people=5, experiments__runs=21",
+     "verdict": "supported",
+     "quote": "SELECT COUNT(*) FROM experiments__runs r JOIN experiments__people p ON r.owner_id = p.person_id WHERE r.status = 'failed' AND r.retracted = 0 AND date(r.start_ts) BETWEEN '2026-04-01' AND '2026-06-30' AND p.team = 'Vision' — COUNT(*): 21"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev-03",
+     "text": "21 runs with status failed owned by Vision team members started in Q2 2026 [sql:ed4a03f1c1d7]",
+     "status": "revised",
+     "verdict": "not_supported"
+    }
+   ],
+   "n_factual": 1,
+   "n_cited_factual": 1,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-04",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "runs",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "22 runs [sql:8766bfa19275]\n\n- Completed runs owned by the lead that started in Q2 2026 total 22 [sql:8766bfa19275]",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    22.0
+   ],
+   "matched_in": "lead",
+   "ambiguous": false,
+   "method": "number",
+   "signal": "counted_noun",
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "22 runs [sql:8766bfa19275]\n\n- Lead of Kite Video Segmentation: Quentin Valdez (person ID P012) [sql:bb7a59f629bd]\n- Completed runs owned by the lead that started in Q2 2026 total 22 [sql:8766bfa19275]",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 3,
+     "cited": 3,
+     "uncited": 0
+    },
+    "final": {
+     "claims": 2,
+     "cited": 2
+    },
+    "statuses": {
+     "verified": 1,
+     "revised": 0,
+     "removed": 1,
+     "unchecked": 1,
+     "failed_kept": 0
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 0,
+    "lead": "unchecked",
+    "matched_on_recheck": 1,
+    "numbers": {
+     "match": 1,
+     "mismatch": 0,
+     "unconfirmed": 1,
+     "unverifiable": 0,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 1
+    },
+    "work": {
+     "recomputes": 4,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 1,
+     "unconfirmed_mismatches": 1,
+     "reviser_calls": 1,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 3,
+   "ver_draft_cited": 3,
+   "ver_final_claims": 2,
+   "ver_final_cited": 2,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 1,
+   "ver_numbers_match": 1,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 1,
+   "ver_numbers_unverifiable": 0,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 4,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 1,
+   "ver_work_unconfirmed_mismatches": 1,
+   "ver_work_reviser_calls": 1,
+   "ver_work_revisions_rejected": 0,
+   "route": "complex",
+   "tool_calls": 29,
+   "steps": 37,
+   "tokens": 521978,
+   "cost_usd": 0.0,
+   "gpu_s": 1918.4916247893125,
+   "latency_s": 1918.579,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 1,
+    "revised": 0,
+    "removed": 1,
+    "unchecked": 1,
+    "failed_kept": 0
+   },
+   "cited": [
+    {
+     "qid": "dev-04",
+     "text": "22 runs [sql:8766bfa19275]",
+     "status": "unchecked",
+     "evidence_ids": [
+      "sql:8766bfa19275"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:8766bfa19275]\nSQL: SELECT COUNT(*) FROM experiments__runs WHERE status = 'completed' AND retracted = 0 AND owner_id = 'P012' AND start_ts >= '2026-04-01T00:00:00Z' AND start_ts < '2026-07-01T00:00:00Z'\nCOUNT(*)\n22\nrow_count: 1\nlineage: experiments__runs=22",
+     "verdict": "supported",
+     "quote": "COUNT(*)\n22"
+    },
+    {
+     "qid": "dev-04",
+     "text": "Completed runs owned by the lead that started in Q2 2026 total 22 [sql:8766bfa19275]",
+     "status": "verified",
+     "evidence_ids": [
+      "sql:8766bfa19275"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:8766bfa19275]\nSQL: SELECT COUNT(*) FROM experiments__runs WHERE status = 'completed' AND retracted = 0 AND owner_id = 'P012' AND start_ts >= '2026-04-01T00:00:00Z' AND start_ts < '2026-07-01T00:00:00Z'\nCOUNT(*)\n22\nrow_count: 1\nlineage: experiments__runs=22",
+     "verdict": "not_supported",
+     "quote": "SELECT COUNT(*) FROM experiments__runs WHERE status = 'completed' AND retracted = 0 AND owner_id = 'P012' AND start_ts >= '2026-04-01T00:00:00Z' AND start_ts < '2026-07-01T00:00:00Z'"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev-04",
+     "text": "22 runs [sql:8766bfa19275]",
+     "status": "unchecked",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-04",
+     "text": "Completed runs owned by the lead that started in Q2 2026 total 22 [sql:8766bfa19275]",
+     "status": "verified",
+     "verdict": "not_supported"
+    }
+   ],
+   "n_factual": 2,
+   "n_cited_factual": 2,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  },
+  {
+   "qid": "dev-05",
+   "set": "dev",
+   "system": "omnirag",
+   "rep": 1,
+   "corpus": "dev",
+   "gold_type": "number",
+   "unit": "WER",
+   "format": null,
+   "difficulty": "easy",
+   "abstained": false,
+   "abstain_reason": null,
+   "error": null,
+   "answer": "At the Q2 model review (June 2026), run R-00754 was selected as the release checkpoint of Lark Multilingual TTS (could not be verified) [chunk:reports__2026_q2_speech_report_docx:c4]. Run R-00754 (project SPC‑LARK) achieved a WER of **4.55** on the librispeech‑test‑clean benchmark [sql:8e14b00afe9c].",
+   "needs_judge": false,
+   "absence_unflagged": false,
+   "money": false,
+   "candidates": [
+    4.55
+   ],
+   "matched_in": "body",
+   "ambiguous": false,
+   "method": "number",
+   "signal": null,
+   "sign_by_wording": false,
+   "percent_as_fraction": false,
+   "correct": true,
+   "correct_secondary": true,
+   "score": 1.0,
+   "draft_source": "record",
+   "draft_answer": "At the Q2 model review (June 2026), run R-00754 was selected as the release checkpoint of Lark Multilingual TTS [chunk:reports__2026_q2_speech_report_docx:c4]. Run R-00754 (project SPC‑LARK) achieved a WER of **4.55** on the librispeech‑test‑clean benchmark [sql:8e14b00afe9c].",
+   "draft_correct": true,
+   "draft_correct_secondary": true,
+   "draft_score": 1.0,
+   "draft_method": "number",
+   "draft_needs_judge": false,
+   "draft_transition": "same",
+   "verification_summary": {
+    "draft": {
+     "claims": 2,
+     "cited": 2,
+     "uncited": 0
+    },
+    "final": {
+     "claims": 2,
+     "cited": 2
+    },
+    "statuses": {
+     "verified": 0,
+     "revised": 0,
+     "removed": 0,
+     "unchecked": 1,
+     "failed_kept": 1
+    },
+    "cited_by_verifier": 0,
+    "text_changed": 0,
+    "lead": "failed_kept",
+    "matched_on_recheck": 0,
+    "numbers": {
+     "match": 0,
+     "mismatch": 0,
+     "unconfirmed": 0,
+     "unverifiable": 1,
+     "kept_from_round_0": 0,
+     "matched_on_recheck": 0
+    },
+    "work": {
+     "recomputes": 1,
+     "cached_recomputes": 0,
+     "confirmed_by_replay": 0,
+     "confirmed_by_agreement": 0,
+     "matched_on_recheck": 0,
+     "unconfirmed_mismatches": 0,
+     "reviser_calls": 1,
+     "revisions_rejected": 0
+    },
+    "abstained": false,
+    "text_check_role": "answer",
+    "text_check_independent": false
+   },
+   "ver_draft_claims": 2,
+   "ver_draft_cited": 2,
+   "ver_final_claims": 2,
+   "ver_final_cited": 2,
+   "ver_cited_by_verifier": 0,
+   "ver_text_changed": 0,
+   "ver_matched_on_recheck": 0,
+   "ver_numbers_match": 0,
+   "ver_numbers_mismatch": 0,
+   "ver_numbers_unconfirmed": 0,
+   "ver_numbers_unverifiable": 1,
+   "ver_numbers_kept_from_round_0": 0,
+   "ver_work_recomputes": 1,
+   "ver_work_cached_recomputes": 0,
+   "ver_work_confirmed_by_replay": 0,
+   "ver_work_confirmed_by_agreement": 0,
+   "ver_work_matched_on_recheck": 0,
+   "ver_work_unconfirmed_mismatches": 0,
+   "ver_work_reviser_calls": 1,
+   "ver_work_revisions_rejected": 0,
+   "route": "simple",
+   "tool_calls": 14,
+   "steps": 21,
+   "tokens": 209757,
+   "cost_usd": 0.0,
+   "gpu_s": 519.5512513788417,
+   "latency_s": 519.643,
+   "file_recall": 0.0,
+   "routing_ok": false,
+   "retrieved_files": [],
+   "context_captured": true,
+   "status_tally": {
+    "verified": 0,
+    "revised": 0,
+    "removed": 0,
+    "unchecked": 1,
+    "failed_kept": 1
+   },
+   "cited": [
+    {
+     "qid": "dev-05",
+     "text": "At the Q2 model review (June 2026), run R-00754 was selected as the release checkpoint of Lark Multilingual TTS (could not be verified) [chunk:reports__2026_q2_speech_report_docx:c4].",
+     "status": "failed_kept",
+     "evidence_ids": [
+      "chunk:reports__2026_q2_speech_report_docx:c4"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[chunk:reports__2026_q2_speech_report_docx:c4]\nreports/2026-Q2_speech_report.docx, section Milestones\nAt the Q2 model review on 2026-06-18, run R-00754 was selected as the release checkpoint of Lark Multilingual TTS; the release is due by 2026-07-10.\nAt the Q2 model review on 2026-06-18, run R-00807 was selected as the release checkpoint of Wren Speaker Diarization; the release is due by 2026-06-29.\nUntangled the acoustic front end.\nInstrumented the speaker adaptation experiment.\nInstrumented the transcript normalisation rules.",
+     "verdict": "not_supported",
+     "quote": "At the Q2 model review on 2026-06-18, run R-00754 was selected as the release checkpoint of Lark Multilingual TTS; the release is due by 2026-07-10."
+    },
+    {
+     "qid": "dev-05",
+     "text": "Run R-00754 (project SPC‑LARK) achieved a WER of **4.55** on the librispeech‑test‑clean benchmark [sql:8e14b00afe9c].",
+     "status": "unchecked",
+     "evidence_ids": [
+      "sql:8e14b00afe9c"
+     ],
+     "unresolvable_ids": [],
+     "evidence_text": "[sql:8e14b00afe9c]\nSQL: SELECT value FROM experiments__eval_results WHERE run_id = 'R-00754' AND benchmark = 'librispeech-test-clean' AND metric = 'WER'\nvalue\n4.55\nrow_count: 1\nlineage: experiments__eval_results=1",
+     "verdict": "not_supported",
+     "quote": "value\n4.55"
+    }
+   ],
+   "grounded": [
+    {
+     "qid": "dev-05",
+     "text": "At the Q2 model review (June 2026), run R-00754 was selected as the release checkpoint of Lark Multilingual TTS (could not be verified) [chunk:reports__2026_q2_speech_report_docx:c4].",
+     "status": "failed_kept",
+     "verdict": "supported"
+    },
+    {
+     "qid": "dev-05",
+     "text": "Run R-00754 (project SPC‑LARK) achieved a WER of **4.55** on the librispeech‑test‑clean benchmark [sql:8e14b00afe9c].",
+     "status": "unchecked",
+     "verdict": "not_supported"
+    }
+   ],
+   "n_factual": 2,
+   "n_cited_factual": 2,
+   "unresolvable_ids": [],
+   "unjudgeable_claims": 0,
+   "has_context": true,
+   "grounded_na_claims": 0
+  }
+ ],
+ "unscored_qids": [],
+ "manifest": {
+  "label": "D_granite42_8b_m1",
+  "commit": "unknown",
+  "code_trees": {
+   "omnirag": "fd3d14238c7a",
+   "eval": "68f4c265692a",
+   "configs": "c34fe11c15f2"
+  },
+  "dirty_tree": false,
+  "config_fingerprint": "b6b3f23284f4",
+  "components": {
+   "two_paths": true,
+   "agentic": true,
+   "planner": true,
+   "reflection": true,
+   "verification": true,
+   "subagents": true,
+   "parsergen": true,
+   "thorough": false,
+   "versions": true,
+   "memory": true,
+   "feedback_log": true
+  },
+  "profiles": [],
+  "profile": "default",
+  "mixed": false,
+  "mode": "local",
+  "models": {
+   "answer": "granite-device",
+   "embed": "Qwen/Qwen3-Embedding-0.6B",
+   "fullread": "openai/gpt-6-luna",
+   "judge": "anthropic/claude-haiku-5.5",
+   "memory": "granite-device",
+   "optimizer": "omni-answer",
+   "planner": "granite-device",
+   "reflect": "granite-device",
+   "router": "granite-device",
+   "verifier_num": "granite-device",
+   "verifier_text": "google/gemini-2.5-flash-lite",
+   "vision": "omni-answer"
+  },
+  "hardware": "M1 Pro 32GB, llama.cpp b12774 Metal (ibm-granite/granite-4.2-8b-GGUF Q4_K_M, KV q8_0, 64K ctx, 1 slot); embeddings on the same M1",
+  "budget_cap_usd": 2.0,
+  "started_at": "2026-11-30T02:23:50+00:00",
+  "ended_at": "2026-11-30T03:54:59+00:00",
+  "status": "complete",
+  "stop_reason": null,
+  "spent_usd": 0.0,
+  "questions": 5,
+  "question_ids": [
+   "dev-01",
+   "dev-02",
+   "dev-03",
+   "dev-04",
+   "dev-05"
+  ],
+  "systems_info": {
+   "omnirag/1": {
+    "ingest_fingerprint": "976f3c15",
+    "indexes": {
+     "dev": "/Users/kxia/fp/wt/freeze1/data/index_device/dev@976f3c15"
+    },
+    "sources": {
+     "dev": {
+      "n": 120,
+      "ids_sha256": "7bae6ec336d059b2"
+     }
+    },
+    "degraded": {
+     "dev": {}
+    }
+   }
+  },
+  "prepared": {
+   "omnirag": {
+    "dev": {
+     "rep": 1,
+     "at": "2026-11-30T02:23:51+00:00"
+    }
+   }
+  },
+  "index_drift": false,
+  "index_drift_reps": {},
+  "invocations": [
+   {
+    "sets": "dev",
+    "systems": [
+     "omnirag"
+    ],
+    "profiles": [],
+    "profile": "default",
+    "repeats": 1,
+    "concurrency": 1,
+    "config_fingerprint": "b6b3f23284f4",
+    "commit": "unknown",
+    "code_trees": {
+     "omnirag": "fd3d14238c7a",
+     "eval": "68f4c265692a",
+     "configs": "c34fe11c15f2"
+    },
+    "dirty_tree": false,
+    "started_at": "2026-11-30T02:23:50+00:00",
+    "ended_at": "2026-11-30T03:54:59+00:00",
+    "status": "complete",
+    "stop_reason": null,
+    "question_files": {
+     "dev": "274a1386a1ba11a3dbcc279d3720af67074644a79a958c0ac3fb46ee37dc6193"
+    },
+    "corpus_manifests": {
+     "dev": "e140ec4c528b15e1922d823bce940467e85a92bc704d9791b795868df34df6df"
+    },
+    "served_models": {
+     "local_embed": [
+      "Qwen/Qwen3-Embedding-0.6B"
+     ],
+     "openrouter_answer": [
+      "granite-device"
+     ],
+     "local_answer": "unavailable: HTTPStatusError"
+    },
+    "error_results": 0,
+    "deterministic_error_results": 0,
+    "done": 5,
+    "skipped": 0,
+    "errors": 0
+   }
+  ]
+ },
+ "context_uncaptured": {
+  "omnirag": {
+   "answers": 0,
+   "of": 5,
+   "factual_claims_not_grounded": 0
+  }
+ },
+ "gold_sha256": {
+  "allformat.jsonl": "d63cd40f54e51e67a737352a073f160a67c406b1b10a4f30d195f8919e6682a5",
+  "core_easy.jsonl": "1107cf24addf124bb01101243def67e9e0825da3a36df3b94597f3258cc4eef0",
+  "core_hard.jsonl": "033f80ad60f68a4b796716e12523cec976c9f063eabacc1eddf80a6033c5f831",
+  "core_public.jsonl": "4ef3331eacaf92d96e20aa7e878b8ed887917f639c4ca60b2ab8f9186a4a74d5",
+  "dev.jsonl": "a121832e2c27b6d1dfc2f783d7cd8f7ac5cb3b07ebaaf864dd523fbe2f51928e",
+  "dev_formats.jsonl": "866d478935a7e435f631933ccc22cb54ec00804cecfaaa867ab46ecc3012b8d0",
+  "dev_public.jsonl": "fc4cb26dbf16d283fba27928c280aebc3fbd8577811ae5f5e1b5dc9072289b26"
+ },
+ "judge": {
+  "calls": 10,
+  "cache_hits": 0,
+  "cost_usd": 0.010087500000000001,
+  "cached_cost_usd": 0.0,
+  "malformed": 0,
+  "llm_errors": 0
+ },
+ "settings": {
+  "strict_money_rel_tol": 0.001,
+  "money_units": [
+   "USD",
+   "USD k",
+   "USD million"
+  ],
+  "unit_scales": {
+   "USD k": 1000,
+   "USD million": 1000000,
+   "million": 1000000,
+   "thousand": 1000
+  },
+  "percent_units": [
+   "percent",
+   "%",
+   "accuracy",
+   "WER"
+  ],
+  "text_match_max_tokens": 12,
+  "short_scale_units": [
+   "USD",
+   "USD k",
+   "USD million",
+   "million",
+   "thousand",
+   ""
+  ],
+  "number_words": {
+   "max": 20,
+   "dozen": true
+  },
+  "explicit_units": [
+   "GPU-hours",
+   "GPU-hour",
+   "GPU-minutes",
+   "GPU-minute",
+   "hours",
+   "hour",
+   "hrs",
+   "hr",
+   "h",
+   "minutes",
+   "minute",
+   "min",
+   "seconds",
+   "second",
+   "sec",
+   "s",
+   "ms",
+   "days",
+   "day",
+   "weeks",
+   "week",
+   "months",
+   "month",
+   "years",
+   "year",
+   "USD",
+   "EUR",
+   "GBP",
+   "km",
+   "mi",
+   "miles",
+   "mile",
+   "m",
+   "GB",
+   "MB",
+   "TB",
+   "bpm",
+   "mV",
+   "x",
+   "kilometers",
+   "kilometres",
+   "meters",
+   "metres",
+   "dollars",
+   "dollar",
+   "secs",
+   "mins"
+  ],
+  "unit_dimensions": {
+   "time": [
+    "seconds",
+    "second",
+    "sec",
+    "secs",
+    "s",
+    "ms",
+    "minutes",
+    "minute",
+    "min",
+    "mins",
+    "hours",
+    "hour",
+    "hrs",
+    "hr",
+    "h",
+    "days",
+    "day",
+    "weeks",
+    "week",
+    "months",
+    "month",
+    "years",
+    "year"
+   ],
+   "compute": [
+    "GPU-hours",
+    "GPU-hour",
+    "GPU-minutes",
+    "GPU-minute"
+   ],
+   "distance": [
+    "km",
+    "kilometers",
+    "kilometres",
+    "mi",
+    "miles",
+    "mile",
+    "m",
+    "meters",
+    "metres"
+   ],
+   "money": [
+    "USD",
+    "EUR",
+    "GBP",
+    "dollars",
+    "dollar"
+   ],
+   "data": [
+    "GB",
+    "MB",
+    "TB"
+   ]
+  },
+  "absence_phrases": [
+   "does not exist",
+   "do not exist",
+   "doesn't exist",
+   "no such",
+   "not found in"
+  ],
+  "partial_counts_as_correct": false,
+  "judge": {
+   "temperature": 0,
+   "retries": 2,
+   "max_evidence_chars": 6000,
+   "max_context_chars": 24000,
+   "failure_warn_rate": 0.05,
+   "max_claims_per_question": 40
+  },
+  "verification": {
+   "read_draft_from_trace": true
+  },
+  "stats": {
+   "confidence": 0.95,
+   "bootstrap_resamples": 10000,
+   "bootstrap_seed": 20261128
+  },
+  "spotcheck": {
+   "size": 100,
+   "seed": 20261128,
+   "flagged_first": true
+  },
+  "tables": {
+   "core_sets": [
+    "core_easy",
+    "core_hard",
+    "core_public"
+   ],
+   "allformat_sets": [
+    "allformat"
+   ],
+   "allformat_dev_sets": [
+    "dev_formats"
+   ]
+  },
+  "format_text_readable": {
+   "eml": true,
+   "ipynb": true,
+   "gpx": true,
+   "health": true,
+   "ics": true,
+   "vcf": true,
+   "srt": true,
+   "bib": true,
+   "parquet": false,
+   "slack": false,
+   "pptx": false,
+   "epub": false
+  }
+ },
+ "tables": {
+  "table1_core": [],
+  "table2_allformat": [],
+  "table3_ablations": [],
+  "comparisons": [],
+  "verification": [
+   {
+    "system": "omnirag",
+    "group": "all",
+    "results": 5,
+    "n_draft": 5,
+    "accuracy_draft": 0.8,
+    "draft_ci_lo": 0.4,
+    "draft_ci_hi": 1.0,
+    "accuracy_final": 0.8,
+    "final_ci_lo": 0.4,
+    "final_ci_hi": 1.0,
+    "n_questions": 5,
+    "diff_final_minus_draft": 0.0,
+    "ci_lo": 0.0,
+    "ci_hi": 0.0,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0,
+    "same": 5,
+    "mcnemar_p": 1.0,
+    "draft_needs_judge": 0
+   },
+   {
+    "system": "omnirag",
+    "group": "set:dev",
+    "results": 5,
+    "n_draft": 5,
+    "accuracy_draft": 0.8,
+    "draft_ci_lo": 0.4,
+    "draft_ci_hi": 1.0,
+    "accuracy_final": 0.8,
+    "final_ci_lo": 0.4,
+    "final_ci_hi": 1.0,
+    "n_questions": 5,
+    "diff_final_minus_draft": 0.0,
+    "ci_lo": 0.0,
+    "ci_hi": 0.0,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0,
+    "same": 5,
+    "mcnemar_p": 1.0,
+    "draft_needs_judge": 0
+   }
+  ]
+ },
+ "judge_failures": [
+  {
+   "system": "omnirag",
+   "set": "dev",
+   "judge_items": 10,
+   "judge_unusable_answers": 0,
+   "judge_unusable_claims": 0,
+   "failure_rate": 0.0
+  }
+ ],
+ "warnings": [],
+ "notes": {
+  "accuracy": "Accuracy: mean over questions of the per-question mean over repeats; CI: percentile bootstrap over questions (resamples and seed in eval/scoring.yaml). n = questions; judge failures are excluded and counted (judge_unusable_*).",
+  "rates": "false_support_*, grounded_unsupported, citation_coverage: ratio of claim counts summed over repeats; CI: cluster bootstrap by question id (claims and repeats of a question are one cluster). Full-read is the reference: no citations, so these are N/A.",
+  "draft": "Draft vs final: the answer before verification and after it, scored by the same scorer, settings and judge, on the same questions and repeats (n_draft). wrong_to_right: verification fixed the answer; right_to_wrong: it broke it. McNemar: exact, on per-repeat pairs. n/a where no verification summary or draft was saved (older runs). The draft text is read from the question's trace.",
+  "paired": "Paired comparison: accuracy difference with a paired bootstrap over questions (per-question mean over repeats); McNemar exact test on per-repeat pairs (same qid and rep) pooled over questions (repeats of one question are not independent, so p is optimistic when repeats > 1)."
+ },
+ "scoring_notes": [],
+ "judge_used": true,
+ "ablation_judge": {}
+}

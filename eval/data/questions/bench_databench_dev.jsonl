@@ -1,0 +1,72 @@
+{"id": "bench_databench_dev-001", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "Is there any purchase with a total cost above 1000?"}
+{"id": "bench_databench_dev-002", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "Are there any customers who made a purchase using cash?"}
+{"id": "bench_databench_dev-003", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "Is the customer with the highest total purchase cost a 'Member'?"}
+{"id": "bench_databench_dev-004", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "Does any customer with a rating strictly above 9 use 'Ewallet' as their payment method?"}
+{"id": "bench_databench_dev-005", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "How many unique branches are there in the dataset?"}
+{"id": "bench_databench_dev-006", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "What is the maximum quantity of products bought in a single purchase?"}
+{"id": "bench_databench_dev-007", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "What is the minimum total cost of a purchase in the dataset?"}
+{"id": "bench_databench_dev-008", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "How many purchases were made in Yangon city?"}
+{"id": "bench_databench_dev-009", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "What is the payment method used for the purchase with the highest total cost?"}
+{"id": "bench_databench_dev-010", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "What is the product line of the purchase with the highest total cost?"}
+{"id": "bench_databench_dev-011", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "What is the customer type of the purchase with the lowest total cost?"}
+{"id": "bench_databench_dev-012", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "What is the gender of the customer with the highest total purchase cost?"}
+{"id": "bench_databench_dev-013", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "List the payment methods of the top 3 purchases with the highest total cost."}
+{"id": "bench_databench_dev-014", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "Enumerate the product lines of the bottom 2 purchases with the lowest total cost."}
+{"id": "bench_databench_dev-015", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "Which are the customer types of the top 5 purchases with the highest total cost?"}
+{"id": "bench_databench_dev-016", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "List the genders of the bottom 4 purchases with the lowest total cost."}
+{"id": "bench_databench_dev-017", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "What are the quantities of products bought in the top 4 purchases with the highest total cost?"}
+{"id": "bench_databench_dev-018", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "List the unit prices of the bottom 3 purchases with the lowest total cost."}
+{"id": "bench_databench_dev-019", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "Enumerate the ratings of the top 5 purchases with the highest total cost."}
+{"id": "bench_databench_dev-020", "set": "bench_databench_dev", "corpus": "databench_supermarket", "question": "Provide the gross incomes of the bottom 2 purchases with the lowest total cost."}
+{"id": "bench_databench_dev-021", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "Is there any individual in the dataset with a body mass index greater than 50?"}
+{"id": "bench_databench_dev-022", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "Is it true that the number of regions represented are more than 3?"}
+{"id": "bench_databench_dev-023", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "Is it true that there are no centenarians in this dataset?"}
+{"id": "bench_databench_dev-024", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "Is the average BMI found in this dataset considered not to be obese?"}
+{"id": "bench_databench_dev-025", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "Are there any childless individuals?"}
+{"id": "bench_databench_dev-026", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "Does the dataset contain people who do not consume tobacco?"}
+{"id": "bench_databench_dev-027", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "Is there anyone that is a northeastern?"}
+{"id": "bench_databench_dev-028", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "Would an individual with the median BMI of the dataset considered to be underweight?"}
+{"id": "bench_databench_dev-029", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "Is the maximum medical charge in the dataset greater than $60,000?"}
+{"id": "bench_databench_dev-030", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "What is the location most represented in this dataset?"}
+{"id": "bench_databench_dev-031", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "Which gender has the highest number of individuals?"}
+{"id": "bench_databench_dev-032", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "What is the smoking status of the individual who paid the most money?"}
+{"id": "bench_databench_dev-033", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "What is the region the youngest teenager comes from?"}
+{"id": "bench_databench_dev-034", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "What is the gender of the person with the highest body mass index?"}
+{"id": "bench_databench_dev-035", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "Is being childless the most common state for people in the dataset? True"}
+{"id": "bench_databench_dev-036", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "What is the most frequent number of children?"}
+{"id": "bench_databench_dev-037", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "What region is represented least in the dataset?"}
+{"id": "bench_databench_dev-038", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "What is the smoking status of the individual with the lowest BMI?"}
+{"id": "bench_databench_dev-039", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "What is the maximum BMI in the dataset?"}
+{"id": "bench_databench_dev-040", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "What is the average number of children?"}
+{"id": "bench_databench_dev-041", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "How many unique regions are in the dataset?"}
+{"id": "bench_databench_dev-042", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "What is the sum of all medically related charges in the dataset?"}
+{"id": "bench_databench_dev-043", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "How old is the youngest teenager in the dataset?"}
+{"id": "bench_databench_dev-044", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "How many people in the dataset have lived for more than six decades?"}
+{"id": "bench_databench_dev-045", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "How many people could be considered smokers?"}
+{"id": "bench_databench_dev-046", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "What is the median BMI in the dataset?"}
+{"id": "bench_databench_dev-047", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "List the 2 highest BMIs in the dataset for people who can be considered to suffer from Class III Obesity."}
+{"id": "bench_databench_dev-048", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "List the charges of individuals with the 3 highest BMIs."}
+{"id": "bench_databench_dev-049", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "List the ages of individuals with the 5 lowest charges."}
+{"id": "bench_databench_dev-050", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "List the ages of the 3 youngest teenagers."}
+{"id": "bench_databench_dev-051", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "List the unique different smoking statuses found among individuals over 60 years of age."}
+{"id": "bench_databench_dev-052", "set": "bench_databench_dev", "corpus": "databench_med_cost", "question": "List the regions of individuals with the 3 highest BMIs."}
+{"id": "bench_databench_dev-053", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "Are there any employees with more than 7 projects?"}
+{"id": "bench_databench_dev-054", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "Has any employee worked for more than 300 hours on average per month?"}
+{"id": "bench_databench_dev-055", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "Are all satisfaction levels above 0.5?"}
+{"id": "bench_databench_dev-056", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "Were there any employees hired in 2019?"}
+{"id": "bench_databench_dev-057", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "How many unique departments are there?"}
+{"id": "bench_databench_dev-058", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "What's the maximum number of years an employee has been in the company?"}
+{"id": "bench_databench_dev-059", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "How many employees have been promoted in the last 5 years?"}
+{"id": "bench_databench_dev-060", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "On average, how many hours do employees work monthly?"}
+{"id": "bench_databench_dev-061", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "Which department has the highest number of employees?"}
+{"id": "bench_databench_dev-062", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "What's the most common salary level among employees?"}
+{"id": "bench_databench_dev-063", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "Which year had the highest number of employees hired?"}
+{"id": "bench_databench_dev-064", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "Which salary level has the least number of employees who had an accident at work?"}
+{"id": "bench_databench_dev-065", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "Name the top 4 departments with the most employees."}
+{"id": "bench_databench_dev-066", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "List the 3 departments with the most number of promotions in the last 5 years that have at least one promotion."}
+{"id": "bench_databench_dev-067", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "Identify the 3 departments with the lowest average satisfaction levels."}
+{"id": "bench_databench_dev-068", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "What are the 2 departments with the lowest average monthly hours worked?"}
+{"id": "bench_databench_dev-069", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "Identify the top 3 years with the highest employee hiring."}
+{"id": "bench_databench_dev-070", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "Which are the highest 3 satisfaction levels among employees who left?"}
+{"id": "bench_databench_dev-071", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "List the bottom 5 average monthly hours among employees who were promoted in the last 5 years."}
+{"id": "bench_databench_dev-072", "set": "bench_databench_dev", "corpus": "databench_staff", "question": "Whhat are the top 6 last evaluation scores?"}

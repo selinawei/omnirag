@@ -1,0 +1,14 @@
+# E4 (H3): the error-injection space of eval/inject.py. Every injection rewrites exactly one number of one numeric,
+# cited claim of an answer that was scored correct; `none` is the unchanged control (false-alarm rate).
+# Draws are seeded per (seed, qid, injection), so a rerun injects the same errors.
+injections:
+  none: {}
+  missing_rows:            # rows dropped from an aggregate: amounts and measures shrink, counts lose rows
+    value_drop: [0.03, 0.15]   # value x (1 - U[lo, hi])
+    count_drop: [1, 2]         # whole-number counts: minus randint(lo, hi)
+  rate_or_date:            # a wrong rate or date window: value x (1 +/- U[lo, hi])
+    rel: [0.05, 0.12]
+  unit_scale:              # a unit error: x1000, /1000, or a "k" relabel of a plain amount (value x 1000)
+    factors: [1000, 0.001]
+    relabel_k: true
+  transposed: {}           # two adjacent different digits swapped
