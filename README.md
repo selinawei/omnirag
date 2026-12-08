@@ -135,9 +135,21 @@ Raw measurements: `analysis/<label>/raw.json` holds one record per question and 
 verdict, tokens, latency, tool calls) for every run reported. Run traces and indexes (`runs/`, `data/`) are not
 committed because of their size.
 
+The blog figures `docs/blog/figNN-*.webp` were drawn by hand for the poster. `ops/blog_figures.py` redraws each data
+figure as `docs/blog/figNN-*.svg` from the committed data below. Labels like `T8_oolong_omnirag` mean
+`analysis/<label>/raw.json`; the script column names the function in `ops/blog_figures.py`.
+
 | figure or number | data | script |
 |---|---|---|
-| blog and poster figures (`docs/blog/fig*.webp`) | `analysis/story_numbers.json`, `analysis/cost_freeze8.json`, `analysis/prelim/out/` | drawn for the poster from these numbers; `ops/blog_figures.py` plots the same data as `docs/blog/*.svg` |
+| blog fig02, preliminaries | `H_oolong_fullread_{haiku,luna}`, `B_oolong_ragflow`, `B_databench_ragflow`, `P4_*`; `analysis/prelim/out/` | `fig02_preliminaries` |
+| blog fig05, mixed formats | `story_numbers.json` `modality.core` (from `F7_core_omnirag`, `F_core_*`) | `fig05_mixed_formats` |
+| blog fig06, OOLONG by length | `T8_oolong_omnirag`, `H_oolong_{fullread_haiku,fullread_luna,bm25rag,ragflow}` | `fig06_length` |
+| blog fig07, verification | `T8_{oolong,databench}_omnirag`, `F7_core_omnirag`, `H_*_ragflow`, `F_core_ragflow`; `analysis/E4_injected_errors/results.jsonl` | `fig07_verification` |
+| blog fig08, unseen formats | `story_numbers.json` `allformat_cmp` (from `AF_allformat_*`, `allformat_fullread_haiku`) | `fig08_unseen_formats` |
+| blog fig09, cost | `analysis/cost_freeze8.json`, `TP7_core_c16/throughput.json`, `F_core_fullread_{haiku,luna}` | `fig09_cost` |
+| blog fig10, ablation | `F7_core_omnirag`, `F7_abl_no_two_paths`, `F7_abl_no_agentic`; `story_numbers.json` `verification_replay_ragflow` (`VA_*`) | `fig10_ablation` |
+| blog fig11, open models | `B_{oolong,databench}_omnirag[_<model>]`, `B_*_fullread_{haiku,luna,sonnet}` | `fig11_models` |
+| blog fig12, large sources | `story_numbers.json` `modality.core.fullread_overflow`, `F_core_fullread_{haiku,luna}` | `fig12_large_sources` |
 | preliminary coverage (RAGFlow 13% → 1.3%) | `runs/` traces, record stores | `analysis/prelim/` → `analysis/prelim/out/` |
 | throughput and cost | `analysis/TP8_*`, vLLM metrics | `ops/throughput.sh`, `ops/vllm_metrics.py` |
 
